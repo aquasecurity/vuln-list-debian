@@ -1,21 +1,21 @@
 {
   "Architecture": [
-    "all amd64 arm64 riscv64 loong64 ppc64el"
+    "any all"
   ],
   "Binary": [
     "mozc-data, ibus-mozc, fcitx5-mozc, emacs-mozc, emacs-mozc-bin, mozc-server, mozc-renderer, mozc-utils-gui"
   ],
   "Build-Depends": [
-    "bazel-bootstrap, bazel-rules-pkg, debhelper-compat (= 14), desktop-file-utils, dh-exec, fcitx5-modules-dev, fonts-noto-cjk, gettext, inkscape, libabsl-dev, libgtest-dev, libibus-1.0-dev (\u003e= 1.5.4), libprotobuf-dev (\u003e= 3.0.0), librsvg2-bin, pkgconf, protobuf-compiler (\u003e= 3.0.0), python3, qt6-base-dev"
+    "architecture-is-64-bit, architecture-is-little-endian, bazel-bootstrap, bazel-rules-pkg, debhelper-compat (= 14), desktop-file-utils, dh-exec, fcitx5-modules-dev, fonts-noto-cjk, gettext, inkscape, libabsl-dev, libgtest-dev, libibus-1.0-dev (\u003e= 1.5.4), libprotobuf-dev (\u003e= 3.0.0), librsvg2-bin, pkgconf, protobuf-compiler (\u003e= 3.0.0), python3, qt6-base-dev, unsupported-architecture [!amd64 !arm64 !loong64 !ppc64el !riscv64]"
   ],
   "Checksums-Sha256": [
-    "a0b8d726d166c1a00dd478b4053cf273be8866cfafc40b88bf2b7b3eb4a3ea60 2853 mozc_3.33.6133+ds1-0.2.dsc 9d6bf96c6ea2e27216d0fa4a315dd3a0a03b41a9f8626bf49e67d734ced6b0b2 20460612 mozc_3.33.6133+ds1.orig.tar.xz cf5f377d03e63f235203a7dbf6d01c1260d0764e40325db809dd949021d3ac03 1991196 mozc_3.33.6133+ds1-0.2.debian.tar.xz"
+    "1cfdcc9b134e35d44245f7c0524749e727046bfd836377bfd883dc08c9faff34 2721 mozc_3.33.6133+ds1-0.3.dsc 9d6bf96c6ea2e27216d0fa4a315dd3a0a03b41a9f8626bf49e67d734ced6b0b2 20460612 mozc_3.33.6133+ds1.orig.tar.xz ecd404be9381e5968041d1bda5a25ea6fb51c32a64a03e83ac259a6a20001589 1991132 mozc_3.33.6133+ds1-0.3.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/m/mozc"
   ],
   "Files": [
-    "52f7d2ef41379116b13f312415f39217 2853 mozc_3.33.6133+ds1-0.2.dsc da1524a2f0a73b8d0dd688af30c7b45a 20460612 mozc_3.33.6133+ds1.orig.tar.xz 81d15093cc2cd5f2ac75e5a22b51cb9c 1991196 mozc_3.33.6133+ds1-0.2.debian.tar.xz"
+    "52892df62858a2d1ca2b1e2b1bf08ae7 2721 mozc_3.33.6133+ds1-0.3.dsc da1524a2f0a73b8d0dd688af30c7b45a 20460612 mozc_3.33.6133+ds1.orig.tar.xz a5d9b9c012f19cd04189b892fe604eaa 1991132 mozc_3.33.6133+ds1-0.3.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -30,7 +30,7 @@
     "mozc"
   ],
   "Package-List": [
-    "emacs-mozc deb utils optional arch=amd64,arm64,riscv64,loong64,ppc64el emacs-mozc-bin deb utils optional arch=amd64,arm64,riscv64,loong64,ppc64el fcitx5-mozc deb utils optional arch=amd64,arm64,riscv64,loong64,ppc64el ibus-mozc deb utils optional arch=amd64,arm64,riscv64,loong64,ppc64el mozc-data deb utils optional arch=all mozc-renderer deb utils optional arch=amd64,arm64,riscv64,loong64,ppc64el mozc-server deb utils optional arch=amd64,arm64,riscv64,loong64,ppc64el mozc-utils-gui deb utils optional arch=amd64,arm64,riscv64,loong64,ppc64el"
+    "emacs-mozc deb utils optional arch=any emacs-mozc-bin deb utils optional arch=any fcitx5-mozc deb utils optional arch=any ibus-mozc deb utils optional arch=any mozc-data deb utils optional arch=all mozc-renderer deb utils optional arch=any mozc-server deb utils optional arch=any mozc-utils-gui deb utils optional arch=any"
   ],
   "Priority": [
     "optional"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/debian/mozc.git"
   ],
   "Version": [
-    "3.33.6133+ds1-0.2"
+    "3.33.6133+ds1-0.3"
   ]
 }
