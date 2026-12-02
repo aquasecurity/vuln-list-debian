@@ -6,16 +6,16 @@
     "librust-axum-server-dev"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-rust, librust-arc-swap-1+default-dev, librust-axum-dev (\u003c\u003c 0.9), librust-bytes-1+default-dev, librust-either-1+default-dev, librust-fs-err-3+default-dev, librust-fs-err-3+tokio-dev, librust-futures-util-0.3-dev, librust-http-1+default-dev, librust-http-body-1+default-dev, librust-http-body-util-0.1+default-dev, librust-hyper-1+default-dev, librust-hyper-1+full-dev, librust-hyper-1+http1-dev, librust-hyper-1+http2-dev, librust-hyper-1+server-dev, librust-hyper-util-0.1+default-dev, librust-hyper-util-0.1+server-auto-dev, librust-hyper-util-0.1+service-dev, librust-hyper-util-0.1+tokio-dev, librust-openssl-0.10+default-dev, librust-openssl-sys-0.9+default-dev, librust-pin-project-lite-0.2+default-dev, librust-rustls-0.23-dev, librust-rustls-pki-types-1+default-dev, librust-serial-test-3+default-dev, librust-tokio-1+default-dev, librust-tokio-1+full-dev, librust-tokio-1+macros-dev, librust-tokio-1+net-dev, librust-tokio-1+sync-dev, librust-tokio-openssl-0.6+default-dev, librust-tokio-rustls-0.26-dev, librust-tower-0.5+default-dev, librust-tower-0.5+util-dev, librust-tower-http-0.6+add-extension-dev, librust-tower-http-0.6+default-dev, librust-tower-service-0.3+default-dev"
+    "debhelper-compat (= 14), dh-sequence-rust, dh-sequence-single-binary, librust-arc-swap-1-dev, librust-axum-dev (\u003c\u003c 0.9), librust-bytes-1-dev, librust-either-1-dev, librust-fs-err-3-dev, librust-futures-util-0.3-dev, librust-http-1-dev, librust-http-body-1-dev, librust-http-body-util-0.1-dev, librust-hyper-1-dev, librust-hyper-util-0.1-dev, librust-openssl-0.10-dev, librust-openssl-sys-0.9-dev, librust-pin-project-lite-0.2-dev, librust-rustls-0.23-dev, librust-rustls-pki-types-1-dev, librust-tokio-1-dev, librust-tokio-openssl-0.6-dev, librust-tokio-rustls-0.26-dev, librust-tower-0.5-dev, librust-tower-http-0.6-dev, librust-tower-service-0.3-dev"
   ],
   "Checksums-Sha256": [
-    "7e33148f534b81dca28cb528b67fa15eb6ea5a941e4ad416d380eba6bbb2c44f 3598 rust-axum-server_0.8.0-4.dsc 878b55bafa0408168bfb100e4ff55ed8cb33d7e67f45f7f28ac75ccd5b4c6520 33698 rust-axum-server_0.8.0.orig.tar.gz 9f65ec2d2838d18c25258d9b07884f71938b2fa3928e29ee936589879b77deef 4868 rust-axum-server_0.8.0-4.debian.tar.xz"
+    "36829dd017d7da86cbedcdde4cb9398a7b6e29fb18125b6a0b4aff2059699dd7 2711 rust-axum-server_0.8.0-5.dsc 878b55bafa0408168bfb100e4ff55ed8cb33d7e67f45f7f28ac75ccd5b4c6520 33698 rust-axum-server_0.8.0.orig.tar.gz 53b30f2dfb26b34791bb6c4341678ff05b8976929670fce3e0e321ffe59f8a99 5172 rust-axum-server_0.8.0-5.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-axum-server"
   ],
   "Files": [
-    "5b04fbbf2a9ee7e08f59b5d5427b9ba8 3598 rust-axum-server_0.8.0-4.dsc dc11566c3b4892168639ad62f3744ede 33698 rust-axum-server_0.8.0.orig.tar.gz ceb4c0c9b78758520e34fc27a16de7c5 4868 rust-axum-server_0.8.0-4.debian.tar.xz"
+    "1958245b7b8061cbabeb8396cb144de9 2711 rust-axum-server_0.8.0-5.dsc dc11566c3b4892168639ad62f3744ede 33698 rust-axum-server_0.8.0.orig.tar.gz 86db2255f4509cd26444e6f6af4af24e 5172 rust-axum-server_0.8.0-5.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,16 +39,16 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.3"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "dh-rust, librust-axum-dev, librust-axum-server-0.8+default-dev, librust-axum-server-0.8+tls-openssl-dev, librust-axum-server-0.8+tls-rustls-dev, librust-axum-server-0.8-dev, librust-hyper-1+full-dev, librust-serial-test-3+default-dev, librust-tokio-1+full-dev, librust-tower-0.5+util-dev, librust-tower-http-0.6+add-extension-dev, librust-tower-http-0.6+default-dev"
+    "dh-rust, librust-axum-dev, librust-tower-http-0.6-dev"
   ],
   "Uploaders": [
-    "Blair Noctis \u003cncts@debian.org\u003e,"
+    "Blair Noctis \u003cncts@debian.org\u003e"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/debian/rust-axum-server"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/debian/rust-axum-server.git"
   ],
   "Version": [
-    "0.8.0-4"
+    "0.8.0-5"
   ]
 }

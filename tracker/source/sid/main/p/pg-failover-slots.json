@@ -3,19 +3,19 @@
     "any"
   ],
   "Binary": [
-    "postgresql-18-pg-failover-slots"
+    "postgresql-19-pg-failover-slots"
   ],
   "Build-Depends": [
-    "architecture-is-64-bit \u003c!pkg.postgresql.32-bit\u003e, debhelper-compat (= 13), libkrb5-dev, postgresql-all \u003c!nocheck\u003e, postgresql-server-dev-all"
+    "debhelper-compat (= 13), architecture-is-64-bit \u003c!pkg.postgresql.32-bit\u003e, libkrb5-dev, postgresql-all \u003c!nocheck\u003e, postgresql-server-dev-all"
   ],
   "Checksums-Sha256": [
-    "c1ba24182c4aa3bf4fc79f710e41b8623faadc10f841596972e9c3753620d4ef 2276 pg-failover-slots_1.2.1-2.dsc 7d6cb5792e91eb147d2ab10a6c45dc27aee59e7f20335640abbc3719fe37ebf3 19384 pg-failover-slots_1.2.1.orig.tar.gz ba6b8db56950f29eeabfe85db81f0a1023913451c86ddc19ddfcaf4fc102c069 3288 pg-failover-slots_1.2.1-2.debian.tar.xz"
+    "20b87fae503d1811bdb52aa1e3d8a8704c67ffa9b54a89965d13ff9d38d79f83 2293 pg-failover-slots_1.2.1-3.dsc 7d6cb5792e91eb147d2ab10a6c45dc27aee59e7f20335640abbc3719fe37ebf3 19384 pg-failover-slots_1.2.1.orig.tar.gz a3313179d4e7053a4440c78cf12de5930be073599b2ba44253cc9de75b6e4b57 4872 pg-failover-slots_1.2.1-3.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/pg-failover-slots"
   ],
   "Files": [
-    "1791214912fa410efedcaf28eaeca0c1 2276 pg-failover-slots_1.2.1-2.dsc 269fb591c4a9304d53895d11f762658c 19384 pg-failover-slots_1.2.1.orig.tar.gz 4dc893bbfe49712830f893044690187f 3288 pg-failover-slots_1.2.1-2.debian.tar.xz"
+    "898595ce74b4ea4669ec20e61e8a3f21 2293 pg-failover-slots_1.2.1-3.dsc 269fb591c4a9304d53895d11f762658c 19384 pg-failover-slots_1.2.1.orig.tar.gz a058ba33e57cab5e3bf27b062d335591 4872 pg-failover-slots_1.2.1-3.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -30,7 +30,7 @@
     "pg-failover-slots"
   ],
   "Package-List": [
-    "postgresql-18-pg-failover-slots deb database optional arch=any"
+    "postgresql-19-pg-failover-slots deb database optional arch=any"
   ],
   "Priority": [
     "optional"
@@ -45,7 +45,7 @@
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "libipc-run-perl, libtap-parser-sourcehandler-pgtap-perl, make"
+    "libipc-run-perl, libtap-parser-sourcehandler-pgtap-perl, postgresql-common-dev"
   ],
   "Uploaders": [
     "Marco Nenciarini \u003cmnencia@debian.org\u003e"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/postgresql/pg-failover-slots.git"
   ],
   "Version": [
-    "1.2.1-2"
+    "1.2.1-3"
   ]
 }
