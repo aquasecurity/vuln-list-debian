@@ -3,19 +3,22 @@
     "all"
   ],
   "Binary": [
-    "python3-fqdn"
+    "python3-fqdn, python-fqdn-doc"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-python3, python3-all, python3-pytest \u003c!nocheck\u003e, python3-setuptools"
+    "debhelper-compat (= 14), dh-sequence-python3, dh-sequence-sphinxdoc \u003c!nodoc\u003e, pybuild-plugin-pyproject, python3-all, python3-doc \u003c!nodoc\u003e, python3-myst-parser \u003c!nodoc\u003e, python3-pytest \u003c!nocheck\u003e, python3-setuptools, python3-setuptools-scm (\u003e= 8)"
   ],
   "Checksums-Sha256": [
-    "0a8266da441b90053bcaedb0a85b553f6bb60fd9a9a6ed24ac5b90887652edda 2076 python-fqdn_1.5.1-2.dsc a2c026226f1a1eaace81362fda27b3df479693aefe19f160d6c4c3a032add498 18334 python-fqdn_1.5.1.orig.tar.gz 815271edac28492783b01da453bdb827f942fdd89f68fb025134c5a8227618f5 2500 python-fqdn_1.5.1-2.debian.tar.xz"
+    "8294cba0c11069716e7ea400a95f7dd214582f5c10c650b81803056825b5ab2d 2099 python-fqdn_1.6.0-1.dsc 01ae49de3af6e1713d687c10aee5366cea5f0b726a3c0a5ecf2183c2b6bab58a 126768 python-fqdn_1.6.0.orig.tar.gz 839959c40afe01e8636dcd2aba064398672c3e6155763672dd9e49ec676b978b 3808 python-fqdn_1.6.0-1.debian.tar.xz"
+  ],
+  "Description": [
+    "Python library to validate fully qualified domain names (FQDNs) This package validates FQDNs conforming to the Internet Engineering Task Force (IETF) specification (RFC 1123 in particular). The design intent is to validate that a string would be traditionally acceptable as a public Internet hostname to RFC-conforming software. Configuration options can be used to obtain more relaxed checks."
   ],
   "Directory": [
     "pool/main/p/python-fqdn"
   ],
   "Files": [
-    "33757eb8d7be2c1ce376f667c692fe74 2076 python-fqdn_1.5.1-2.dsc 805d8be04461dd9f48eb7011d00c3b76 18334 python-fqdn_1.5.1.orig.tar.gz 01dc2e00b519101350cfbbf5e30eb36f 2500 python-fqdn_1.5.1-2.debian.tar.xz"
+    "5583c456175986ccfcd2ec954a282bec 2099 python-fqdn_1.6.0-1.dsc c4ba60a0ff124c0d7b0cc90aeeb60a82 126768 python-fqdn_1.6.0.orig.tar.gz c15a5624e54b69e557312c8d064a4d8d 3808 python-fqdn_1.6.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -30,7 +33,7 @@
     "python-fqdn"
   ],
   "Package-List": [
-    "python3-fqdn deb python optional arch=all"
+    "python-fqdn-doc deb doc optional arch=all profile=!nodoc profile:v1=!nodoc python3-fqdn deb python optional arch=all"
   ],
   "Priority": [
     "optional"
@@ -39,7 +42,7 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.6.2"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest-pkg-pybuild"
@@ -54,6 +57,6 @@
     "https://salsa.debian.org/python-team/packages/python-fqdn.git"
   ],
   "Version": [
-    "1.5.1-2"
+    "1.6.0-1"
   ]
 }
