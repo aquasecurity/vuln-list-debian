@@ -3,19 +3,19 @@
     "all"
   ],
   "Binary": [
-    "node-agent-base, node-args, node-basic-ftp, node-data-uri-to-buffer, node-degenerator, node-get-uri, node-http-proxy-agent, node-https-proxy-agent, node-pac-proxy-agent, node-pac-resolver, node-proxy, node-socks-proxy-agent, node-proxy-agent"
+    "node-agent-base, node-args, node-basic-ftp, node-data-uri-to-buffer, node-degenerator, node-get-uri, node-http-proxy-agent, node-https-proxy-agent, node-pac-proxy-agent, node-pac-resolver, node-proxy, node-proxy-agent-negotiate, node-socks-proxy-agent, node-proxy-agent"
   ],
   "Build-Depends": [
     "debhelper-compat (= 13), dh-sequence-nodejs, dh-nodejs, node-ast-types, node-data-uri-to-buffer, node-debug, node-escodegen, node-esprima, node-fs-extra, node-lru-cache (\u003e\u003e 10.0.1-2~), node-netmask, node-proxy-from-env, node-quickjs-emscripten, node-socks, node-typescript, node-types-estree, node-types-node (\u003e= 20.19.4~), ssl-cert"
   ],
   "Checksums-Sha256": [
-    "275f78e4400b2bdfa9f96155d7142b1242f9b91e951043973418a545b90bc6ea 4487 node-proxy-agents_0~2025070717+~cs16.2.9-1.dsc a6e8d2f8ae740b299b66071251575bd4e69af91ff5ddf32fe323b83e16a8fb77 58360 node-proxy-agents_0~2025070717+~cs16.2.9.orig-args.tar.xz f3d3aedfee8b8e663e75ccc8d73acf21e6d4727df0ad824bcf3174c0f112e31e 85944 node-proxy-agents_0~2025070717+~cs16.2.9.orig-basic-ftp.tar.xz 86b7beed4803048ff50732536dc4d6283b13120c617cbd3dd5831e004d8cce34 1948 node-proxy-agents_0~2025070717+~cs16.2.9.orig-types-args.tar.xz ec93ca1ce8d64d056f05fefa76ca9a4d1fc12575cb28dc4ba2123d91b242ff92 208396 node-proxy-agents_0~2025070717+~cs16.2.9.orig.tar.xz 5417c9f2083361e791c2d32bf1e569715d9cd67b3c6963b543a72272137167af 49608 node-proxy-agents_0~2025070717+~cs16.2.9-1.debian.tar.xz"
+    "7569bca5de76f781c49fe9bab31ca3b5a82f6ac3d38d16c5575732031d4da4da 4592 node-proxy-agents_0~2026111722+~cs16.2.13-1.dsc a6e8d2f8ae740b299b66071251575bd4e69af91ff5ddf32fe323b83e16a8fb77 58360 node-proxy-agents_0~2026111722+~cs16.2.13.orig-args.tar.xz b61d129b58f7f6a85347d17c8e0359aee6a99a9ee11bb17b8fd47c1f71fb00b7 90152 node-proxy-agents_0~2026111722+~cs16.2.13.orig-basic-ftp.tar.xz 86b7beed4803048ff50732536dc4d6283b13120c617cbd3dd5831e004d8cce34 1948 node-proxy-agents_0~2026111722+~cs16.2.13.orig-types-args.tar.xz 132a0eff9486041cc3fa8febc946ee3627928bd013f67b58a579f84f74a64b92 194332 node-proxy-agents_0~2026111722+~cs16.2.13.orig.tar.xz ef38fe4f8632fe4d6c8c00a06f1fb5451b9acf42f3f2ce20e3f3edf4d12bfec4 53936 node-proxy-agents_0~2026111722+~cs16.2.13-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/n/node-proxy-agents"
   ],
   "Files": [
-    "f5ba49d21315d12bf7fdb3fd4518dfad 4487 node-proxy-agents_0~2025070717+~cs16.2.9-1.dsc c93c1f90ee4d496ee08324f96f93ace8 58360 node-proxy-agents_0~2025070717+~cs16.2.9.orig-args.tar.xz 4bfd6bf85547ad16e37145ac7cf271c7 85944 node-proxy-agents_0~2025070717+~cs16.2.9.orig-basic-ftp.tar.xz 8e0052d60d18d531dddb3eb1d0e2479c 1948 node-proxy-agents_0~2025070717+~cs16.2.9.orig-types-args.tar.xz e8642b6014de7e6afc920112cc8aeabe 208396 node-proxy-agents_0~2025070717+~cs16.2.9.orig.tar.xz 99a0ecd1d9ebd7dc99b85a3aaf015060 49608 node-proxy-agents_0~2025070717+~cs16.2.9-1.debian.tar.xz"
+    "0b64508bee5cb0623734c646126fef4d 4592 node-proxy-agents_0~2026111722+~cs16.2.13-1.dsc c93c1f90ee4d496ee08324f96f93ace8 58360 node-proxy-agents_0~2026111722+~cs16.2.13.orig-args.tar.xz a9aae767dff475f9db3a81e869cbc865 90152 node-proxy-agents_0~2026111722+~cs16.2.13.orig-basic-ftp.tar.xz 8e0052d60d18d531dddb3eb1d0e2479c 1948 node-proxy-agents_0~2026111722+~cs16.2.13.orig-types-args.tar.xz 05be99b925f184fecdcc5b13ee40ced8 194332 node-proxy-agents_0~2026111722+~cs16.2.13.orig.tar.xz b569109d0d751137281d699f90a2c2c6 53936 node-proxy-agents_0~2026111722+~cs16.2.13-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -30,7 +30,7 @@
     "node-proxy-agents"
   ],
   "Package-List": [
-    "node-agent-base deb javascript optional arch=all node-args deb javascript optional arch=all node-basic-ftp deb javascript optional arch=all node-data-uri-to-buffer deb javascript optional arch=all node-degenerator deb javascript optional arch=all node-get-uri deb javascript optional arch=all node-http-proxy-agent deb javascript optional arch=all node-https-proxy-agent deb javascript optional arch=all node-pac-proxy-agent deb javascript optional arch=all node-pac-resolver deb javascript optional arch=all node-proxy deb javascript optional arch=all node-proxy-agent deb javascript optional arch=all node-socks-proxy-agent deb javascript optional arch=all"
+    "node-agent-base deb javascript optional arch=all node-args deb javascript optional arch=all node-basic-ftp deb javascript optional arch=all node-data-uri-to-buffer deb javascript optional arch=all node-degenerator deb javascript optional arch=all node-get-uri deb javascript optional arch=all node-http-proxy-agent deb javascript optional arch=all node-https-proxy-agent deb javascript optional arch=all node-pac-proxy-agent deb javascript optional arch=all node-pac-resolver deb javascript optional arch=all node-proxy deb javascript optional arch=all node-proxy-agent deb javascript optional arch=all node-proxy-agent-negotiate deb javascript optional arch=all node-socks-proxy-agent deb javascript optional arch=all"
   ],
   "Priority": [
     "optional"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/js-team/node-proxy-agents.git"
   ],
   "Version": [
-    "0~2025070717+~cs16.2.9-1"
+    "0~2026111722+~cs16.2.13-1"
   ]
 }
