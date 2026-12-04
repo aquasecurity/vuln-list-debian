@@ -9,16 +9,19 @@
     "libqt4-dev, qt4-qmake"
   ],
   "Build-Depends": [
-    "architecture-is-64-bit, qtbase5-dev, libqt5websockets5-dev, libqt5opengl5-dev, libqt5networkauth5-dev, libqt5svg5-dev, qtscript5-dev, qt5-qmake, qtchooser, qttools5-dev, zlib1g-dev, debhelper-compat (= 13), libxtst-dev, libsqlite3-dev, libproc2-dev"
+    "architecture-is-64-bit, debhelper-compat (= 13)"
+  ],
+  "Build-Depends-Arch": [
+    "cmake, qtbase5-dev, libqt5websockets5-dev, libqt5networkauth5-dev, libqt5svg5-dev, qtscript5-dev, qttools5-dev, zlib1g-dev, libxtst-dev, libsqlite3-dev, libglu1-mesa-dev"
   ],
   "Checksums-Sha256": [
-    "e504d93c40c6bd3750412aaa96e563db6bbe21ae920b3ffc12e0f4c2cb9bd6cd 2190 ugene_52.1+dfsg-1.1.dsc 6a0a96d627f334eb0158b3b4246493dc254a8d3b79f272c50c3bb14c972a64ed 17467504 ugene_52.1+dfsg.orig.tar.xz e872d85f7468650cce4a92331bbd14781e215896a4b52c79586feefaa93ecdc7 29496 ugene_52.1+dfsg-1.1.debian.tar.xz"
+    "2d6651cd77a6fda12955c62cfb2f6a29bda1151ab4fd2c37d2908b15225cb8ec 2394 ugene_53.1+dfsg-1.dsc c2eaae5dd37cb5b7ad998da09c38beffc40916f32fb4c62991cc160e5811bbde 18158704 ugene_53.1+dfsg.orig.tar.xz e57cb0a048cfdcc6f56b99e27aa3a83cf408b1c25048719914bdeffc74c546cf 34048 ugene_53.1+dfsg-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/u/ugene"
   ],
   "Files": [
-    "da4e64b3780e0ea9933ea892900b7ec7 2190 ugene_52.1+dfsg-1.1.dsc 90017e058716b90d5e94725fad4f6d1d 17467504 ugene_52.1+dfsg.orig.tar.xz 7ae77ab1094a67c51f874313b09654db 29496 ugene_52.1+dfsg-1.1.debian.tar.xz"
+    "41f63364973136785810344d9e350076 2394 ugene_53.1+dfsg-1.dsc c842d8f5a5d38fb5acd281de3954b23d 18158704 ugene_53.1+dfsg.orig.tar.xz dab2488db3dae12ce96d3b914859a991 34048 ugene_53.1+dfsg-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -42,7 +45,13 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.2"
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "file"
   ],
   "Uploaders": [
     "Steffen Moeller \u003cmoeller@debian.org\u003e, Andreas Tille \u003ctille@debian.org\u003e, Olivier Sallou \u003cosallou@debian.org\u003e, Pierre Gruet \u003cpgt@debian.org\u003e"
@@ -54,6 +63,6 @@
     "https://salsa.debian.org/med-team/ugene.git"
   ],
   "Version": [
-    "52.1+dfsg-1.1"
+    "53.1+dfsg-1"
   ]
 }
