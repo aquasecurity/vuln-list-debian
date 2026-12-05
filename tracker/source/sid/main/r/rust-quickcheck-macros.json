@@ -6,16 +6,19 @@
     "librust-quickcheck-macros-dev"
   ],
   "Build-Depends": [
-    "debhelper (\u003e= 12), dh-cargo (\u003e= 25), cargo:native \u003c!nocheck\u003e, rustc:native \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-proc-macro2-1+default-dev \u003c!nocheck\u003e, librust-quote-1+default-dev \u003c!nocheck\u003e, librust-syn-1+default-dev \u003c!nocheck\u003e, librust-syn-1+full-dev \u003c!nocheck\u003e"
+    "debhelper-compat (= 13), dh-sequence-cargo"
+  ],
+  "Build-Depends-Arch": [
+    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.85.0) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-proc-macro2-1+default-dev \u003c!nocheck\u003e, librust-quote-1+default-dev \u003c!nocheck\u003e, librust-syn-2+default-dev \u003c!nocheck\u003e, librust-syn-2+full-dev \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "42d6599b247778f98fac41358eefdcdb3e8d066d414d099ae2aa24e3879bb86f 1892 rust-quickcheck-macros_1.0.0-2.dsc b22a693222d716a9587786f37ac3f6b4faedb5b80c23914e7303ff5a1d8016e9 5275 rust-quickcheck-macros_1.0.0.orig.tar.gz df520a54839fb2ea53f0bc2e9e53fdef8b3eb6ec1683090227da852c2b820a57 3148 rust-quickcheck-macros_1.0.0-2.debian.tar.xz"
+    "40452fc4e09b506b6020ef5326a8ca5c5f03dd63f5db7e536d90a021bb725002 2544 rust-quickcheck-macros_1.2.0-1.dsc a9a28b8493dd664c8b171dd944da82d933f7d456b829bfb236738e1fe06c5ba4 13790 rust-quickcheck-macros_1.2.0.orig.tar.gz 74f5d64ae22eeee62683a2e046813f3682fb2d8fe3453e808243d5fce75c9070 3380 rust-quickcheck-macros_1.2.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-quickcheck-macros"
   ],
   "Files": [
-    "ddc193867fffe4fb4d3f3de6758753bd 1892 rust-quickcheck-macros_1.0.0-2.dsc ba6b16a78948167d8e35b712cdc26d41 5275 rust-quickcheck-macros_1.0.0.orig.tar.gz f7ca53bae349ab88bbb4ca8e1e8b0cc3 3148 rust-quickcheck-macros_1.0.0-2.debian.tar.xz"
+    "703fb2b1dee92d8802b2c752e91d442b 2544 rust-quickcheck-macros_1.2.0-1.dsc 7f3758f115c348806c1d443a54b52aa4 13790 rust-quickcheck-macros_1.2.0.orig.tar.gz 1585b6161c98a3cc2ec0c878a77954d4 3380 rust-quickcheck-macros_1.2.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,13 +42,13 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.5.1"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "dh-cargo, librust-quickcheck-1+default-dev"
+    "dh-cargo, librust-quickcheck-1+default-dev, rustc"
   ],
   "Uploaders": [
     "Ximin Luo \u003cinfinity0@debian.org\u003e, Daniel Kahn Gillmor \u003cdkg@fifthhorseman.net\u003e"
@@ -57,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/quickcheck-macros]"
   ],
   "Version": [
-    "1.0.0-2"
+    "1.2.0-1"
   ]
 }

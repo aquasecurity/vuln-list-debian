@@ -6,22 +6,22 @@
     "python3-neo"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-python3, ipython3, pybuild-plugin-pyproject, python3-all, python3-matplotlib, python3-nixio \u003c!nocheck\u003e, python3-numpy, python3-pickleshare, python3-pil, python3-pydata-sphinx-theme, python3-pytest, python3-quantities (\u003e= 0.16.1~), python3-setuptools, python3-sphinx, python3-sphinx-design, python3-sphinx-inline-tabs"
+    "debhelper-compat (= 14), dh-sequence-single-binary, dh-sequence-python3, git \u003c!nocheck\u003e, ipython3, pybuild-plugin-pyproject, python3-all, python3-dateutil \u003c!nocheck\u003e, python3-h5py \u003c!nocheck\u003e, python3-igor2 (\u003e= 0.5.9-3) \u003c!nocheck\u003e, python3-joblib \u003c!nocheck\u003e, python3-matplotlib \u003c!nocheck\u003e, python3-nixio \u003c!nocheck\u003e, python3-pynwb \u003c!nocheck\u003e, python3-numpy, python3-pickleshare, python3-pil \u003c!nocheck\u003e, python3-pydata-sphinx-theme, python3-pytest, python3-quantities (\u003e= 0.16.4~), python3-scipy \u003c!nocheck\u003e, python3-tqdm \u003c!nocheck\u003e, python3-setuptools, python3-sphinx, python3-sphinx-design, python3-sphinx-inline-tabs"
   ],
   "Checksums-Sha256": [
-    "d58e4e8544db5b6c31958dd88cdfacf915765f657dc1a1078cffd75cdb573a03 2390 neo_0.14.4-2.dsc cbe24031c514543005ec698d8fe024b95a0839e9efd469bf6f8290dc3d86b3b5 5085927 neo_0.14.4.orig.tar.gz b2c7e074bd5ecaa6243eefa433ca39759167d0f81518eaf445183e8330909d78 8424 neo_0.14.4-2.debian.tar.xz"
+    "83081f628fe0ea05c1355f8074fa5bffb3d8be56f7454e6d1a35ab654f45d07a 2675 neo_0.14.6-1.dsc 450ee8704c61929ca85ce0e62c338c3c461c2325318703627d8a573f23779ab6 5119508 neo_0.14.6.orig.tar.gz 137d2c044161074f6a8b29e873a2ba83b1589d216ee7ce404f898a90a5740394 8928 neo_0.14.6-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/n/neo"
   ],
   "Files": [
-    "bd8b62bba74a581ca2911506f3db73c3 2390 neo_0.14.4-2.dsc e95e49671c3a764a6a72258d9cc01155 5085927 neo_0.14.4.orig.tar.gz 1d1a64d66ce0366c70d2c21fc35ffa19 8424 neo_0.14.4-2.debian.tar.xz"
+    "5407fd8d323ea5a647bb6904980baec9 2675 neo_0.14.6-1.dsc 59dc73445e4150ada241facec9a966b0 5119508 neo_0.14.6.orig.tar.gz d18ec1bca3926837583364ea60ffc21e 8928 neo_0.14.6-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Homepage": [
-    "https://neuralensemble.org/trac/neo"
+    "https://neuralensemble.org/neo"
   ],
   "Maintainer": [
     "Debian Med Packaging Team \u003cdebian-med-packaging@lists.alioth.debian.org\u003e"
@@ -42,13 +42,13 @@
     "4.7.4"
   ],
   "Testsuite": [
-    "autopkgtest"
+    "autopkgtest, autopkgtest-pkg-pybuild"
   ],
   "Testsuite-Triggers": [
-    "python3-all, python3-pytest"
+    "@builddeps@, python3-datalad"
   ],
   "Uploaders": [
-    "Michael Hanke \u003cmih@debian.org\u003e, Yaroslav Halchenko \u003cdebian@onerussian.com\u003e, Étienne Mollier \u003cemollier@debian.org\u003e"
+    "Michael Hanke \u003cmih@debian.org\u003e, Yaroslav Halchenko \u003cdebian@onerussian.com\u003e, Étienne Mollier \u003cemollier@debian.org\u003e,"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/med-team/neo"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/med-team/neo.git"
   ],
   "Version": [
-    "0.14.4-2"
+    "0.14.6-1"
   ]
 }
