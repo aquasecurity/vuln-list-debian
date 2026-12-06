@@ -1,30 +1,30 @@
 {
   "Architecture": [
-    "all"
+    "any all"
   ],
   "Binary": [
-    "golang-github-cilium-ebpf-dev"
+    "golang-github-cilium-ebpf-dev, bpf2go"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), dh-sequence-golang, dpkg-build-api (= 1), golang-any (\u003e= 2:1.24~), golang-github-go-quicktest-qt-dev, golang-github-jsimonetti-rtnetlink-dev, golang-golang-x-sync-dev, golang-golang-x-sys-dev (\u003e= 0.37.0~)"
+    "debhelper-compat (= 14), dh-go, dpkg-build-api (= 1), golang-any (\u003e= 2:1.24~), golang-github-go-quicktest-qt-dev, golang-github-google-go-cmp-dev, golang-github-jsimonetti-rtnetlink-dev, golang-golang-x-sync-dev, golang-golang-x-sys-dev (\u003e= 0.37.0~), help2man \u003c!nodoc\u003e"
   ],
   "Checksums-Sha256": [
-    "dd6686db463c376aac598d25d44aca8efcf9dab675e341001be8978e78c8b787 2707 golang-github-cilium-ebpf_0.22.0+ds1-1.dsc fb27de908d9ea4f285259989e04811d002574be59f49fda80888570651d666c3 2087580 golang-github-cilium-ebpf_0.22.0+ds1.orig.tar.xz 86efc41fcd7110f59dc0146e334b132ed6361445e07913ca0fd9bac3f81d9ab8 6916 golang-github-cilium-ebpf_0.22.0+ds1-1.debian.tar.xz"
+    "db6bd9dee40b5d95aadfe0376f4374f33d46d2ee2cb618088cf833783a3b11a9 2794 golang-github-cilium-ebpf_0.22.0+ds3-1.dsc a7c43001ad282d853149d4c7a172afa480a0b66316023c6507981d317b480c75 1917632 golang-github-cilium-ebpf_0.22.0+ds3.orig.tar.xz e00f2a5f230198c673f7a8dcad97ee7df95f1bf1bdae94b049d8a80258f70e25 7412 golang-github-cilium-ebpf_0.22.0+ds3-1.debian.tar.xz"
   ],
   "Dgit": [
-    "df562159e2f77412370b0985984e4fd18848fea7 debian archive/debian/0.22.0+ds1-1 https://git.dgit.debian.org/golang-github-cilium-ebpf"
+    "2b5c45a49780873c5f85776e43eb3c3c9f7d82a0 debian archive/debian/0.22.0+ds3-1 https://git.dgit.debian.org/golang-github-cilium-ebpf"
   ],
   "Directory": [
     "pool/main/g/golang-github-cilium-ebpf"
   ],
   "Files": [
-    "78eb44888d661011ee6fd44100f8ae81 2707 golang-github-cilium-ebpf_0.22.0+ds1-1.dsc 8a60e94f5542c07058439969626ab21d 2087580 golang-github-cilium-ebpf_0.22.0+ds1.orig.tar.xz 95f489dfef82853a256ddb2870ce62c9 6916 golang-github-cilium-ebpf_0.22.0+ds1-1.debian.tar.xz"
+    "832ef69f7d08b7c0a07f14463adfebcd 2794 golang-github-cilium-ebpf_0.22.0+ds3-1.dsc 79d1734ec2e24e9df18d171523b37619 1917632 golang-github-cilium-ebpf_0.22.0+ds3.orig.tar.xz 8b9c9e1661418cd84b49bb753da5c422 7412 golang-github-cilium-ebpf_0.22.0+ds3-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=3ebd0e61723dc7b8d5f47e9b58f5305e0e4b7c63 fp=a3cc9c870b9d310abad4cf2f51722b08fe4745a2"
+    "tag=805dcc8590161a0a73f7e306f55bacdc0284d35e fp=a3cc9c870b9d310abad4cf2f51722b08fe4745a2"
   ],
   "Git-Tag-Tagger": [
     "Simon Josefsson \u003csimon@josefsson.org\u003e"
@@ -42,7 +42,7 @@
     "golang-github-cilium-ebpf"
   ],
   "Package-List": [
-    "golang-github-cilium-ebpf-dev deb golang optional arch=all"
+    "bpf2go deb devel optional arch=any golang-github-cilium-ebpf-dev deb golang optional arch=all"
   ],
   "Priority": [
     "extra"
@@ -66,6 +66,6 @@
     "https://salsa.debian.org/go-team/packages/golang-github-cilium-ebpf.git"
   ],
   "Version": [
-    "0.22.0+ds1-1"
+    "0.22.0+ds3-1"
   ]
 }

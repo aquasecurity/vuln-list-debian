@@ -6,16 +6,16 @@
     "neovim-which-key"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-vim-addon"
+    "debhelper-compat (= 14), dh-sequence-vim-addon, neovim \u003c!nocheck\u003e, neovim-mini.test \u003c!nocheck\u003e, lua-luassert \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "6d18af4a042e9e6510038fae3f0ca2e800fd91b9b9a536bfa8e7f5c0c2fc80bc 2097 neovim-which-key_3.17.0-2.dsc a51ad3f58578c8bbd45045c23679bcd5d303d3029de506468cf225419cfedcd4 73547 neovim-which-key_3.17.0.orig.tar.gz a10702cfdcc739c70c82d5b63f034499a724b00f271f1d1fec9ae0183f05607b 2360 neovim-which-key_3.17.0-2.debian.tar.xz"
+    "1092c156a1ee5d33d6596d69d01754dc3d4cf8513d61723a4d3b9fe53d0b04b2 2221 neovim-which-key_3.17.0-3.dsc a51ad3f58578c8bbd45045c23679bcd5d303d3029de506468cf225419cfedcd4 73547 neovim-which-key_3.17.0.orig.tar.gz 434244d32cb611e8ca78af1ffa72be4a44aa4a80e12548d3b23052b2ed64c38b 3192 neovim-which-key_3.17.0-3.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/n/neovim-which-key"
   ],
   "Files": [
-    "f5b8338e343e5eb61c757b656f7ca6aa 2097 neovim-which-key_3.17.0-2.dsc 5e5cd284f9ecbeb60dd36a92e531211f 73547 neovim-which-key_3.17.0.orig.tar.gz c966e7b9093bf87dc92e558ceb879c25 2360 neovim-which-key_3.17.0-2.debian.tar.xz"
+    "c7798d9312fcf2125da2c3a0127be67f 2221 neovim-which-key_3.17.0-3.dsc 5e5cd284f9ecbeb60dd36a92e531211f 73547 neovim-which-key_3.17.0.orig.tar.gz f5940f58a8986afe5a2979ca7bed9f2c 3192 neovim-which-key_3.17.0-3.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,10 +39,13 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.2"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "lua-luassert, neovim-mini.test"
   ],
   "Uploaders": [
     "Matheus Souza Zanzin \u003cmahzze.dev@gmail.com\u003e, Sérgio de Almeida Cipriano Júnior \u003ccipriano@debian.org\u003e"
@@ -54,6 +57,6 @@
     "https://salsa.debian.org/vim-team/neovim-which-key.git"
   ],
   "Version": [
-    "3.17.0-2"
+    "3.17.0-3"
   ]
 }
