@@ -3,22 +3,22 @@
     "any all"
   ],
   "Binary": [
-    "libopenshot-dev, libopenshot28, libopenshot-doc, python3-openshot"
+    "libopenshot-dev, libopenshot33, libopenshot-doc, python3-openshot, ruby-openshot"
   ],
   "Build-Depends": [
-    "cmake, cppzmq-dev, debhelper-compat (= 13), dh-sequence-python3, dpkg-dev (\u003e= 1.22.5), ffmpeg, libasound2-dev, libavcodec-dev, libavdevice-dev, libavformat-dev, libavutil-dev, libjsoncpp-dev, libmagick++-7.q16-dev, libopenshot-audio-dev (\u003e= 0.5.0), libqt5svg5-dev, libswresample-dev, libswscale-dev, libunittest++-dev, pkgconf, python3-dev, python3-setuptools, qtbase5-dev, qtmultimedia5-dev, ruby-dev, swig"
+    "debhelper-compat (= 14), dh-sequence-python3, catch2 \u003c!nocheck\u003e, cmake, dpkg-dev (\u003e= 1.22.5), ffmpeg, libopencv-dev, libprotobuf-dev, protobuf-compiler, libasound2-dev, libbabl-dev, libavcodec-dev, libavdevice-dev, libavformat-dev, libavutil-dev, libglib2.0-dev, libjsoncpp-dev, libmagick++-7.q16-dev, libopenshot-audio-dev (\u003e= 1.0.2), libpipewire-0.3-dev, libswresample-dev, libswscale-dev, pkgconf, python3-dev, qt6-base-dev, qt6-svg-dev, qt6-svg-plugins \u003c!nocheck\u003e, ruby-dev, swig"
   ],
   "Build-Depends-Indep": [
     "doxygen \u003c!nodoc\u003e"
   ],
   "Checksums-Sha256": [
-    "3139c339874a1db129c06cbbceacf9e25d27c3a80d03740ea7abb18cde9eb4e7 2835 libopenshot_0.5.0+dfsg1-2.1.dsc 5115d3323769f03cf7ef804cc514945c0872bebb49d88ddf705bcc76a25ec7ea 25343492 libopenshot_0.5.0+dfsg1.orig.tar.xz 5022e252b510d474ffec0497fa9b147c27fbd728ccab93fdc442cf733e38263e 11800 libopenshot_0.5.0+dfsg1-2.1.debian.tar.xz"
+    "4afac01e318607660ffcb168be305b86c660d6779036f0b05a886252e28d1b0a 2955 libopenshot_1.1.1+dfsg1-1.dsc 90d9ed897e510cb2aaae9f1a2e1db9ccd0c727b6fbd7f52fdcec6f9f40069e18 25561704 libopenshot_1.1.1+dfsg1.orig.tar.xz 85ef2e8b9a2ac8d5cf697d3dc1b4c5a13d7570bb5f6dd2bd2d26f52f61985644 16864 libopenshot_1.1.1+dfsg1-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/libo/libopenshot"
   ],
   "Files": [
-    "ac4214d2c6559ebba4680be3a48e229b 2835 libopenshot_0.5.0+dfsg1-2.1.dsc b1f605349349c0c265d67fda61c22935 25343492 libopenshot_0.5.0+dfsg1.orig.tar.xz a27369bbfcc853f53e9196b847bf9bc4 11800 libopenshot_0.5.0+dfsg1-2.1.debian.tar.xz"
+    "195623465a98024d38874145142200e0 2955 libopenshot_1.1.1+dfsg1-1.dsc c232679781d2ffb5fda165b6855bdaad 25561704 libopenshot_1.1.1+dfsg1.orig.tar.xz 85eae05e4c6d03d85e2f192a2ce37bd7 16864 libopenshot_1.1.1+dfsg1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -33,7 +33,7 @@
     "libopenshot"
   ],
   "Package-List": [
-    "libopenshot-dev deb libdevel optional arch=any libopenshot-doc deb doc optional arch=all profile=!nodoc profile:v1=!nodoc libopenshot28 deb libs optional arch=any python3-openshot deb python optional arch=any"
+    "libopenshot-dev deb libdevel optional arch=any libopenshot-doc deb doc optional arch=all profile=!nodoc profile:v1=!nodoc libopenshot33 deb libs optional arch=any python3-openshot deb python optional arch=any ruby-openshot deb ruby optional arch=any"
   ],
   "Priority": [
     "optional"
@@ -42,13 +42,13 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.3"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "build-essential, cmake, cppzmq-dev, libavcodec-dev, libavformat-dev, libjsoncpp-dev, libswscale-dev, pkgconf, qtbase5-dev, qtmultimedia5-dev"
+    "build-essential, cmake, libavcodec-dev, libavformat-dev, libjsoncpp-dev, libswscale-dev, pkgconf, qt6-base-dev"
   ],
   "Uploaders": [
     "Anton Gladky \u003cgladk@debian.org\u003e"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/multimedia-team/libopenshot.git"
   ],
   "Version": [
-    "0.5.0+dfsg1-2.1"
+    "1.1.1+dfsg1-1"
   ]
 }
