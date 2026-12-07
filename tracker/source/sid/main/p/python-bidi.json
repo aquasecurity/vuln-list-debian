@@ -1,24 +1,33 @@
 {
   "Architecture": [
-    "all"
+    "any all"
   ],
   "Binary": [
     "python3-bidi, python-bidi-doc"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-python3, python3-all, python3-pytest, python3-setuptools, python3-sphinx"
+    "debhelper-compat (= 13), dh-sequence-python3, librust-pyo3-dev, librust-unicode-bidi-dev, pybuild-plugin-pyproject, python3-all, python3-maturin, python3-pytest, python3-setuptools, python3-setuptools-rust, python3-sphinx"
   ],
   "Checksums-Sha256": [
-    "780e79242d1e85705ee60769c0a53658db1e6d58ca6f57e211dcc373138520a3 2180 python-bidi_0.4.2-8.dsc 5347f71e82b3e9976dc657f09ded2bfe39ba8d6777ca81a5b2c56c30121c496e 40373 python-bidi_0.4.2.orig.tar.gz d9fdf6ce623f551b56a5da0caa58b6120768aecb2c5138584b79388cbb55f04d 3616 python-bidi_0.4.2-8.debian.tar.xz"
+    "1c798ff164d025a5f9fab6b38c0d8f7208f0b341d8e7b8013ca3266f7cfa4b2b 2520 python-bidi_0.6.12-1.dsc bef41af9bfd16fc6cfc31d8b72a87023b52b5ebd468d9ff2f331a6843b2dad82 57214 python-bidi_0.6.12.orig.tar.gz f9c57ae81c1bace3b68a56776b3710fb5dc2b93b4f0450e1f87d976d61268b1c 3188 python-bidi_0.6.12-1.debian.tar.xz"
+  ],
+  "Dgit": [
+    "c438b1c0a3bd84940d4488c9c5452db48b7e57f6 debian archive/debian/0.6.12-1 https://git.dgit.debian.org/python-bidi"
   ],
   "Directory": [
     "pool/main/p/python-bidi"
   ],
   "Files": [
-    "5f18e59e375a32137356314d2c8138a0 2180 python-bidi_0.4.2-8.dsc a5af2ab2913eccbf9033ed3ce21b08c0 40373 python-bidi_0.4.2.orig.tar.gz 531db7eb1e85f736208642182fba865f 3616 python-bidi_0.4.2-8.debian.tar.xz"
+    "5b33c1d707a28ebfacb60d171d826045 2520 python-bidi_0.6.12-1.dsc 5810e07f11955b559e6536f8dc31d553 57214 python-bidi_0.6.12.orig.tar.gz ade6cdd79aefe06d8fe5d782309897b0 3188 python-bidi_0.6.12-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
+  ],
+  "Git-Tag-Info": [
+    "tag=7a371bb31753e2bdf81a030f181d026c2668ec69 fp=9fdad37b09f913b996aa86adb490e3df337f3213"
+  ],
+  "Git-Tag-Tagger": [
+    "Martin \u003cdebacle@debian.org\u003e"
   ],
   "Homepage": [
     "https://github.com/MeirKriheli/python-bidi"
@@ -30,7 +39,7 @@
     "python-bidi"
   ],
   "Package-List": [
-    "python-bidi-doc deb python optional arch=all python3-bidi deb python optional arch=all"
+    "python-bidi-doc deb python optional arch=all python3-bidi deb python optional arch=any"
   ],
   "Priority": [
     "optional"
@@ -42,10 +51,7 @@
     "4.1.3"
   ],
   "Testsuite": [
-    "autopkgtest"
-  ],
-  "Testsuite-Triggers": [
-    "python3-pytest"
+    "autopkgtest-pkg-pybuild"
   ],
   "Uploaders": [
     "Martin \u003cdebacle@debian.org\u003e"
@@ -57,6 +63,6 @@
     "https://salsa.debian.org/python-team/packages/python-bidi.git"
   ],
   "Version": [
-    "0.4.2-8"
+    "0.6.12-1"
   ]
 }

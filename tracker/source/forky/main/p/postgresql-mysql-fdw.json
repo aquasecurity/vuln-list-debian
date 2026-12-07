@@ -6,16 +6,16 @@
     "postgresql-19-mysql-fdw"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), architecture-is-64-bit \u003c!pkg.postgresql.32-bit\u003e, default-libmysqlclient-dev | libmysqlclient-dev, postgresql-server-dev-all (\u003e= 217~)"
+    "debhelper-compat (= 13), architecture-is-64-bit \u003c!pkg.postgresql.32-bit\u003e, libmariadb-dev-compat | libmysqlclient-dev, postgresql-server-dev-all (\u003e= 217~)"
   ],
   "Checksums-Sha256": [
-    "a2e2eab32cb03a7cd6780d82e9a18fbb33be716baf964de5b2c99cbf11bbcc90 2341 postgresql-mysql-fdw_2.10-1.dsc da2305404be7e9267607b917b882274449555bd32560e02e1359e5e6f81c2999 213767 postgresql-mysql-fdw_2.10.orig.tar.gz c13549bdd5f23816c8691ef09f9adde9192c9906470e1e556ab1a67f47ea1711 5148 postgresql-mysql-fdw_2.10-1.debian.tar.xz"
+    "7ee4c4091105154c2367e10a608da3379186c32f82ca06bd8e065d1289bd40a9 2373 postgresql-mysql-fdw_2.10.0-2.dsc da2305404be7e9267607b917b882274449555bd32560e02e1359e5e6f81c2999 213767 postgresql-mysql-fdw_2.10.0.orig.tar.gz 466907629d3dddf403f6f154ed0bb25016c010119addfa6bbdd0bed92c4a4ec4 5296 postgresql-mysql-fdw_2.10.0-2.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/postgresql-mysql-fdw"
   ],
   "Files": [
-    "c75682e2b84aef55f48f55878846237c 2341 postgresql-mysql-fdw_2.10-1.dsc ac95f3ce0d45a4636174346d55405e01 213767 postgresql-mysql-fdw_2.10.orig.tar.gz a10fbfd3232839e6a9d2ea67c2ffcb69 5148 postgresql-mysql-fdw_2.10-1.debian.tar.xz"
+    "e7a1f843381679941bf5ef8ae8b9e35b 2373 postgresql-mysql-fdw_2.10.0-2.dsc ac95f3ce0d45a4636174346d55405e01 213767 postgresql-mysql-fdw_2.10.0.orig.tar.gz 89c52fb53441d50f253d5240dc1d843b 5296 postgresql-mysql-fdw_2.10.0-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -45,7 +45,7 @@
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "default-mysql-server, locales-all, mysql-server, postgresql-common-dev"
+    "default-mysql-server, locales-all, mariadb-server-compat, mysql-server, postgresql-common-dev"
   ],
   "Uploaders": [
     "Markus Wanner \u003cmarkus.wanner@datahouse.ch\u003e, Christoph Berg \u003cmyon@debian.org\u003e"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/postgresql/postgresql-mysql-fdw.git"
   ],
   "Version": [
-    "2.10-1"
+    "2.10.0-2"
   ]
 }
