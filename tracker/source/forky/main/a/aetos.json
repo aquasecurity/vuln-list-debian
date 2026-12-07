@@ -6,19 +6,19 @@
     "aetos, aetos-doc"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 11), dh-python, openstack-pkg-tools, python3-all, python3-pbr, python3-setuptools, python3-sphinx"
+    "debhelper-compat (= 11), dh-python, openstack-pkg-tools (\u003e= 160~), python3-all, python3-pbr, python3-setuptools, python3-sphinx"
   ],
   "Build-Depends-Indep": [
     "python3-keystonemiddleware, python3-lxml, python3-observabilityclient (\u003e= 1.1.0), python3-openstackdocstheme \u003c!nodoc\u003e, python3-oslo.config, python3-oslo.i18n, python3-oslo.log, python3-oslo.middleware, python3-oslo.policy, python3-oslo.utils, python3-oslotest, python3-paste, python3-pastedeploy, python3-pecan, python3-reno \u003c!nodoc\u003e, python3-sphinxcontrib-pecanwsme, python3-stestr, python3-testtools, python3-webtest, python3-wsme, subunit"
   ],
   "Checksums-Sha256": [
-    "d7d9e708df9c453acbeb6d2a13c3cfcd252be60f3abafb18b20f37926552188d 2487 aetos_3.0.0-2.dsc 75bf9a8f1ce91deb68c3b9619af6c8e7876b1160b88d39fad8f1001da71f8333 32584 aetos_3.0.0.orig.tar.xz 1b7401b3b77ed7242cb8015d9aeba5f6db2b21663e92ccdc83592e6e68e4cb64 5188 aetos_3.0.0-2.debian.tar.xz"
+    "ecdc8b87733bed0be17235395721cb2bc4d184a8e528ed964dce9ec3db7870af 2552 aetos_3.0.0-3.dsc 75bf9a8f1ce91deb68c3b9619af6c8e7876b1160b88d39fad8f1001da71f8333 32584 aetos_3.0.0.orig.tar.xz cec4e9f1fac516a3497a0126980e26596e040fffe3e2576ab5296a6a8905e049 5848 aetos_3.0.0-3.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/a/aetos"
   ],
   "Files": [
-    "374fc246f97c80fde5d4abc4a6d15444 2487 aetos_3.0.0-2.dsc da961a63dcbc558f9f125054a3bbce26 32584 aetos_3.0.0.orig.tar.xz a8bac60328d2498892c150205fddfa65 5188 aetos_3.0.0-2.debian.tar.xz"
+    "a892ad1360aa1e5a8c78ce78e6533589 2552 aetos_3.0.0-3.dsc da961a63dcbc558f9f125054a3bbce26 32584 aetos_3.0.0.orig.tar.xz a384e8bd0f07de56afe25327c9d2511b 5848 aetos_3.0.0-3.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -44,6 +44,12 @@
   "Standards-Version": [
     "4.7.2"
   ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "@builddeps@"
+  ],
   "Uploaders": [
     "Thomas Goirand \u003czigo@debian.org\u003e"
   ],
@@ -54,6 +60,6 @@
     "https://salsa.debian.org/openstack-team/services/aetos.git"
   ],
   "Version": [
-    "3.0.0-2"
+    "3.0.0-3"
   ]
 }
