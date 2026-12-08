@@ -3,22 +3,22 @@
     "any"
   ],
   "Binary": [
-    "librust-vtracer-dev, vtracer"
+    "librust-vtracer-dev"
   ],
   "Build-Depends": [
     "debhelper-compat (= 13), dh-sequence-cargo"
   ],
   "Build-Depends-Arch": [
-    "cargo:native, rustc:native, libstd-rust-dev, librust-clap-2+default-dev (\u003e= 2.33.3), librust-fastrand-2+default-dev (\u003e= 2.3), librust-image-0.25+default-dev, librust-visioncortex+default-dev (\u003c\u003c 0.10), librust-visioncortex+default-dev (\u003e= 0.8.8)"
+    "cargo:native \u003c!nocheck\u003e, rustc:native \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-flo-curves-0.8+default-dev \u003c!nocheck\u003e, librust-visioncortex-0.9+default-dev (\u003e= 0.9.3) \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "b171f304b95e491746793c5ba11aacc6ddbb176978d205c25bcd9022f54208e8 2402 rust-vtracer_0.6.5-2.dsc c2307187c5c99e7387f3158a29b0be541b99b06c5c492598b77644bf5603bd0c 21241 rust-vtracer_0.6.5.orig.tar.gz 45bf9c48f687da6c50872820587b164f6a9eaaad2e0e20ecd2a9e3c9d271b628 4480 rust-vtracer_0.6.5-2.debian.tar.xz"
+    "780fad36f3741919befad721fa9e427371cd51b6a864e8f3068832ff7f8f4e09 1750 rust-vtracer_1.0.0-1.dsc 8f58e18e5f56ddc43c756665544fa08c166a71561673c2265a3720f0e3234325 102242 rust-vtracer_1.0.0.orig.tar.gz ddc0ed05a65a64250e77a9daabf3022c3a0bfb735a415600ba28275634653cc8 3840 rust-vtracer_1.0.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-vtracer"
   ],
   "Files": [
-    "f99c9c90cb91057e7fba837c18b75465 2402 rust-vtracer_0.6.5-2.dsc 8435dbe874eb1e3b1a0396fa70fd535e 21241 rust-vtracer_0.6.5.orig.tar.gz ae63bcec9bb788187683c305e5110fcb 4480 rust-vtracer_0.6.5-2.debian.tar.xz"
+    "4eb23e540c566d66ecca4a3c251b9f98 1750 rust-vtracer_1.0.0-1.dsc 776d36a65da47424b505706cbf4a5ef6 102242 rust-vtracer_1.0.0.orig.tar.gz 31d6352956ea5e73b000a91386403238 3840 rust-vtracer_1.0.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -33,7 +33,7 @@
     "rust-vtracer"
   ],
   "Package-List": [
-    "librust-vtracer-dev deb rust optional arch=any vtracer deb graphics optional arch=any"
+    "librust-vtracer-dev deb rust optional arch=any"
   ],
   "Priority": [
     "optional"
@@ -48,7 +48,7 @@
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "dh-cargo, rustc"
+    "dh-cargo, librust-image-0.25+jpeg-dev, librust-resvg-0.48+default-dev, rustc"
   ],
   "Uploaders": [
     "Michele Cane \u003cmichele.cane@proton.me\u003e"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/vtracer]"
   ],
   "Version": [
-    "0.6.5-2"
+    "1.0.0-1"
   ]
 }
