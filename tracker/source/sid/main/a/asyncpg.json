@@ -6,16 +6,19 @@
     "python3-asyncpg"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), dh-python, cython3 (\u003e= 3.1.6), pybuild-plugin-pyproject, python3-all-dev, python3-distro, python3-packaging, python3-setuptools, python3-pytest \u003c!nocheck\u003e, postgresql \u003c!nocheck\u003e, postgresql-common \u003c!nocheck\u003e, libpq-dev \u003c!nocheck\u003e, python3-uvloop \u003c!nocheck\u003e"
+    "debhelper-compat (= 14), dh-sequence-python3, cython3 (\u003e= 3.2.1), pybuild-plugin-pyproject, python3-all-dev, python3-distro, python3-packaging, python3-setuptools"
+  ],
+  "Build-Depends-Arch": [
+    "python3-pytest \u003c!nocheck\u003e, postgresql \u003c!nocheck\u003e, postgresql-common \u003c!nocheck\u003e, libpq-dev \u003c!nocheck\u003e, python3-uvloop \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "5a2f7538ce785e42e2a1702017e03d76624509149862f581a4c9efe6a05e5bd0 2222 asyncpg_0.31.0-1.dsc c989386c83940bfbd787180f2b1519415e2d3d6277a70d9d0f0145ac73500735 993667 asyncpg_0.31.0.orig.tar.gz d8711c6e49e8de5cf2a7a8913807a817d2ea86b8c04b9c1969009349ca0fde1c 9504 asyncpg_0.31.0-1.debian.tar.xz"
+    "432acd637a46a5077c63afabbcf89deb945887a82d331d5b4965fd9f0e3ca472 2255 asyncpg_0.32.0-1.dsc 45e64e56714d888330b884aad1dfb363d0bf43fb343e3d1a8968525f3bade478 1075156 asyncpg_0.32.0.orig.tar.gz 61af54546352e713d493d4800bc11ad98a76df43d15b65c0c80e6caa9b8ba43e 8600 asyncpg_0.32.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/a/asyncpg"
   ],
   "Files": [
-    "531792ac934c76ad3d908d1cbe21e218 2222 asyncpg_0.31.0-1.dsc 9250b7d63ed0f79ebee12eef74e52f7a 993667 asyncpg_0.31.0.orig.tar.gz 03eb66d5b9e5a99547c2e15be451fe3c 9504 asyncpg_0.31.0-1.debian.tar.xz"
+    "76d2cedf67b264400415e4b10d4238be 2255 asyncpg_0.32.0-1.dsc 4b0edc549464bf70d35c4043f1adf164 1075156 asyncpg_0.32.0.orig.tar.gz 890c2ef7623dc47133dddce2ebf8a8ed 8600 asyncpg_0.32.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -30,7 +33,7 @@
     "asyncpg"
   ],
   "Package-List": [
-    "python3-asyncpg deb python unknown arch=any"
+    "python3-asyncpg deb python optional arch=any"
   ],
   "Priority": [
     "optional"
@@ -54,6 +57,6 @@
     "https://salsa.debian.org/python-team/packages/asyncpg.git"
   ],
   "Version": [
-    "0.31.0-1"
+    "0.32.0-1"
   ]
 }
