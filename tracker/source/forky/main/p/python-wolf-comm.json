@@ -6,25 +6,28 @@
     "python3-wolf-comm"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-setuptools"
+    "debhelper-compat (= 14), dh-sequence-python3, dh-sequence-single-binary, pybuild-plugin-pyproject, python3-all, python3-setuptools"
+  ],
+  "Build-Depends-Indep": [
+    "python3-httpx \u003c!nocheck\u003e, python3-lxml \u003c!nocheck\u003e, python3-pkce \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytest-asyncio \u003c!nocheck\u003e, python3-shortuuid \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "5e376cbf66bf7ec73991a07726a1c66fa9d0026ff9b6d7fe7fd13990b27e2cdd 2383 python-wolf-comm_0.0.52-1.dsc 634e30ee1ce82f5f0bd64f994e2633641951d233280d98e94e4029de5a288c52 79500 python-wolf-comm_0.0.52.orig.tar.xz 4ed91d86660b00d557881401e7422a0e08129e20fc240f8c2ef58b5ca0761a14 4388 python-wolf-comm_0.0.52-1.debian.tar.xz"
+    "43cf1877a27eedcc87def9dffe69c0b16556124056d0303f0c6276de4e1c2900 2633 python-wolf-comm_0.0.54-1.dsc 706fc432cbf195ff032fe3444f0db0533fe530b7cc25c92cab1b81436d5ba8fb 83180 python-wolf-comm_0.0.54.orig.tar.xz 8b26b30a00f7561de2fa13c2c7ed689fe57278512ce87f4858eb63c28a52afa7 4760 python-wolf-comm_0.0.54-1.debian.tar.xz"
   ],
   "Dgit": [
-    "fdb38d57e610711bb3afccd8766e011b8726e053 debian archive/debian/0.0.52-1 https://git.dgit.debian.org/python-wolf-comm"
+    "96cefd9629e39c4a570f8926e79bcd69c84dbdf4 debian archive/debian/0.0.54-1 https://git.dgit.debian.org/python-wolf-comm"
   ],
   "Directory": [
     "pool/main/p/python-wolf-comm"
   ],
   "Files": [
-    "b5edf6be041eb0a61ae7a929143b8119 2383 python-wolf-comm_0.0.52-1.dsc 40acb3306fe0541b880e7f29c409e43e 79500 python-wolf-comm_0.0.52.orig.tar.xz 2993e6d3d7bf78ff6e01622d79502abb 4388 python-wolf-comm_0.0.52-1.debian.tar.xz"
+    "bb27118c0ddc17df1c7bef0d123e4d7e 2633 python-wolf-comm_0.0.54-1.dsc 0b95b9c6596e072990cfa76549636387 83180 python-wolf-comm_0.0.54.orig.tar.xz bf7dfd49e43a5918226a5ba4917895c0 4760 python-wolf-comm_0.0.54-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=8797a5111b993759e71369e136f63b0a653e6d27 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+    "tag=584b903888da3e0cfd9ffc16b20e08f3f7f40ff4 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
   ],
   "Git-Tag-Tagger": [
     "Edward Betts \u003cedward@4angle.com\u003e"
@@ -50,6 +53,9 @@
   "Standards-Version": [
     "4.7.4"
   ],
+  "Testsuite": [
+    "autopkgtest-pkg-pybuild"
+  ],
   "Uploaders": [
     "Edward Betts \u003cedward@4angle.com\u003e"
   ],
@@ -60,6 +66,6 @@
     "https://salsa.debian.org/homeassistant-team/deps/python-wolf-comm.git"
   ],
   "Version": [
-    "0.0.52-1"
+    "0.0.54-1"
   ]
 }
