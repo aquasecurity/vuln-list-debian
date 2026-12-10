@@ -3,25 +3,28 @@
     "any"
   ],
   "Binary": [
-    "rustfilt"
+    "librust-rustfilt-dev, rustfilt"
   ],
   "Build-Depends": [
-    "debhelper (\u003e= 12), dh-cargo (\u003e= 25), cargo:native, rustc:native, libstd-rust-dev, librust-clap-2+wrap-help-dev (\u003e= 2.21.1-~~), librust-lazy-static-1+default-dev, librust-regex-1+default-dev, librust-rustc-demangle-0.1+default-dev (\u003e= 0.1.4-~~), help2man"
+    "debhelper-compat (= 13), dh-sequence-cargo, help2man"
+  ],
+  "Build-Depends-Arch": [
+    "cargo:native, rustc:native, libstd-rust-dev, librust-clap-2+wrap-help-dev (\u003e= 2.21.1), librust-rustc-demangle-0.1+default-dev (\u003e= 0.1.28), librust-rustc-demangle-0.1+std-dev (\u003e= 0.1.28)"
   ],
   "Checksums-Sha256": [
-    "e8f5807154b950ed960ad353689c7ce58facd8c1fc21f1418300b896d91656e5 2224 rust-rustfilt_0.2.1-2.dsc c8d748b182c8f95224336d20dcc5609598af612581ce60cfb29da4dc8d0091f2 9041 rust-rustfilt_0.2.1.orig.tar.gz fbcdb4cb6dfaf7513d980ac15471051a341c52e108381ab1c6054e5f7a12ef02 2268 rust-rustfilt_0.2.1-2.debian.tar.xz"
+    "f4bdccddc7c4500c42c1c33b3004ceb931d77139964f6df050f8feac88633e4c 2369 rust-rustfilt_0.2.2-1.dsc 228d13b9530bb2e6304830fe00ed7e9477762d8ee4c1ed1938699a4f9e031d15 9323 rust-rustfilt_0.2.2.orig.tar.gz 67caf863f883f4ae6274aa3683327ea24e0abc22cc5bb335a1fe1e6024a6a8cc 2708 rust-rustfilt_0.2.2-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-rustfilt"
   ],
   "Files": [
-    "f7caa29620063a28a888cde9d4ef4ef5 2224 rust-rustfilt_0.2.1-2.dsc fa0c2e8c64868792f4a743821263cb53 9041 rust-rustfilt_0.2.1.orig.tar.gz 96289d78a72a0ea8143526161a1aa3e4 2268 rust-rustfilt_0.2.1-2.debian.tar.xz"
+    "b3457ef4d2ab0e9f1a2608151ad88498 2369 rust-rustfilt_0.2.2-1.dsc 5bef817cc8173b06b848db8463970573 9323 rust-rustfilt_0.2.2.orig.tar.gz 4d62613f56ff828142836b88f45eb302 2708 rust-rustfilt_0.2.2-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Homepage": [
-    "https://github.com/luser/rustfilt"
+    "https://github.com/rust-lang/rustc-demangle"
   ],
   "Maintainer": [
     "Debian Rust Maintainers \u003cpkg-rust-maintainers@alioth-lists.debian.net\u003e"
@@ -30,7 +33,7 @@
     "rust-rustfilt"
   ],
   "Package-List": [
-    "rustfilt deb utils optional arch=any"
+    "librust-rustfilt-dev deb utils optional arch=any rustfilt deb utils optional arch=any"
   ],
   "Priority": [
     "optional"
@@ -39,7 +42,13 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.6.1"
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "dh-cargo, rustc"
   ],
   "Uploaders": [
     "Sylvestre Ledru \u003csylvestre@debian.org\u003e"
@@ -51,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/rustfilt]"
   ],
   "Version": [
-    "0.2.1-2"
+    "0.2.2-1"
   ]
 }
