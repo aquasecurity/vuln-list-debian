@@ -6,16 +6,19 @@
     "python3-pylibacl, python-pylibacl-doc"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-python, python3-all, python3-all-dev, libacl1-dev, python3-setuptools, python3-sphinx, python3-myst-parser"
+    "debhelper-compat (= 14), dh-sequence-python3, libacl1-dev, libpython3-all-dev, pybuild-plugin-pyproject, python3-all-dev:any, python3-setuptools (\u003e= 77)"
+  ],
+  "Build-Depends-Indep": [
+    "dh-sequence-sphinxdoc, python3-myst-parser, python3-sphinx"
   ],
   "Checksums-Sha256": [
-    "863d555d0a378bc14acb1d518cf3941195c0413d7e3935361f76a8413c04a180 2146 python-pylibacl_0.7.3-0.1.dsc 9d9ffb580e0c582d5de598087f75f6940458b23810c615529143c61b172bf922 49494 python-pylibacl_0.7.3.orig.tar.gz 2d04d38a37b8f5166eda18471dc27fa25abedf3094a63c650c67d6dcde0fb3ad 10304 python-pylibacl_0.7.3-0.1.debian.tar.xz"
+    "5d14317d82fb92e5e9600a1442fdc30e9adf37458c40962e408bdb9c0c586a0e 2556 python-pylibacl_0.8.0-1.dsc cdac1131b1a23b5f8c06525c9173967ae83113239b1a3c86404df52ae74cb02d 63518 python-pylibacl_0.8.0.orig.tar.gz ac2dd4fd76d339484db7b7709bd4e4d845d3d7065ef4eb1ae155f31bbdb8c4ce 833 python-pylibacl_0.8.0.orig.tar.gz.asc 953be4d0b02b710e9ab1e5354c754cedbba705fc952649fe31e04a295e7cc7e7 10592 python-pylibacl_0.8.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/python-pylibacl"
   ],
   "Files": [
-    "1c3eca996e9248cd2290485b30febc02 2146 python-pylibacl_0.7.3-0.1.dsc d6fa2acd07929fb0b0826675ce54bc38 49494 python-pylibacl_0.7.3.orig.tar.gz 4bb41cb6b10578910778a2619b23bb84 10304 python-pylibacl_0.7.3-0.1.debian.tar.xz"
+    "205cea688551238e85b4a07d9740236c 2556 python-pylibacl_0.8.0-1.dsc bdee0c26e41225234b2656df0f2d5941 63518 python-pylibacl_0.8.0.orig.tar.gz a0974c4e04a8b62432fa66bedae4f81d 833 python-pylibacl_0.8.0.orig.tar.gz.asc 49afbb3f3a2c50999ffc827184cbd8db 10592 python-pylibacl_0.8.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,13 +42,13 @@
     "python"
   ],
   "Standards-Version": [
-    "4.7.0"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "acl, python3-pytest"
+    "acl, python3-all, python3-mypy, python3-pytest"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/debian/python-pylibacl"
@@ -54,6 +57,6 @@
     "https://salsa.debian.org/debian/python-pylibacl.git"
   ],
   "Version": [
-    "0.7.3-0.1"
+    "0.8.0-1"
   ]
 }

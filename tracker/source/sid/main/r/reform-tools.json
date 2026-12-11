@@ -1,24 +1,30 @@
 {
   "Architecture": [
-    "any all"
+    "linux-any all"
   ],
   "Binary": [
     "reform-tools, plymouth-theme-reform, reform-desktop-full, reform-desktop-minimal, reform2-lpc-dkms"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-dkms, help2man, imagemagick, libevdev-dev, libglib2.0-bin \u003c!nocheck\u003e, libplymouth-dev, libudev-dev, libxkbcommon-dev, pkgconf, python3-psutil:native, python3-usb1:native"
+    "debhelper-compat (= 13), libglib2.0-bin \u003c!nocheck\u003e"
+  ],
+  "Build-Depends-Arch": [
+    "imagemagick, libevdev-dev, libplymouth-dev, libudev-dev, libxkbcommon-dev, pkgconf"
+  ],
+  "Build-Depends-Indep": [
+    "dh-sequence-dkms, help2man, python3-psutil:native, python3-usb1:native"
   ],
   "Checksums-Sha256": [
-    "983deb1ba1bca0091dc40836fb5d0d476c0924f4c8acebf83958442b30bca164 2663 reform-tools_1.89-2.dsc 500a8953cc0b53907d77afd84c29d83b3c55fcf9b765956796797cdeb7221672 3834976 reform-tools_1.89.orig.tar.gz be1870060b97a094b9e3941dc54390ce653932928c2e914560a011896af1aa92 15920 reform-tools_1.89-2.debian.tar.xz"
+    "9d8b676b22fdb01996780444d96eee392aa83d61b2cbe05a3e75d59d4e307447 2714 reform-tools_1.90-1.dsc d5e545a37aed596477f51d84090d73cde88b5eaa48f7c93c3eccef6ee80bb5a1 3838598 reform-tools_1.90.orig.tar.gz 2c31a1f0e00c1d8c5f40a70e97b4b9d170bc05391c183630955904f5e913d1e6 14636 reform-tools_1.90-1.debian.tar.xz"
   ],
   "Dgit": [
-    "4bb1f34b22a7943c236677f6254d70ed4cf57015 debian archive/debian/1.89-2 https://git.dgit.debian.org/reform-tools"
+    "9a190e8be26b8331718f1b424b1e71179a17fb51 debian archive/debian/1.90-1 https://git.dgit.debian.org/reform-tools"
   ],
   "Directory": [
     "pool/main/r/reform-tools"
   ],
   "Files": [
-    "31ccdbe1834caf48d4db8c88a2f47891 2663 reform-tools_1.89-2.dsc 4f9e8ffcb1b4b2f3971ef3c3e7e54ea7 3834976 reform-tools_1.89.orig.tar.gz ec47f985cc53a25c81c082315326c6c2 15920 reform-tools_1.89-2.debian.tar.xz"
+    "ae40c21c946429e3e8344cc41021aa27 2714 reform-tools_1.90-1.dsc 47117a5ab55190b96289b122e2f6bbb7 3838598 reform-tools_1.90.orig.tar.gz 1d0179505b8d1b1932b1cce0c6086d71 14636 reform-tools_1.90-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -33,7 +39,7 @@
     "reform-tools"
   ],
   "Package-List": [
-    "plymouth-theme-reform deb misc optional arch=any reform-desktop-full deb metapackages optional arch=all reform-desktop-minimal deb metapackages optional arch=all reform-tools deb admin optional arch=all protected=yes reform2-lpc-dkms deb kernel optional arch=all"
+    "plymouth-theme-reform deb misc optional arch=linux-any reform-desktop-full deb metapackages optional arch=all reform-desktop-minimal deb metapackages optional arch=all reform-tools deb admin optional arch=all protected=yes reform2-lpc-dkms deb kernel optional arch=all"
   ],
   "Priority": [
     "optional"
@@ -60,6 +66,6 @@
     "https://salsa.debian.org/reform-team/reform-tools.git"
   ],
   "Version": [
-    "1.89-2"
+    "1.90-1"
   ]
 }
