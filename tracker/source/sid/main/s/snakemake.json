@@ -6,16 +6,16 @@
     "snakemake, snakemake-doc"
   ],
   "Build-Depends": [
-    "ca-certificates, cwltool, debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, environment-modules, glpk-utils \u003c!nocheck\u003e, imagemagick, python3, python3-platformdirs \u003c!nocheck\u003e, python3-biopython \u003c!nocheck\u003e, python3-boto3 \u003c!nocheck\u003e, python3-botocore \u003c!nocheck\u003e, python3-configargparse, python3-connection-pool, python3-datrie, python3-docutils, python3-dropbox \u003c!nocheck\u003e, python3-flask \u003c!nocheck\u003e, python3-git, python3-jinja2, python3-jsonschema, python3-nbformat, python3-packaging, python3-pandas \u003c!nocheck\u003e, python3-psutil, python3-pulp, python3-pygments \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytools \u003c!nocheck\u003e, python3-recommonmark \u003c!nodoc\u003e, python3-requests, python3-requests-mock \u003c!nocheck\u003e, python3-retry, python3-rpy2 \u003c!nocheck\u003e, python3-pytest-mock \u003c!nocheck\u003e, python3-setuptools, python3-smart-open, python3-sphinx \u003c!nodoc\u003e, python3-sphinx-argparse \u003c!nodoc\u003e, python3-sphinx-bootstrap-theme \u003c!nodoc\u003e, python3-sphinx-rtd-theme \u003c!nodoc\u003e, python3-stopit, python3-tabulate, python3-throttler \u003c!nocheck\u003e, python3-toposort \u003c!nocheck\u003e, python3-wrapt, python3-yaml, python3-yte \u003c!nocheck\u003e, r-cran-rmarkdown \u003c!nocheck\u003e, stress \u003c!nocheck\u003e, dh-sequence-sphinxdoc"
+    "debhelper-compat (= 13), dh-sequence-python3, dh-sequence-sphinxdoc \u003c!nodoc\u003e, ca-certificates \u003c!nocheck\u003e, environment-modules \u003c!nocheck\u003e, glpk-utils \u003c!nocheck\u003e, graphviz \u003c!nocheck\u003e, pybuild-plugin-pyproject, python-is-python3 \u003c!nocheck\u003e, python3-all, python3-conda-inject, python3-configargparse, python3-connection-pool, python3-docutils, python3-dpath, python3-git, python3-humanfriendly, python3-immutables, python3-jinja2, python3-jsonschema, python3-myst-parser \u003c!nodoc\u003e, python3-nbformat, python3-packaging, python3-pandas \u003c!nocheck\u003e, python3-platformdirs, python3-psutil, python3-pulp, python3-pygments \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytest-mock \u003c!nocheck\u003e, python3-referencing, python3-requests, python3-setuptools, python3-setuptools-scm, python3-smart-open, python3-snakemake-interface-common, python3-snakemake-interface-executor-plugins, python3-snakemake-interface-logger-plugins, python3-snakemake-interface-report-plugins, python3-snakemake-interface-scheduler-plugins, python3-snakemake-interface-storage-plugins, python3-sphinx \u003c!nodoc\u003e, python3-sphinx-argparse \u003c!nodoc\u003e, python3-sphinx-design \u003c!nodoc\u003e, python3-sphinx-reredirects \u003c!nodoc\u003e, python3-sphinx-rtd-theme \u003c!nodoc\u003e, python3-sqlmodel, python3-tabulate, python3-tenacity, python3-throttler, python3-wrapt, python3-yaml, python3-yte, stress-ng \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "32ea938f4c988a85fb0e3b04328245f1b70372791e6c86101cff27a4b8a0a689 2875 snakemake_7.32.4-13.dsc e7d7379b91b80484640561878ac2c41d44334a22e51de4ae7b16f43ab6e72ed3 8885863 snakemake_7.32.4.orig.tar.gz 4e983c3105245a6237e594820e7ef92080575c2dcdcf4db0210484eff755531e 30468 snakemake_7.32.4-13.debian.tar.xz"
+    "131cdd87110a61765c72746658c150b58756a4d29989a004b3e3804478584d2b 2932 snakemake_9.27.2-1.dsc 974d9aa5db14ae56b303b96a07a3d1aee77695e2e3a6f7d5f93b1e3ba89920bf 11255875 snakemake_9.27.2.orig.tar.gz 03c32c1509eb361d6b68b1c4ea98c7ada2620788fe3b9b5a183c3f51380a127c 21616 snakemake_9.27.2-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/s/snakemake"
   ],
   "Files": [
-    "9677e09ddc72294f95493feab01ee645 2875 snakemake_7.32.4-13.dsc 2d7cd0faf40a8ca3c6e47f214536d1c9 8885863 snakemake_7.32.4.orig.tar.gz 739b697b0acc90ede83ff95d8e026994 30468 snakemake_7.32.4-13.debian.tar.xz"
+    "a7a33506871a0ddfca17ca6e1190e7d7 2932 snakemake_9.27.2-1.dsc cc936ba46f08d925d3bbbd2ea393ea52 11255875 snakemake_9.27.2.orig.tar.gz 25d261e600e16e1c7fb9b1b0c7c05cc6 21616 snakemake_9.27.2-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -45,7 +45,7 @@
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "environment-modules, glpk-utils, graphviz, python3-connection-pool, python3-ftputil, python3-jinja2, python3-pandas, python3-pygments, python3-pytest, python3-pytest-mock, python3-requests-mock, python3-retry, r-base-core, stress"
+    "glpk-utils, graphviz, python-is-python3, python3-all, python3-pandas, python3-pygments, python3-pytest, python3-pytest-mock, stress-ng"
   ],
   "Uploaders": [
     "Kevin Murray \u003ckdmfoss@gmail.com\u003e, Rebecca N. Palmer \u003crebecca_palmer@zoho.com\u003e"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/med-team/snakemake.git"
   ],
   "Version": [
-    "7.32.4-13"
+    "9.27.2-1"
   ]
 }

@@ -6,25 +6,25 @@
     "libreoffice-h2orestart"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), default-jdk, javahelper, junit4, liblibreoffice-java, unzip"
+    "debhelper-compat (= 14), default-jdk, dh-sequence-javahelper, dh-sequence-single-binary, junit4 \u003c!nocheck\u003e, liblibreoffice-java, libreoffice-writer-nogui \u003c!nocheck\u003e | libreoffice-writer \u003c!nocheck\u003e, unzip"
   ],
   "Checksums-Sha256": [
-    "bb808d4088ce1ea588c3a4691bddac6ee169e7d006e31ceb140e05791015b104 2349 h2orestart_0.8.1-1.dsc 5ae240801bacb60844779b08fef18a3ca54213fd8cafee5601d3234ee30539da 667124 h2orestart_0.8.1.orig.tar.xz 6d28ac39419767e6cdafb1905c96727e75fd8ce6cb4f0827db35484d4bbbf870 15464 h2orestart_0.8.1-1.debian.tar.xz"
+    "dd7cd510ef0af208ba2efe33a2e46c5fc3b993799e44476d04fb1054f91c2aa2 2494 h2orestart_0.9.0-1.dsc 7699cceb55ddc96b1e79be780f550e7b7e2ab82804818ff76bb5e95402776b08 248884 h2orestart_0.9.0.orig.tar.xz cff1cb2d154721bd89b78cad4e607250e5ccb95f2b37a8c3b7fb50ab6577cfdd 16004 h2orestart_0.9.0-1.debian.tar.xz"
   ],
   "Dgit": [
-    "567b6139470b2f0524e944c0177d3c080d017913 debian archive/debian/0.8.1-1 https://git.dgit.debian.org/h2orestart"
+    "98acc025f36ed7e4a3c55cec7263596c355b4be5 debian archive/debian/0.9.0-1 https://git.dgit.debian.org/h2orestart"
   ],
   "Directory": [
     "pool/main/h/h2orestart"
   ],
   "Files": [
-    "99ba060029a6ce7c44ac6f453851ce01 2349 h2orestart_0.8.1-1.dsc e0d8f77a841765b8a6052193c427ca11 667124 h2orestart_0.8.1.orig.tar.xz 8ce9bea6d776f6fe2b6129f575803c3f 15464 h2orestart_0.8.1-1.debian.tar.xz"
+    "8ecbe18970fcb8740312833698b55296 2494 h2orestart_0.9.0-1.dsc 25462a1a8b6ba784dd89b8c52cc8ddd9 248884 h2orestart_0.9.0.orig.tar.xz 4068f27c9737654e585771767d482f8b 16004 h2orestart_0.9.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=05d5918966a3426bd15f41d6e1d6bc6ab5af6169 fp=a27cbeba35256865380e0cc9ec1879d076d8ab48"
+    "tag=13692c76815706d8260c3b420f2c61de6472e13d fp=a27cbeba35256865380e0cc9ec1879d076d8ab48"
   ],
   "Git-Tag-Tagger": [
     "Changwoo Ryu \u003ccwryu@debian.org\u003e"
@@ -54,7 +54,7 @@
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "libreoffice-writer"
+    "libreoffice-writer, libreoffice-writer-nogui"
   ],
   "Uploaders": [
     "Changwoo Ryu \u003ccwryu@debian.org\u003e"
@@ -66,6 +66,6 @@
     "https://salsa.debian.org/l10n-korean-team/h2orestart.git"
   ],
   "Version": [
-    "0.8.1-1"
+    "0.9.0-1"
   ]
 }
