@@ -9,16 +9,16 @@
     "debhelper-compat (= 13), dh-sequence-cargo"
   ],
   "Build-Depends-Arch": [
-    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.85.0) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-anyhow-1+default-dev \u003c!nocheck\u003e, librust-base64-0.22+default-dev \u003c!nocheck\u003e, librust-bytes-1+default-dev \u003c!nocheck\u003e, librust-form-urlencoded-1+default-dev \u003c!nocheck\u003e, librust-futures-0.3+default-dev \u003c!nocheck\u003e, librust-hex-0.4+default-dev \u003c!nocheck\u003e, librust-hmac-0.13+default-dev \u003c!nocheck\u003e, librust-http-1+default-dev \u003c!nocheck\u003e, librust-jiff-1+default-dev \u003c!nocheck\u003e, librust-log-0.4+default-dev \u003c!nocheck\u003e, librust-percent-encoding-2+default-dev \u003c!nocheck\u003e, librust-rsa-0.9+default-dev (\u003e= 0.9.2) \u003c!nocheck\u003e, librust-rsa-0.9+pkcs5-dev (\u003e= 0.9.2) \u003c!nocheck\u003e, librust-rsa-0.9+sha2-dev (\u003e= 0.9.2) \u003c!nocheck\u003e, librust-serde-1+default-dev \u003c!nocheck\u003e, librust-serde-1+derive-dev \u003c!nocheck\u003e, librust-serde-json-1+default-dev \u003c!nocheck\u003e, librust-sha1-0.11+default-dev \u003c!nocheck\u003e, librust-sha2-0.11+default-dev \u003c!nocheck\u003e, librust-sha2-0.11+oid-dev \u003c!nocheck\u003e"
+    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.86.0) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-anyhow-1+default-dev \u003c!nocheck\u003e, librust-asyncband-0.7+default-dev (\u003e= 0.7.1) \u003c!nocheck\u003e, librust-asyncband-0.7+mutex-dev (\u003e= 0.7.1) \u003c!nocheck\u003e, librust-base64+std-dev (\u003e= 0.22) \u003c!nocheck\u003e, librust-bytes-1+default-dev \u003c!nocheck\u003e, librust-hex-0.4+default-dev \u003c!nocheck\u003e, librust-hmac-0.13+default-dev \u003c!nocheck\u003e, librust-http-1+default-dev \u003c!nocheck\u003e, librust-jiff-1+default-dev \u003c!nocheck\u003e, librust-log-0.4+default-dev \u003c!nocheck\u003e, librust-percent-encoding-2+default-dev \u003c!nocheck\u003e, librust-rsa-0.9+default-dev (\u003e= 0.9.2) \u003c!nocheck\u003e, librust-rsa-0.9+pkcs5-dev (\u003e= 0.9.2) \u003c!nocheck\u003e, librust-rsa-0.9+sha2-dev (\u003e= 0.9.2) \u003c!nocheck\u003e, librust-serde-1+default-dev \u003c!nocheck\u003e, librust-serde-1+derive-dev \u003c!nocheck\u003e, librust-serde-json-1+default-dev \u003c!nocheck\u003e, librust-sha1-0.11+default-dev \u003c!nocheck\u003e, librust-sha2-0.11+default-dev \u003c!nocheck\u003e, librust-sha2-0.11+oid-dev \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "8e3a77899336b330ce030ce1699aa259c9687c2047a24259631619dab50915a0 3122 rust-reqsign-core_3.0.1-2.dsc a5fa5cb48808693614d1701fcd3db0b30fa292e0f18e122ae068b6d32eaeed3f 28862 rust-reqsign-core_3.0.1.orig.tar.gz ecbe321dff418feae8b7bd2e868c9e03dae46cd12b5574c2a41ce0483f152b6a 3132 rust-reqsign-core_3.0.1-2.debian.tar.xz"
+    "f6ff96fb7964c379427388414bcd5a69c126e2bb70291b4499f2ff27871dfc65 3277 rust-reqsign-core_3.3.2-1.dsc 85fed85c436b6b920e4b36310f699a77771a91e38ae483df48447bd7d162671c 42875 rust-reqsign-core_3.3.2.orig.tar.gz bd1f67062fd673ad9e7e5d246eeb185ee16567600e7c860eb80b62cff9b601c4 3612 rust-reqsign-core_3.3.2-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-reqsign-core"
   ],
   "Files": [
-    "5a50e6c02e2be6d994ec3f832c6ad7f5 3122 rust-reqsign-core_3.0.1-2.dsc af923fc6c2b688b5628b531d60d2d8e9 28862 rust-reqsign-core_3.0.1.orig.tar.gz a66f5b162a87a302f9aa2a4e32b55886 3132 rust-reqsign-core_3.0.1-2.debian.tar.xz"
+    "ec26b5ac3f473166f63affbebb76da68 3277 rust-reqsign-core_3.3.2-1.dsc bb23c535861dd04f0d96bf00c71e2d35 42875 rust-reqsign-core_3.3.2.orig.tar.gz e54066267dfced9a3a67151a271e8594 3612 rust-reqsign-core_3.3.2-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -48,7 +48,7 @@
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "dh-cargo, rustc"
+    "dh-cargo, librust-asyncband-0.7+default-dev, librust-asyncband-0.7+mutex-dev, librust-asyncband-0.7+oneshot-dev, librust-futures-0.3+default-dev, rustc"
   ],
   "Uploaders": [
     "Antonin Delpeuch \u003cantonin@delpeuch.eu\u003e"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/reqsign-core]"
   ],
   "Version": [
-    "3.0.1-2"
+    "3.3.2-1"
   ]
 }
