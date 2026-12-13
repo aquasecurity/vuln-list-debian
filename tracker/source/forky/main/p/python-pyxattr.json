@@ -6,16 +6,19 @@
     "python3-pyxattr, python-pyxattr-doc"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-python, python3-all, python3-all-dev, python3-setuptools, python3-sphinx, python3-recommonmark"
+    "debhelper-compat (= 14), dh-sequence-python3, libpython3-all-dev, pybuild-plugin-pyproject, python3-all-dev:native, python3-setuptools (\u003e= 77)"
+  ],
+  "Build-Depends-Indep": [
+    "dh-sequence-sphinxdoc, python3-myst-parser, python3-sphinx"
   ],
   "Checksums-Sha256": [
-    "057008dccdc4dddbc82a0c2fd00fab0dbd5508f668d13c77034954f69a286be4 2400 python-pyxattr_0.8.2-1.dsc 72f0c85b506ba76b0169acb9dd7ea979b3e4f92744e75688ad87163c316c3ffd 39638 python-pyxattr_0.8.2.orig.tar.gz a5db2b0f080ccdfee08a65ffb5a3b363976d96c8eecdbc672f567e84a2d2af09 833 python-pyxattr_0.8.2.orig.tar.gz.asc dd12d9211370d530dc0338462c3788f4af45a0cad32510d90de627c934d3f9cb 9308 python-pyxattr_0.8.2-1.debian.tar.xz"
+    "8e1477422a49b110f1af659e2ca1ba7184740517bac42a73c9decb79ecac667d 2519 python-pyxattr_0.9.0-1.dsc 9e459f91268bc97daa6ccd49f3f96cfd1189e52d072cca66cb685c6bdf3d7516 49028 python-pyxattr_0.9.0.orig.tar.gz 63af7394905e2f48f62077e8599760ea27eaa92b019c8fac883ce23cec0acf0b 833 python-pyxattr_0.9.0.orig.tar.gz.asc abdb883a40253c67ef7408e403d0f49408b2557737afe82ad832ef80b5148c9a 10200 python-pyxattr_0.9.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/python-pyxattr"
   ],
   "Files": [
-    "6723e08c45ec20775efd568135f9af73 2400 python-pyxattr_0.8.2-1.dsc 399120d7bd45decb88cd1312feaaccbf 39638 python-pyxattr_0.8.2.orig.tar.gz 886650fbd451837a4e594bd2342ccf1e 833 python-pyxattr_0.8.2.orig.tar.gz.asc aa50cd7e24eb074cae4fdac6a4bfd528 9308 python-pyxattr_0.8.2-1.debian.tar.xz"
+    "03954e712f6518eacc037eca60efccc0 2519 python-pyxattr_0.9.0-1.dsc 3d9eac2724ba4281156c975a7e123d6c 49028 python-pyxattr_0.9.0.orig.tar.gz 7b16e542cfd9d0b6ac3a08851076272b 833 python-pyxattr_0.9.0.orig.tar.gz.asc 1fc2ccd2d8bba62e29009c533b593712 10200 python-pyxattr_0.9.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,13 +42,13 @@
     "python"
   ],
   "Standards-Version": [
-    "4.6.2"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "attr, python3-pytest"
+    "attr, gcc, libc6-dev, python3-pytest"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/debian/python-pyxattr"
@@ -54,6 +57,6 @@
     "https://salsa.debian.org/debian/python-pyxattr.git"
   ],
   "Version": [
-    "0.8.2-1"
+    "0.9.0-1"
   ]
 }
