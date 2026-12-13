@@ -6,16 +6,19 @@
     "python3-meshplex, python-meshplex-doc"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-python3, dh-sequence-sphinxdoc, flit, pybuild-plugin-pyproject, python3-sphinx, python3-wheel, python3-all, python3-matplotlib, python3-meshio (\u003e= 4~), python3-meshzoo, python3-numpy (\u003e= 1.20.0~), python3-npx, python3-pytest, python3-scipy, libjs-mathjax"
+    "debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-flit"
+  ],
+  "Build-Depends-Indep": [
+    "dh-sequence-sphinxdoc \u003c!nodoc\u003e, python3-sphinx \u003c!nodoc\u003e, python3-matplotlib, python3-meshio (\u003e= 4~), python3-meshzoo, python3-numpy (\u003e= 1.20.0~), python3-npx, python3-pytest \u003c!nocheck\u003e, python3-scipy, libjs-mathjax"
   ],
   "Checksums-Sha256": [
-    "a272c05c697e6c3ba558393b6a72aba8f3080efaa919379afd9a2722d35806cc 2522 python-meshplex_0.17.1-7.dsc 0d90f9b5a050704810a8d5b5d21e4da0730d34315d5e4adec0575dc9867bf64c 124512 python-meshplex_0.17.1.orig.tar.gz 2f1871b192a8c8556fa0c9dc332de1bfa1357591f8bc5302f544b2f3c953b1b0 5912 python-meshplex_0.17.1-7.debian.tar.xz"
+    "e61b817a227e2be8a1229ba64ba9cf670516ca49c00d0d9cb1f9ed10b3bd7b85 2597 python-meshplex_0.17.1-8.dsc 0d90f9b5a050704810a8d5b5d21e4da0730d34315d5e4adec0575dc9867bf64c 124512 python-meshplex_0.17.1.orig.tar.gz cf9f98a1bd1dbdb5e5b27724a58d8ee28188164a72185823879c29f1c859bcbe 6212 python-meshplex_0.17.1-8.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/python-meshplex"
   ],
   "Files": [
-    "adf86c201ce40d2bd89182e5dd9c93dc 2522 python-meshplex_0.17.1-7.dsc c663cb351c5dade68f1a46bba877ce07 124512 python-meshplex_0.17.1.orig.tar.gz d8941d48d522069eb45cb0648e583892 5912 python-meshplex_0.17.1-7.debian.tar.xz"
+    "9fc00e06e1f020a79ed2a39fda41a2e6 2597 python-meshplex_0.17.1-8.dsc c663cb351c5dade68f1a46bba877ce07 124512 python-meshplex_0.17.1.orig.tar.gz 192a74a935a01c98732ed3fd2e2bf806 6212 python-meshplex_0.17.1-8.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -30,7 +33,7 @@
     "python-meshplex"
   ],
   "Package-List": [
-    "python-meshplex-doc deb doc optional arch=all python3-meshplex deb python optional arch=all"
+    "python-meshplex-doc deb doc optional arch=all profile=!nodoc profile:v1=!nodoc python3-meshplex deb python optional arch=all"
   ],
   "Priority": [
     "extra"
@@ -57,6 +60,6 @@
     "https://salsa.debian.org/science-team/python-meshplex.git"
   ],
   "Version": [
-    "0.17.1-7"
+    "0.17.1-8"
   ]
 }

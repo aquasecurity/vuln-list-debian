@@ -9,16 +9,16 @@
     "debhelper-compat (= 13), dh-sequence-cargo"
   ],
   "Build-Depends-Arch": [
-    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.85.0) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-anyhow-1+default-dev \u003c!nocheck\u003e, librust-base64-0.22+default-dev \u003c!nocheck\u003e, librust-bytes-1+default-dev \u003c!nocheck\u003e, librust-form-urlencoded-1+default-dev \u003c!nocheck\u003e, librust-http-1+default-dev \u003c!nocheck\u003e, librust-log-0.4+default-dev \u003c!nocheck\u003e, librust-pem-3+default-dev \u003c!nocheck\u003e, librust-percent-encoding-2+default-dev \u003c!nocheck\u003e, librust-reqsign-core-3+default-dev \u003c!nocheck\u003e, librust-rsa-0.9+default-dev \u003c!nocheck\u003e, librust-rsa-0.9+pkcs5-dev \u003c!nocheck\u003e, librust-rsa-0.9+sha2-dev \u003c!nocheck\u003e, librust-serde-1+default-dev \u003c!nocheck\u003e, librust-serde-1+derive-dev \u003c!nocheck\u003e, librust-serde-json-1+default-dev \u003c!nocheck\u003e, librust-sha1-0.11+default-dev \u003c!nocheck\u003e"
+    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.86.0) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-anyhow-1+default-dev \u003c!nocheck\u003e, librust-asyncband-0.7+default-dev (\u003e= 0.7.1) \u003c!nocheck\u003e, librust-asyncband-0.7+mutex-dev (\u003e= 0.7.1) \u003c!nocheck\u003e, librust-asyncband-0.7+singleflight-dev (\u003e= 0.7.1) \u003c!nocheck\u003e, librust-base64-0.23+std-dev \u003c!nocheck\u003e, librust-bytes-1+default-dev \u003c!nocheck\u003e, librust-form-urlencoded-1+default-dev \u003c!nocheck\u003e, librust-http-1+default-dev \u003c!nocheck\u003e, librust-log-0.4+default-dev \u003c!nocheck\u003e, librust-pem+default-dev (\u003c\u003c 5) \u003c!nocheck\u003e, librust-pem+default-dev (\u003e= 3) \u003c!nocheck\u003e, librust-percent-encoding-2+default-dev \u003c!nocheck\u003e, librust-reqsign-core-3+default-dev (\u003e= 3.3.2) \u003c!nocheck\u003e, librust-reqsign-core-3+jwt-dev (\u003e= 3.3.2) \u003c!nocheck\u003e, librust-rsa-0.9+default-dev (\u003e= 0.9.2) \u003c!nocheck\u003e, librust-rsa-0.9+pkcs5-dev (\u003e= 0.9.2) \u003c!nocheck\u003e, librust-rsa-0.9+sha2-dev (\u003e= 0.9.2) \u003c!nocheck\u003e, librust-serde-1+default-dev \u003c!nocheck\u003e, librust-serde-1+derive-dev \u003c!nocheck\u003e, librust-serde-json-1+default-dev \u003c!nocheck\u003e, librust-sha1-0.11+default-dev \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "2729c53b424e7cc01dc7e02378e2a3325e58fa5fffa07e490b380d28b24278e5 2673 rust-reqsign-azure-storage_3.0.1-1.dsc 62b96928e73ad984de1d99e382749d09e5dab7dd707b767974f7e40aa926b82f 54202 rust-reqsign-azure-storage_3.0.1.orig.tar.gz 4822f55b2ef84461bfabd266a40a868a3f19b1f42eabdcc3b1db75fdacfb18f2 2712 rust-reqsign-azure-storage_3.0.1-1.debian.tar.xz"
+    "6c7b3d27a28101cf866212e903b4bbed9a5419806f936499a27c9bcbfd0aac40 3699 rust-reqsign-azure-storage_3.3.0-1.dsc 7260e6c1d89422ba62d624a32c491b561386fb364ac4bf0959c740e34b251a2e 78132 rust-reqsign-azure-storage_3.3.0.orig.tar.gz 36d3d3878a9ecc5a5e8dff471cd017b32c3926a24d5c9eef8b923cc1e969e2bd 3020 rust-reqsign-azure-storage_3.3.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-reqsign-azure-storage"
   ],
   "Files": [
-    "7e505fec6bd32ffb62be9badfd5771bc 2673 rust-reqsign-azure-storage_3.0.1-1.dsc 01784fbedf7e3946cc6d779d9837aede 54202 rust-reqsign-azure-storage_3.0.1.orig.tar.gz 4036cec9d6b8b417ca67c6be10ce2bb2 2712 rust-reqsign-azure-storage_3.0.1-1.debian.tar.xz"
+    "3d4e7a6b2c7e1fd967b618e32b547f86 3699 rust-reqsign-azure-storage_3.3.0-1.dsc b1ea1173ff9f14d218b99bed4caaa232 78132 rust-reqsign-azure-storage_3.3.0.orig.tar.gz 55e8903c2ba4362d936babc581834c9c 3020 rust-reqsign-azure-storage_3.3.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -48,7 +48,7 @@
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "dh-cargo, librust-env-logger-0.11+default-dev, librust-reqsign-command-execute-tokio-3+default-dev, librust-reqsign-file-read-tokio-3+default-dev, librust-reqsign-http-send-reqwest-4+default-dev, librust-reqwest-0.13+default-tls-dev, librust-tokio-1+full-dev, rustc"
+    "dh-cargo, librust-asyncband-0.7+default-dev, librust-asyncband-0.7+mutex-dev, librust-asyncband-0.7+semaphore-dev, librust-env-logger-0.11+default-dev, librust-reqsign-command-execute-tokio-3+default-dev, librust-reqsign-file-read-tokio-3+default-dev, librust-reqsign-http-send-reqwest-4+default-dev, librust-reqwest-0.13+default-tls-dev, librust-tokio-1+full-dev, rustc"
   ],
   "Uploaders": [
     "Antonin Delpeuch \u003cantonin@delpeuch.eu\u003e"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/reqsign-azure-storage]"
   ],
   "Version": [
-    "3.0.1-1"
+    "3.3.0-1"
   ]
 }
