@@ -6,25 +6,25 @@
     "transmission, transmission-common, transmission-cli, transmission-gtk, transmission-qt, transmission-daemon, libtransmission-dev"
   ],
   "Build-Depends": [
-    "cmake, debhelper-compat (= 13), dh-sequence-installsysusers, libayatana-appindicator3-dev, libcurl4-openssl-dev | libcurl4-dev | libcurl-dev, libevent-dev, libgtkmm-4.0-dev (\u003e= 4.11), libglibmm-2.68-dev, libminiupnpc-dev, libnatpmp-dev, libnotify-dev, libssl-dev, libfast-float-dev, libfmt-dev, libgtest-dev, libb64-dev, libdeflate-dev, libpsl-dev, libutfcpp-dev, libsystemd-dev [linux-any], qt6-base-dev, qt6-tools-dev, qt6-tools-dev-tools, qt6-svg-dev, rapidjson-dev, zlib1g-dev, esbuild, node-fast-deep-equal, rsass"
+    "cmake, debhelper-compat (= 14), libayatana-appindicator3-dev, libcurl4-openssl-dev | libcurl4-dev | libcurl-dev, libevent-dev, libgtkmm-4.0-dev (\u003e= 4.11), libglibmm-2.68-dev, libminiupnpc-dev, libnatpmp-dev, libnotify-dev, libssl-dev, libfast-float-dev, libfmt-dev, libgtest-dev, libb64-dev, libdeflate-dev, libpsl-dev, libutfcpp-dev, libsystemd-dev [linux-any], qt6-base-dev, qt6-tools-dev, qt6-tools-dev-tools, qt6-svg-dev, rapidjson-dev, zlib1g-dev, esbuild, node-fast-deep-equal, rsass"
   ],
   "Checksums-Sha256": [
-    "5af9da10c0b00de484ff0b670bb55d99671389633985d3cf6c9bf07747ecea78 3161 transmission_4.1.4+dfsg-1.dsc 6abbe250dd220d59d74ba8f7e2b96c1d1dcec095f8ee361f22aac96a3d398672 6378460 transmission_4.1.4+dfsg.orig.tar.xz ead0d42768ebad17fc6de0430fa866e61089e3d98a4c5ae3c9078c81b948936b 33292 transmission_4.1.4+dfsg-1.debian.tar.xz"
+    "6b0c7297e4f451214ee94d8c9a9d957746acfa31fd430403d52dcf1300a633f6 3193 transmission_4.1.5+dfsg-1.dsc d49d39d9a1f35d61efcfa067d462e785a3b2f1b74f0fb2ce1a5db38f9a1a8f4f 6394416 transmission_4.1.5+dfsg.orig.tar.xz 65f19e0b4ac3df49b4a2fa1f98926bcf8190b5f67c854114622f42facd0a9cc1 36372 transmission_4.1.5+dfsg-1.debian.tar.xz"
   ],
   "Dgit": [
-    "46c41abd348779d5aac961d80c87619668e74551 debian archive/debian/4.1.4+dfsg-1 https://git.dgit.debian.org/transmission"
+    "f50e1bc6091a50509abf7b519d002acf8f7cdafb debian archive/debian/4.1.5+dfsg-1 https://git.dgit.debian.org/transmission"
   ],
   "Directory": [
     "pool/main/t/transmission"
   ],
   "Files": [
-    "f262858108ef74c07362271b084ee540 3161 transmission_4.1.4+dfsg-1.dsc 3f65790edd7de32d5c034cc66b741941 6378460 transmission_4.1.4+dfsg.orig.tar.xz 97b89bd21dfbe15b22ef6601b8d92775 33292 transmission_4.1.4+dfsg-1.debian.tar.xz"
+    "52e3f66950196cda7dc11b829a8e5e6a 3193 transmission_4.1.5+dfsg-1.dsc 0be49a2f4fc9dcb82f0ed8ac0ca4dbba 6394416 transmission_4.1.5+dfsg.orig.tar.xz 7c9f27f8eea5a6314455726d3b46ad56 36372 transmission_4.1.5+dfsg-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=2d2964c1cde586c2ca6262bacda3d9b84ca7a3af fp=2de4bf05421076c47ad20367c6af2490d3ca72b9"
+    "tag=d6d2e36519da6ed31e02bcf82d3527f091a29473 fp=2de4bf05421076c47ad20367c6af2490d3ca72b9"
   ],
   "Git-Tag-Tagger": [
     "Barak A. Pearlmutter \u003cbarak+git@pearlmutter.net\u003e"
@@ -50,6 +50,12 @@
   "Standards-Version": [
     "4.7.4"
   ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "curl, xauth, xvfb"
+  ],
   "Uploaders": [
     "Alexandre Rossi \u003cniol@zincube.net\u003e, Barak A. Pearlmutter \u003cbap@debian.org\u003e"
   ],
@@ -60,6 +66,6 @@
     "https://salsa.debian.org/debian/transmission.git"
   ],
   "Version": [
-    "4.1.4+dfsg-1"
+    "4.1.5+dfsg-1"
   ]
 }
