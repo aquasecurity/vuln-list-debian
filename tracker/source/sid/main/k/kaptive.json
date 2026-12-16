@@ -3,28 +3,25 @@
     "all"
   ],
   "Binary": [
-    "kaptive, kaptive-data, kaptive-example"
+    "kaptive, kaptive-example"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-python3, python3, python3-setuptools, python3-biopython \u003c!nocheck\u003e, debhelper"
+    "debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3, python3-setuptools, python3-hatch-vcs, python3-hatchling, python3-gb-io \u003c!nocheck\u003e, python3-numba \u003c!nocheck\u003e, python3-numpy \u003c!nocheck\u003e, python3-plotly \u003c!nocheck\u003e, python3-pyfgs \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-rammappy \u003c!nocheck\u003e, python3-sklearn \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "2914909701ff33444701f9c64eabee54f12cc9dcde1f6e16e7616bd4927f1e39 2324 kaptive_2.0.8-1.dsc 7353da5b80245eba112006deed8018e40a8895b8a824d4845d5eab1c117d4863 15287354 kaptive_2.0.8.orig.tar.gz 529564227365bb4ea7b61c37dd422b1aef05a489ca5f2338690c7385b0a009da 6764 kaptive_2.0.8-1.debian.tar.xz"
-  ],
-  "Dgit": [
-    "248f1305c819a8c5127b00585850f7e96936f8eb debian archive/debian/2.0.8-1 https://git.dgit.debian.org/kaptive"
+    "be3b59dd54cde5a45c3542217a9ef9123d3c51774f94f4fce861b03c16c37ad5 2720 kaptive_3.3.2-1.dsc 9c1c48f92d4b9caf4de87b6522e8f10e2c15daf3d65774cef4fa361dc1bd599b 6694844 kaptive_3.3.2.orig-debian-tests-data.tar.gz 51c824d30e74509b109af54c9f6c8b74b6a0701dbde2925fc2dc6f1c261ba5c5 344080 kaptive_3.3.2.orig.tar.gz 1de6294f3d356c5774b6de276a0d271bed43cb1e57c3ec61b3c533f2a9ebf568 8488 kaptive_3.3.2-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/k/kaptive"
   ],
   "Files": [
-    "76022569e14531a1ba0bd39beb71fefd 2324 kaptive_2.0.8-1.dsc 05676988ffb0b5d333fa78eb99ef2251 15287354 kaptive_2.0.8.orig.tar.gz 717a16f423e3605f0bf54fa0fb750a43 6764 kaptive_2.0.8-1.debian.tar.xz"
+    "57dff401ff6ca523ff8f89ec87893cfe 2720 kaptive_3.3.2-1.dsc b3a16e09544601f959ca13640f3289b4 6694844 kaptive_3.3.2.orig-debian-tests-data.tar.gz 0351775e889ac9a78ab8bfd6dc621afd 344080 kaptive_3.3.2.orig.tar.gz 5130d8105a64e32f2447c7595832965b 8488 kaptive_3.3.2-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Homepage": [
-    "https://github.com/katholt/Kaptive"
+    "https://github.com/klebgenomics/Kaptive"
   ],
   "Maintainer": [
     "Debian Med Packaging Team \u003cdebian-med-packaging@lists.alioth.debian.org\u003e"
@@ -33,7 +30,7 @@
     "kaptive"
   ],
   "Package-List": [
-    "kaptive deb science optional arch=all kaptive-data deb science optional arch=all kaptive-example deb science optional arch=all"
+    "kaptive deb science optional arch=all kaptive-example deb science optional arch=all"
   ],
   "Priority": [
     "extra"
@@ -42,10 +39,13 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.6.2"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "ca-certificates"
   ],
   "Uploaders": [
     "Andreas Tille \u003ctille@debian.org\u003e, Étienne Mollier \u003cemollier@debian.org\u003e"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/med-team/kaptive.git"
   ],
   "Version": [
-    "2.0.8-1"
+    "3.3.2-1"
   ]
 }
