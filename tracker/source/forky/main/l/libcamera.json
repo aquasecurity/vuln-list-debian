@@ -3,22 +3,22 @@
     "linux-any all"
   ],
   "Binary": [
-    "libcamera-dev, libcamera-doc, libcamera0.7, libcamera-ipa, libcamera-tools, libcamera-v4l2, gstreamer1.0-libcamera, python3-libcamera"
+    "libcamera-dev, libcamera-doc, libcamera0.8, libcamera-ipa, libcamera-tools, libcamera-qcam, libcamera-v4l2, gstreamer1.0-libcamera, python3-libcamera"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-python3, libdrm-dev \u003c!pkg.libcamera.nosdl\u003e, libdw-dev \u003c!pkg.libcamera.notrace\u003e, libevent-dev, libgnutls28-dev | gnutls-dev, libgstreamer-plugins-base1.0-dev, libgstreamer1.0-dev, libgtest-dev \u003c!nocheck\u003e, libjpeg-dev \u003c!pkg.libcamera.nosdl\u003e, liblttng-ust-dev [!hurd-any !i386], libpisp-dev [arm64 armel armhf], libpython3-dev \u003c!pkg.libcamera.nopython\u003e, libsdl2-dev \u003c!pkg.libcamera.nosdl\u003e, libtensorflow-lite-dev [arm64 armhf], libtiff-dev, libudev-dev [linux-any], libyaml-dev, libyuv-dev, meson (\u003e= 0.63), openssl, pkgconf, python3-jinja2:native, python3-ply, python3-pybind11 \u003c!pkg.libcamera.nopython\u003e, python3-yaml:native, qt6-base-dev [!i386] \u003c!pkg.libcamera.noqt\u003e"
+    "debhelper-compat (= 13), dh-sequence-python3, libdrm-dev \u003c!pkg.libcamera.nosdl\u003e, libdw-dev \u003c!pkg.libcamera.notrace\u003e, libevent-dev, libgnutls28-dev | gnutls-dev, libgstreamer-plugins-base1.0-dev, libgstreamer1.0-dev, libgtest-dev, libjpeg-dev \u003c!pkg.libcamera.nosdl\u003e, liblttng-ust-dev [!hurd-any !i386], libpisp-dev [arm64 armel armhf], libpython3-dev \u003c!pkg.libcamera.nopython\u003e, libsdl2-dev \u003c!pkg.libcamera.nosdl\u003e, libtensorflow-lite-dev [arm64 armhf], libtiff-dev, libudev-dev [linux-any], libyaml-dev, libyuv-dev, meson (\u003e= 0.63), openssl, pkgconf, python3-jinja2:native, python3-ply, python3-pybind11 \u003c!pkg.libcamera.nopython\u003e, python3-yaml:native, qt6-base-dev \u003c!pkg.libcamera.noqt\u003e"
   ],
   "Build-Depends-Indep": [
     "doxygen \u003c!nodoc\u003e, doxygen-latex \u003c!nodoc\u003e, graphviz \u003c!nodoc\u003e, libjs-jquery \u003c!nodoc\u003e, libjs-sphinxdoc \u003c!nodoc\u003e, libjs-underscore \u003c!nodoc\u003e, python3-sphinx:native \u003c!nodoc\u003e, python3-sphinx-book-theme:native \u003c!nodoc\u003e, python3-sphinxcontrib.doxylink:native \u003c!nodoc\u003e"
   ],
   "Checksums-Sha256": [
-    "b162125bb8d26641b3b71ed32d344a06ae7fb4e732043db7a081615ffd039983 3622 libcamera_0.7.2-1.dsc e27f5670fe9443eebc8e2f24235cd20b533324ef481a3684d34c78f1c3a12afb 2179697 libcamera_0.7.2.orig.tar.gz 437475ac9a4266ce481430a6d7868fa3c94f2e3107729713b3df4fa10c1b0d7e 23748 libcamera_0.7.2-1.debian.tar.xz"
+    "76015866440275837aeaba4a08b94292b6578053fae3659afb04e607c269e12f 3669 libcamera_0.8.0-4.dsc 89a7b743ac8660d9b53f58e4647be1d96c0b572f8a4bb0625806b5673ff493a5 2232753 libcamera_0.8.0.orig.tar.gz 33a4fa55a2db34fb6ea82fb9b615a84d11cc37872c2f186649a896e78e868f86 24952 libcamera_0.8.0-4.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/libc/libcamera"
   ],
   "Files": [
-    "9334b59a74868e84ae4b68ba3652f6d8 3622 libcamera_0.7.2-1.dsc b58a0b83220cce67c4c5469e2e78488d 2179697 libcamera_0.7.2.orig.tar.gz bc97242806e5b28f4b851f3fc9faa784 23748 libcamera_0.7.2-1.debian.tar.xz"
+    "2ac4ef84fa44dd179f28957e8f97f794 3669 libcamera_0.8.0-4.dsc f5462916cc20a7c265e854d74e35b1bc 2232753 libcamera_0.8.0.orig.tar.gz 213ae379aa26f8e384a81777dd98b123 24952 libcamera_0.8.0-4.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -33,7 +33,7 @@
     "libcamera"
   ],
   "Package-List": [
-    "gstreamer1.0-libcamera deb libs optional arch=linux-any libcamera-dev deb libdevel optional arch=linux-any libcamera-doc deb doc optional arch=all profile=!nodoc profile:v1=!nodoc libcamera-ipa deb libs optional arch=linux-any libcamera-tools deb video optional arch=linux-any libcamera-v4l2 deb libs optional arch=linux-any libcamera0.7 deb libs optional arch=linux-any python3-libcamera deb python optional arch=linux-any"
+    "gstreamer1.0-libcamera deb libs optional arch=linux-any libcamera-dev deb libdevel optional arch=linux-any libcamera-doc deb doc optional arch=all profile=!nodoc profile:v1=!nodoc libcamera-ipa deb libs optional arch=linux-any libcamera-qcam deb video optional arch=linux-any libcamera-tools deb video optional arch=linux-any libcamera-v4l2 deb libs optional arch=linux-any libcamera0.8 deb libs optional arch=linux-any python3-libcamera deb python optional arch=linux-any"
   ],
   "Priority": [
     "extra"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/multimedia-team/libcamera.git"
   ],
   "Version": [
-    "0.7.2-1"
+    "0.8.0-4"
   ]
 }
