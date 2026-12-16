@@ -6,19 +6,19 @@
     "journal-brief"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-python, python3-setuptools"
+    "debhelper-compat (= 14), dh-sequence-python3, dh-sequence-single-binary"
   ],
   "Build-Depends-Indep": [
-    "locales-all, python3-all, python3-flexmock, python3-pytest-mock, python3-setuptools, python3-systemd, python3-wheel, python3-yaml"
+    "locales-all, python3-all, python3-flexmock \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytest-mock \u003c!nocheck\u003e, python3-setuptools, python3-systemd \u003c!nocheck\u003e, python3-wheel \u003c!nocheck\u003e, python3-yaml \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "f9a96a4039f11a97eb2ed463e953f2ec005e3ce971e27cc4d131e30d13376dea 2131 journal-brief_1.1.8-4.dsc 1ba6074ef4942e2b0ec9d05f37b89a77c3b26ca2608bd49310eaa3c24e296985 36498 journal-brief_1.1.8.orig.tar.gz f3a73da2d73005a2b6eacdc7cd03a310491c6d2c00c7785db9f4bd8b86d1059d 4712 journal-brief_1.1.8-4.debian.tar.xz"
+    "4b2ad9eec93608a312c459725e3b7d5d3957ad622c60dd2715b33bf38ff55e27 2273 journal-brief_1.1.8-4.1.dsc 1ba6074ef4942e2b0ec9d05f37b89a77c3b26ca2608bd49310eaa3c24e296985 36498 journal-brief_1.1.8.orig.tar.gz 7321c56814ba7d77153558f0538e9974179b5d6993621802b59a8acb5e2b7edf 5164 journal-brief_1.1.8-4.1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/j/journal-brief"
   ],
   "Files": [
-    "0076bbf9f7026c03605175b6c344a559 2131 journal-brief_1.1.8-4.dsc a3afdef290200cb777c8f07119da715c 36498 journal-brief_1.1.8.orig.tar.gz 53aee30977627f6f949f361373d5dfb3 4712 journal-brief_1.1.8-4.debian.tar.xz"
+    "cf64754639e0be127d022614adcccc6d 2273 journal-brief_1.1.8-4.1.dsc a3afdef290200cb777c8f07119da715c 36498 journal-brief_1.1.8.orig.tar.gz 623eac0c6fa8a51d3303a12fecdc353b 5164 journal-brief_1.1.8-4.1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -44,6 +44,9 @@
   "Standards-Version": [
     "4.7.3"
   ],
+  "Testsuite": [
+    "autopkgtest-pkg-pybuild"
+  ],
   "Uploaders": [
     "Marc Haber \u003cmh+debian-packages@zugschlus.de\u003e"
   ],
@@ -54,6 +57,6 @@
     "https://salsa.debian.org/debian/journal-brief.git"
   ],
   "Version": [
-    "1.1.8-4"
+    "1.1.8-4.1"
   ]
 }
