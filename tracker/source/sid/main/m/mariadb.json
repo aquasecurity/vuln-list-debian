@@ -6,16 +6,16 @@
     "libmariadb-dev, libmariadb-dev-compat, libmariadb3, libmariadbd19t64, libmariadbd-dev, mariadb-common, mariadb-client-core, mariadb-client, mariadb-client-compat, mariadb-server-core, mariadb-server, mariadb-server-compat, mariadb-backup, mariadb-plugin-connect, mariadb-plugin-connect-jdbc, mariadb-plugin-s3, mariadb-plugin-rocksdb, mariadb-plugin-oqgraph, mariadb-plugin-mroonga, mariadb-plugin-spider, mariadb-plugin-gssapi-server, mariadb-plugin-gssapi-client, mariadb-plugin-cracklib-password-check, mariadb-plugin-hashicorp-key-management, mariadb-plugin-provider-bzip2, mariadb-plugin-provider-lz4, mariadb-plugin-provider-lzma, mariadb-plugin-provider-lzo, mariadb-plugin-provider-snappy, mariadb-test, mariadb-test-data"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), dh-apparmor, dh-exec, dh-package-notes, dh-sequence-dwz, dpkg-dev (\u003e= 1.22.5), bison, cmake, cracklib-runtime \u003c!nocheck\u003e, default-jdk:native, gdb \u003c!nocheck\u003e, libaio-dev [linux-any], libboost-dev, libbz2-dev, libcrack2-dev (\u003e= 2.9.0), libcrypt-dev, libcurl4-openssl-dev | libcurl4-dev, libedit-dev, libedit-dev:native, libfmt-dev (\u003e= 10.1.1+ds1-4) | libfmt-dev (\u003c\u003c 10), libjemalloc-dev [linux-any], libjudy-dev, libkrb5-dev, liblz4-dev, liblzma-dev, liblzo2-dev, libncurses-dev, libnet-ssleay-perl:native \u003c!nocheck\u003e, libnuma-dev [linux-any], libpam0g-dev, libpcre2-dev, libsnappy-dev, libssl-dev, libssl-dev:native, libsystemd-dev [linux-any], liburing-dev [linux-any], libxml2-dev, libzstd-dev (\u003e= 1.3.3), lsb-release, perl:any, po-debconf, psmisc, unixodbc-dev, uuid-dev, zlib1g-dev (\u003e= 1:1.1.3-5~), zlib1g-dev:native"
+    "debhelper-compat (= 14), dh-apparmor, dh-exec, dh-package-notes, dh-sequence-dwz, dpkg-dev (\u003e= 1.22.5), bison, cmake, cracklib-runtime \u003c!nocheck\u003e, default-jdk:native, gdb \u003c!nocheck\u003e, libaio-dev [linux-any], libboost-dev, libbz2-dev, libcrack2-dev (\u003e= 2.9.0), libcrypt-dev, libcurl4-openssl-dev | libcurl4-dev, libedit-dev, libedit-dev:native, libfmt-dev (\u003e= 10.1.1+ds1-4) | libfmt-dev (\u003c\u003c 10), libjemalloc-dev [linux-any], libjudy-dev, libkrb5-dev, liblz4-dev, liblzma-dev, liblzo2-dev, libncurses-dev, libnet-ssleay-perl:native \u003c!nocheck\u003e, libnuma-dev [linux-any], libpam0g-dev, libpcre2-dev, libpcre2-dev:native, libsnappy-dev, libssl-dev, libssl-dev:native, libsystemd-dev [linux-any], liburing-dev [linux-any], libxml2-dev, libzstd-dev (\u003e= 1.3.3), lsb-release, perl:any, po-debconf, psmisc, unixodbc-dev, uuid-dev, zlib1g-dev (\u003e= 1:1.1.3-5~), zlib1g-dev:native"
   ],
   "Checksums-Sha256": [
-    "92ac8f7dd70f7c1633063e6a5fc4bc0f5a42eb5ebd4b08dc77b3e0e91ab4113b 5427 mariadb_11.8.10+ds-1.dsc 1eea13a37198cdcbf0965355c2a1deaad99128781a3a6d0b12de4286753a686f 42353460 mariadb_11.8.10+ds.orig.tar.xz d363594cea930840c9ae97e9fb38727c8a1b5fc36cfb7b65708f44b44f9291d5 304032 mariadb_11.8.10+ds-1.debian.tar.xz"
+    "7fed8640159e945d6c144c77faf5e720be7d854238b400daa9a4e64b3f01d938 5351 mariadb_11.8.10+ds-2.dsc 1eea13a37198cdcbf0965355c2a1deaad99128781a3a6d0b12de4286753a686f 42353460 mariadb_11.8.10+ds.orig.tar.xz 1a5fac1c18ad2c8c5414cca509c09eb14f087cae7321082aa68e9c2a4960c1c7 308652 mariadb_11.8.10+ds-2.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/m/mariadb"
   ],
   "Files": [
-    "739368cc51f5e2b248e1b25876a20730 5427 mariadb_11.8.10+ds-1.dsc 648d0eed7d9cd5538f0e90a8ec69ef57 42353460 mariadb_11.8.10+ds.orig.tar.xz cdfe5800dad434c652343ad6367e077d 304032 mariadb_11.8.10+ds-1.debian.tar.xz"
+    "59b6be6fe5fdcdf389989b87993a99ae 5351 mariadb_11.8.10+ds-2.dsc 648d0eed7d9cd5538f0e90a8ec69ef57 42353460 mariadb_11.8.10+ds.orig.tar.xz e552121017ffa6e234b62b97e2853124 308652 mariadb_11.8.10+ds-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -45,10 +45,10 @@
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "diffutils, dpkg-dev, eatmydata"
+    "diffutils, dpkg-dev, eatmydata, procps"
   ],
   "Uploaders": [
-    "Otto Kekäläinen \u003cotto@debian.org\u003e"
+    "Otto Kekäläinen \u003cotto@debian.org\u003e, Aquila Macedo Costa \u003caquila@debian.org\u003e"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/mariadb-team/mariadb-server"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/mariadb-team/mariadb-server.git"
   ],
   "Version": [
-    "1:11.8.10+ds-1"
+    "1:11.8.10+ds-2"
   ]
 }

@@ -6,16 +6,19 @@
     "librust-http-0.2-dev"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-cargo, cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.49.0) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-bytes-1+default-dev \u003c!nocheck\u003e, librust-fnv-1+default-dev (\u003e= 1.0.5-~~) \u003c!nocheck\u003e, librust-itoa-1+default-dev \u003c!nocheck\u003e"
+    "debhelper-compat (= 13), dh-sequence-cargo"
+  ],
+  "Build-Depends-Arch": [
+    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.49.0) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-bytes-1+default-dev \u003c!nocheck\u003e, librust-fnv-1+default-dev (\u003e= 1.0.5) \u003c!nocheck\u003e, librust-itoa-1+default-dev \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "2fd1f41d2519b6ea1e7cf8c30b69d074fda5f25be935c812e7420caeeb8fd7a7 1959 rust-http-0.2_0.2.11-1.dsc 8947b1a6fad4393052c7ba1f4cd97bed3e953a95c79c92ad9b051a04611d9fbb 100478 rust-http-0.2_0.2.11.orig.tar.gz 0d0c52874b02284986928ec799f98c0090fdf0c3e321558b4f820ca41ecf0d1b 2924 rust-http-0.2_0.2.11-1.debian.tar.xz"
+    "9bc5e2c7de418afcb6db5d68e507742c2d389484bcd727949d1701e299db3167 2488 rust-http-0.2_0.2.12-1.dsc 601cbb57e577e2f5ef5be8e7b83f0f63994f25aa94d673e54a92d5c516d101f1 101964 rust-http-0.2_0.2.12.orig.tar.gz 113ce85e9527adf4822993caca9e2332a9b25479e1bb8441867ea63c8d6d69fe 4044 rust-http-0.2_0.2.12-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-http-0.2"
   ],
   "Files": [
-    "68b0cd94fed464f551c742f30695d10e 1959 rust-http-0.2_0.2.11-1.dsc de2b70e20ea3a85c7b92b356869a47f1 100478 rust-http-0.2_0.2.11.orig.tar.gz 7006421b0f045ef8535a09010520c19d 2924 rust-http-0.2_0.2.11-1.debian.tar.xz"
+    "c515d72204c62d7ee201fd24b4e63a16 2488 rust-http-0.2_0.2.12-1.dsc fb46b88c5cbf8bfe28124af1794f3934 101964 rust-http-0.2_0.2.12.orig.tar.gz 3aebbdf1fe63d8c121124e6dc4dffdb2 4044 rust-http-0.2_0.2.12-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,13 +42,13 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.0"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "dh-cargo, librust-doc-comment-0.3+default-dev, librust-indexmap+default-dev, librust-quickcheck-0.9+default-dev, librust-rand-0.7+default-dev, librust-seahash-3+default-dev, librust-serde-1+default-dev, librust-serde-json-1+default-dev, rustc"
+    "dh-cargo, librust-doc-comment-0.3+default-dev, librust-quickcheck-1+default-dev, librust-rand-0.8+default-dev, librust-serde-1+default-dev, librust-serde-json-1+default-dev, rustc"
   ],
   "Uploaders": [
     "kpcyrd \u003cgit@rxv.cc\u003e"
@@ -57,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/http-0.2]"
   ],
   "Version": [
-    "0.2.11-1"
+    "0.2.12-1"
   ]
 }

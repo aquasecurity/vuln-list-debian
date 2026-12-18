@@ -6,16 +6,19 @@
     "librust-colorsys-dev"
   ],
   "Build-Depends": [
-    "debhelper (\u003e= 12), dh-cargo (\u003e= 25), cargo:native \u003c!nocheck\u003e, rustc:native \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e"
+    "debhelper-compat (= 13), dh-sequence-cargo"
+  ],
+  "Build-Depends-Arch": [
+    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.85) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "31d53afaa117f4c72f8690eda880268dd60ce89bb3e2b1fe5a2392c895c5ffd9 2204 rust-colorsys_0.6.5-1.dsc 4dfdf9179d546b55ff3f88c9d93ecfaa3e9760163da5a1080af5243230dbbb70 24369 rust-colorsys_0.6.5.orig.tar.gz 58569f15724a8f389e479485adde6b3288f3ddf0e50ea45d3318ea84b0c7bee2 3680 rust-colorsys_0.6.5-1.debian.tar.xz"
+    "8c753066949578374f2e47d8478c29acfa465c9463fef1ce1a5c49a3df47b3e6 2251 rust-colorsys_1.1.1-1.dsc 00b70d98fc6fcfddd4ce2f630dbaab0456361fdf09dc0a3fabfbfd03f39fc5a7 36604 rust-colorsys_1.1.1.orig.tar.gz 18d1937eb5618398e307719d100666a50a4df1f15c1b54b570888e956ea00159 3028 rust-colorsys_1.1.1-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-colorsys"
   ],
   "Files": [
-    "1e1394f200e5e60e6000aeccb80f8afe 2204 rust-colorsys_0.6.5-1.dsc 9390c320961bc8b2e0385567c91c0f59 24369 rust-colorsys_0.6.5.orig.tar.gz 75790e353638644de82ece8712fa9ed8 3680 rust-colorsys_0.6.5-1.debian.tar.xz"
+    "d9f717ce1d564445d8c42f3879939d3d 2251 rust-colorsys_1.1.1-1.dsc 7f9b67bb8f8557adf8f95fecfa23b259 36604 rust-colorsys_1.1.1.orig.tar.gz a5e09f0df246840ed9b29e95e88f4e3d 3028 rust-colorsys_1.1.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,13 +42,13 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.5.1"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "dh-cargo"
+    "dh-cargo, librust-serde-json-1+default-dev, rustc"
   ],
   "Uploaders": [
     "Stephan Lachnit \u003cstephanlachnit@protonmail.com\u003e"
@@ -57,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/colorsys]"
   ],
   "Version": [
-    "0.6.5-1"
+    "1.1.1-1"
   ]
 }

@@ -9,16 +9,16 @@
     "debhelper-compat (= 13), dh-sequence-cargo"
   ],
   "Build-Depends-Arch": [
-    "cargo:native, rustc:native (\u003e= 1.74), libstd-rust-dev, librust-age-0.12+armor-dev (\u003e= 0.12.1), librust-age-0.12+cli-common-dev (\u003e= 0.12.1), librust-age-0.12+default-dev (\u003e= 0.12.1), librust-age-0.12+plugin-dev (\u003e= 0.12.1), librust-age-0.12+ssh-dev (\u003e= 0.12.1), librust-chrono-0.4+default-dev, librust-clap-4+default-dev (\u003e= 4.3), librust-clap-4+derive-dev (\u003e= 4.3), librust-clap-4+string-dev (\u003e= 4.3), librust-clap-4+unstable-styles-dev (\u003e= 4.3), librust-clap-complete-4+default-dev, librust-clap-mangen+default-dev (\u003c\u003c 0.4), librust-clap-mangen+default-dev (\u003e= 0.2), librust-console-dev (\u003c\u003c 0.17), librust-console-dev (\u003e= 0.15), librust-env-logger+default-dev (\u003c\u003c 0.12), librust-env-logger+default-dev (\u003e= 0.10), librust-flate2-1+default-dev, librust-i18n-embed-0.16+default-dev, librust-i18n-embed-0.16+desktop-requester-dev, librust-i18n-embed-0.16+fluent-system-dev, librust-i18n-embed-fl-0.10+default-dev, librust-lazy-static-1+default-dev, librust-log-0.4+default-dev, librust-pinentry-0.8+default-dev, librust-rust-embed-8+default-dev"
+    "cargo:native, rustc:native (\u003e= 1.87), libstd-rust-dev, librust-age-0.13+armor-dev, librust-age-0.13+cli-common-dev, librust-age-0.13+legacy-dev, librust-age-0.13+plugin-dev, librust-age-0.13+ssh-dev, librust-age-core-0.13+default-dev, librust-chrono-0.4+default-dev, librust-clap-4+default-dev (\u003e= 4.3), librust-clap-4+derive-dev (\u003e= 4.3), librust-clap-4+string-dev (\u003e= 4.3), librust-clap-4+unstable-styles-dev (\u003e= 4.3), librust-clap-complete-4+default-dev, librust-clap-mangen-0.3+default-dev, librust-console-0.16-dev, librust-env-logger-0.11+auto-color-dev, librust-env-logger-0.11+regex-dev, librust-flate2-1+default-dev, librust-i18n-embed-0.16+default-dev, librust-i18n-embed-0.16+desktop-requester-dev, librust-i18n-embed-0.16+fluent-system-dev, librust-i18n-embed-fl-0.10+default-dev, librust-log-0.4+default-dev, librust-pinentry-0.8+default-dev, librust-rust-embed-8+default-dev"
   ],
   "Checksums-Sha256": [
-    "5a2895d0b77598ee96269e67e2782176200c73285f027c19e8b0c58620348dff 3066 rust-rage_0.12.1-2.dsc 86601a897a12662ae5054230e98e7ae913b8c49477e5c6ad811f9bf55f1fb6b0 73265 rust-rage_0.12.1.orig.tar.gz e91be4f3443ea37235bb35dd7dde81260439c54bd8fc90ddf3e11a15e057b38d 3644 rust-rage_0.12.1-2.debian.tar.xz"
+    "b9bd32d373412cbe403ae003416575c91e6cd700d522ceefa84934db9106bb0d 2933 rust-rage_0.13.0-1.dsc 60109f395462d974dc4e538b4379b038126bd636d58834491a966295e66d1eda 84313 rust-rage_0.13.0.orig.tar.gz 3d47821c4b287704ac16647f19ddc2ad7e4c27981c18c8218587f033ddf5af37 4692 rust-rage_0.13.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-rage"
   ],
   "Files": [
-    "89b6cea87b33232bfecb74507797fc73 3066 rust-rage_0.12.1-2.dsc 0dd4dfa2c62d57b5f5cc5e906fbd6a70 73265 rust-rage_0.12.1.orig.tar.gz 863570b7051e308a4f88ec4addf809f6 3644 rust-rage_0.12.1-2.debian.tar.xz"
+    "dcded5e04fd90277bc9fbf567a677426 2933 rust-rage_0.13.0-1.dsc 0c4f3033355c7977b3e3f60b6e7935c6 84313 rust-rage_0.13.0.orig.tar.gz 00d1dac3a37aa070b26b29665d57c3ce 4692 rust-rage_0.13.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -44,6 +44,12 @@
   "Standards-Version": [
     "4.7.4"
   ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "rustc"
+  ],
   "Uploaders": [
     "Ivan Carvalho \u003civancarvalho@google.com\u003e"
   ],
@@ -54,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/rage]"
   ],
   "Version": [
-    "0.12.1-2"
+    "0.13.0-1"
   ]
 }
