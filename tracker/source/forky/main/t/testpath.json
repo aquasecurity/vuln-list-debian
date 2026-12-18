@@ -6,16 +6,19 @@
     "python3-testpath, python-testpath-doc"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-python, pybuild-plugin-pyproject, flit, python3-all, python3-sphinx, python3-pytest \u003c!nocheck\u003e"
+    "debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-flit"
+  ],
+  "Build-Depends-Indep": [
+    "dh-sequence-sphinxdoc \u003c!nodoc\u003e, python3-pytest \u003c!nocheck\u003e, python3-sphinx \u003c!nodoc\u003e"
   ],
   "Checksums-Sha256": [
-    "45838710c7d09ac1dbba11fe884e340df4d7f85d87a377777a4011b72f3f0dae 2187 testpath_0.6.0+dfsg-3.dsc d93e7da63b7a2a824ea6920dd23972e892b71a503a7440a77b53389a4a80c521 14460 testpath_0.6.0+dfsg.orig.tar.xz 34731f37ad83c42caeaea954a92694161eef85724ef241ba7d3848d6dfa426ed 3916 testpath_0.6.0+dfsg-3.debian.tar.xz"
+    "ae17cf1a40e1e006c2a72ce33f5dcc96c9e0daa417dcb572eb2cd958dc4ce732 2324 testpath_0.6.0+dfsg-4.dsc d93e7da63b7a2a824ea6920dd23972e892b71a503a7440a77b53389a4a80c521 14460 testpath_0.6.0+dfsg.orig.tar.xz df8c5c9b67630397fd8f00b298154986773358f2bdbf86bb0fb70c0408a361cd 4328 testpath_0.6.0+dfsg-4.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/t/testpath"
   ],
   "Files": [
-    "fd7a93c7f4cebc7f857c348abf484822 2187 testpath_0.6.0+dfsg-3.dsc 7ea96e80c22e74197c4555be1b57bbe7 14460 testpath_0.6.0+dfsg.orig.tar.xz 9aa3329921210555523b38e58b6bb2ca 3916 testpath_0.6.0+dfsg-3.debian.tar.xz"
+    "d69501a51292bc1031fae7840359e200 2324 testpath_0.6.0+dfsg-4.dsc 7ea96e80c22e74197c4555be1b57bbe7 14460 testpath_0.6.0+dfsg.orig.tar.xz 9867ad8465978c862ebab8b55269032b 4328 testpath_0.6.0+dfsg-4.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -30,7 +33,7 @@
     "testpath"
   ],
   "Package-List": [
-    "python-testpath-doc deb doc optional arch=all python3-testpath deb python optional arch=all"
+    "python-testpath-doc deb doc optional arch=all profile=!nodoc profile:v1=!nodoc python3-testpath deb python optional arch=all"
   ],
   "Priority": [
     "optional"
@@ -39,7 +42,7 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.6.0"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
@@ -57,6 +60,6 @@
     "https://salsa.debian.org/python-team/packages/testpath.git"
   ],
   "Version": [
-    "0.6.0+dfsg-3"
+    "0.6.0+dfsg-4"
   ]
 }

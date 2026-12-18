@@ -6,16 +6,16 @@
     "libclj-http-clojure"
   ],
   "Build-Depends": [
-    "clojure, debhelper-compat (= 13), default-jdk-headless, javahelper, leiningen, libcommons-codec-java, libcommons-io-java, libhttpasyncclient-java, libhttpclient-java, libhttpcore-java, libhttpmime-java, libpotemkin-clojure, libslingshot-clojure, maven-repo-helper"
+    "debhelper-compat (= 13), default-jdk-headless, dh-clojure, libcheshire-clojure \u003c!nocheck\u003e, libcommons-codec-java, libcommons-io-java, libcore-cache-clojure \u003c!nocheck\u003e, libhttpasyncclient-java, libhttpclient-java, libhttpcore-java, libhttpmime-java, libjakarta-servlet-api-java \u003c!nocheck\u003e, liblog4j2-java \u003c!nocheck\u003e, libnetty-java \u003c!nocheck\u003e, libpotemkin-clojure, libring-jetty-adapter-clojure \u003c!nocheck\u003e, libslingshot-clojure, libtools-reader-clojure \u003c!nocheck\u003e, libtools-logging-clojure \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "d0ac0bdb9396ca327c7a16a95d4f9c37d92e1d3353cbe40c56bbfa2cdaa2a5e4 1690 clj-http-clojure_3.12.3-2.dsc 42d7c3d1d3b9f5708edf0210078a91a2fe6be04df6234bd27ed649e495fbb4e0 97367 clj-http-clojure_3.12.3.orig.tar.gz 5ba496ce0afbc76471904059af200ae64c9bf7beda63e898ab233b0d6ef499d3 3532 clj-http-clojure_3.12.3-2.debian.tar.xz"
+    "33776f33e85730d6c0e8c6365aca066e7c0c20b3f0286c3a7ec6802c58e1d051 2197 clj-http-clojure_3.13.1-1.dsc 74a6b79eb6eaef5e9fc3b405cc7ab85d6e0b323c434b9dd5c8a1b280e8f72361 99165 clj-http-clojure_3.13.1.orig.tar.gz a3b1f500e8f71d50bddb31000a5bebd445fa82bb5f98b6660bb2ba535dcef657 13764 clj-http-clojure_3.13.1-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/c/clj-http-clojure"
   ],
   "Files": [
-    "009df56502518392fc2c4984bff536ce 1690 clj-http-clojure_3.12.3-2.dsc 505a288bf1f5c1d63f22d8c6a9ff0cbc 97367 clj-http-clojure_3.12.3.orig.tar.gz 0ffaaf7c6938254f5866cf2ac3f50178 3532 clj-http-clojure_3.12.3-2.debian.tar.xz"
+    "2d27e4ded275265ee66e88db09208f6b 2197 clj-http-clojure_3.13.1-1.dsc 7655092c6b67e6cf73d67b3550391873 99165 clj-http-clojure_3.13.1.orig.tar.gz a5435ea79827da552633ee55971c1f68 13764 clj-http-clojure_3.13.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,7 +39,13 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.6.2"
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "default-jre-headless, libcheshire-clojure, libcognitect-test-runner-clojure, libcore-cache-clojure, libjakarta-servlet-api-java, liblog4j2-java, libring-jetty-adapter-clojure, libtools-logging-clojure, libtools-reader-clojure"
   ],
   "Uploaders": [
     "Apollon Oikonomopoulos \u003capoikos@debian.org\u003e, Jérôme Charaoui \u003cjerome@riseup.net\u003e,"
@@ -51,6 +57,6 @@
     "https://salsa.debian.org/clojure-team/clj-http-clojure.git"
   ],
   "Version": [
-    "3.12.3-2"
+    "3.13.1-1"
   ]
 }
