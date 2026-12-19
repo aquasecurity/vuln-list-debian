@@ -3,22 +3,22 @@
     "any all"
   ],
   "Binary": [
-    "gnustep-gui-common, gnustep-gui-runtime, libgnustep-gui0.32, libgnustep-gui-dev, gnustep-gui-doc"
+    "gnustep-gui-common, gnustep-gui-runtime, libgnustep-gui0.33, libgnustep-gui-dev, gnustep-gui-doc"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), flite1-dev, libao-dev, libaspell-dev, libcups2-dev, libgif-dev, libgnustep-base-dev (\u003e= 1.31), libicns-dev, libicu-dev, libjpeg-dev, libmagickcore-dev, libpng-dev, libsndfile1-dev, libtiff-dev, m4, zlib1g-dev"
+    "debhelper-compat (= 14), flite1-dev, gnustep-make (\u003e= 2.9.4-3), libao-dev, libaspell-dev, libavformat-dev [!m68k !sh4 !x32], libcups2-dev, libgif-dev, libgnustep-base-dev (\u003e= 1.32), libicns-dev, libicu-dev, libjpeg-dev, libmagickcore-dev [!sh4], libpng-dev, libsndfile1-dev, libswscale-dev [!m68k !sh4 !x32], libtiff-dev, m4, zlib1g-dev"
   ],
   "Build-Depends-Indep": [
     "gnustep-base-doc \u003c!nodoc\u003e, texinfo \u003c!nodoc\u003e, texlive-base \u003c!nodoc\u003e, texlive-latex-base \u003c!nodoc\u003e"
   ],
   "Checksums-Sha256": [
-    "297a7270db2d61dd50fbf0fda732683045d086e3d1b277bf8685875d5fb23888 3031 gnustep-gui_0.32.0-6.dsc 0c03a1b6313babd592ec58fcb825091f77eb27429a4ce4306ec3a7cfa7f9a1f6 3116133 gnustep-gui_0.32.0.orig.tar.gz 93ec320217c533ab7179750678279d8ea86bbff68fc9c73c728ad85cfefa8db5 232 gnustep-gui_0.32.0.orig.tar.gz.asc 81ce5d6b7e3f543d11ebd04f18d838d8d239b3ec108ce961d160e5a43bcb884b 23024 gnustep-gui_0.32.0-6.debian.tar.xz"
+    "d97a2d9fd87a7807ec7c13b387a7b0af2f3c7112a5298d24a1dd26ed647ffc93 3166 gnustep-gui_0.33.0-3.dsc 3d5e5c2662fa4794a6e244682f434a89895e14cf600fff1db4039e77bf2c1c9a 3647980 gnustep-gui_0.33.0.orig.tar.gz 1aa5515cab6eefd25c841202086f0730fe8ac5bdb451e6b0c52942bf7927e918 232 gnustep-gui_0.33.0.orig.tar.gz.asc 64e6a8d330be9cc51df85215b100802f0159f3dfce9d149a395fb270291e6fd8 25216 gnustep-gui_0.33.0-3.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/g/gnustep-gui"
   ],
   "Files": [
-    "2be4ebd3d2de57e359d3a2a1d9bd4121 3031 gnustep-gui_0.32.0-6.dsc 73ff4fb07e356601a55610cb697ad462 3116133 gnustep-gui_0.32.0.orig.tar.gz a2ba7d18a6e93f044e7eb98fda4a9dee 232 gnustep-gui_0.32.0.orig.tar.gz.asc 24649baf8f200d0c23cdfb9caa87d7c4 23024 gnustep-gui_0.32.0-6.debian.tar.xz"
+    "4d6add85e6446a9fdca2883c7a1276d6 3166 gnustep-gui_0.33.0-3.dsc 4e49815128ba585a142b4a01a063f79c 3647980 gnustep-gui_0.33.0.orig.tar.gz fbd1582d7510acc1fb0a9c432a620100 232 gnustep-gui_0.33.0.orig.tar.gz.asc c2e193369b1c2f0a98df74730cad8e7a 25216 gnustep-gui_0.33.0-3.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -33,7 +33,7 @@
     "gnustep-gui"
   ],
   "Package-List": [
-    "gnustep-gui-common deb gnustep optional arch=all gnustep-gui-doc deb doc optional arch=all profile=!nodoc profile:v1=!nodoc gnustep-gui-runtime deb gnustep optional arch=any libgnustep-gui-dev deb libdevel optional arch=any libgnustep-gui0.32 deb libs optional arch=any"
+    "gnustep-gui-common deb gnustep optional arch=all gnustep-gui-doc deb doc optional arch=all profile=!nodoc profile:v1=!nodoc gnustep-gui-runtime deb gnustep optional arch=any libgnustep-gui-dev deb libdevel optional arch=any libgnustep-gui0.33 deb libs optional arch=any"
   ],
   "Priority": [
     "optional"
@@ -48,7 +48,7 @@
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "adequate, debhelper, file, gnustep-back-headless, shunit2"
+    "adequate, debhelper, file, fonts-urw-base35, gnustep-back0.33-cairo, shunit2, xauth, xvfb"
   ],
   "Uploaders": [
     "Eric Heintzmann \u003cheintzmann.eric@free.fr\u003e, Alex Myczko \u003ctar@debian.org\u003e, Yavor Doganov \u003cyavor@gnu.org\u003e"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/gnustep-team/gnustep-gui.git"
   ],
   "Version": [
-    "0.32.0-6"
+    "0.33.0-3"
   ]
 }

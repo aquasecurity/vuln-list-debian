@@ -3,19 +3,19 @@
     "any all"
   ],
   "Binary": [
-    "pdfproctools, netperfmeter-plotting, netperfmeter"
+    "netperfmeter, libfileio2, libfileio-dev, netperfmeter-common, netperfmeter-examples, netperfmeter-service, pdfproctools, netperfmeter-plotting, netperfmeter-all"
   ],
   "Build-Depends": [
-    "cmake, debhelper-compat (= 13), libbz2-dev, libsctp-dev (\u003e= 1.0.5)"
+    "cmake, debhelper-compat (= 13), gettext, ghostscript, graphicsmagick, libbz2-dev, liblocale-gettext-perl, liblzma-dev, libpdf-api2-perl, libsctp-dev [linux-any], libzstd-dev, pdf2svg, perl, procps, qpdf, r-base-core, r-cran-data.table, r-cran-dplyr, r-cran-ggplot2, zlib1g-dev, zstd"
   ],
   "Checksums-Sha256": [
-    "a858abf4485588d1e7e3e78ca92f4d6a674c43fefc76f7f48c6fc93bb32a249a 1883 netperfmeter_1.9.6-1.dsc 49421ae81d8c0d2082d133d933b7ec49770ff8d9970773cd23c4c6655da72f91 283172 netperfmeter_1.9.6.orig.tar.xz fcf01493b8bec130d56d6828d997b621121c8e068ebdd610de54941d9140af6a 2913 netperfmeter_1.9.6.orig.tar.xz.asc 46b2506b0913e7cc2ccc9e3279ad41a3eb60477ba907a029e992d6642783647e 76652 netperfmeter_1.9.6-1.debian.tar.xz"
+    "183fc7eae389d792f04c11bcf1681409d3ef07e2e40f9476bf35ecc45c17d5d7 2821 netperfmeter_3.0.0-1.dsc 3736912856d82edb30701e4c7e304d14650d07ef539ff1dd7d820e67d0328f61 2457788 netperfmeter_3.0.0.orig.tar.xz f5d1d2ad269802b6c86f2c26dfd18ba8d5d611851d05724fabe60c875b3e9b90 2913 netperfmeter_3.0.0.orig.tar.xz.asc 5891f3c316bd49ef87943a9bd4328bfad8a12e27648c5de95b9e1893dfb6728a 78564 netperfmeter_3.0.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/n/netperfmeter"
   ],
   "Files": [
-    "5f7513b457af2c55816da92f6b1a0fc7 1883 netperfmeter_1.9.6-1.dsc 6d8e6e21e3c7debf8074b62dc1a15e93 283172 netperfmeter_1.9.6.orig.tar.xz 18c40ae9cfd2122dd89b3173d643c6e1 2913 netperfmeter_1.9.6.orig.tar.xz.asc 8f5830689aeb8506da51921dda791814 76652 netperfmeter_1.9.6-1.debian.tar.xz"
+    "306319947ae8aa17dacc34fbc00f24d4 2821 netperfmeter_3.0.0-1.dsc 818d0986f633a6e700282913a75bbcd1 2457788 netperfmeter_3.0.0.orig.tar.xz 7732dbcf46b9dd244f4b79b8554627c8 2913 netperfmeter_3.0.0.orig.tar.xz.asc 5164efea67fa95bf9490f197f50c568d 78564 netperfmeter_3.0.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -24,13 +24,13 @@
     "https://www.nntb.no/~dreibh/netperfmeter/"
   ],
   "Maintainer": [
-    "Thomas Dreibholz \u003cthomas.dreibholz@gmail.com\u003e"
+    "Thomas Dreibholz \u003cdreibh@simula.no\u003e"
   ],
   "Package": [
     "netperfmeter"
   ],
   "Package-List": [
-    "netperfmeter deb net optional arch=any netperfmeter-plotting deb net optional arch=all pdfproctools deb net optional arch=all"
+    "libfileio-dev deb libdevel optional arch=any libfileio2 deb libs optional arch=any netperfmeter deb net optional arch=any netperfmeter-all deb net optional arch=all netperfmeter-common deb net optional arch=all netperfmeter-examples deb net optional arch=all netperfmeter-plotting deb net optional arch=all netperfmeter-service deb net optional arch=all pdfproctools deb net optional arch=all"
   ],
   "Priority": [
     "optional"
@@ -39,12 +39,12 @@
     "net"
   ],
   "Standards-Version": [
-    "4.6.2"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
   ],
   "Version": [
-    "1.9.6-1"
+    "3.0.0-1"
   ]
 }

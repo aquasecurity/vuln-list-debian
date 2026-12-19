@@ -9,10 +9,10 @@
     "debhelper-compat (= 13), default-jdk, maven-debian-helper (\u003e= 2.6)"
   ],
   "Build-Depends-Indep": [
-    "libbuild-helper-maven-plugin-java, libjackson2-annotations-java (\u003e= 2.23), libjackson2-core-java (\u003e= 2.23.0), libjackson2-databind-java (\u003e= 2.23.0), libmaven-bundle-plugin-java, libmaven-shade-plugin-java, libreplacer-java, libassertj-core-java, libmockito-java, junit5 \u003c!nocheck\u003e, libsurefire-java \u003c!nocheck\u003e"
+    "libbuild-helper-maven-plugin-java, libjackson2-annotations-java (\u003e= 2.23), libjackson2-core-java (\u003e= 2.23.1), libjackson2-databind-java (\u003e= 2.23.1), libmaven-bundle-plugin-java, libmaven-shade-plugin-java, libreplacer-java, libassertj-core-java, libmockito-java, junit5 \u003c!nocheck\u003e, libsurefire-java \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "8e0579f0c95e6d779066d2ec5b263eea5dee9311e5e9ea3d99057f74f80810c6 3572 jackson-modules-java8_2.23.0-1.dsc 09fdc309a32cd80d1cc71500d2b2ddf20616e2ff6ba0656b772b090c69757a4c 116412 jackson-modules-java8_2.23.0.orig.tar.xz e0d84643a461fccf97ec4f68c3ad575f4da1b47ccd1116bcebb87fdfc27c381a 3380 jackson-modules-java8_2.23.0-1.debian.tar.xz"
+    "a3918599dff44ae626268306657987187ead04b12408a055eec4c3d515dfd602 3572 jackson-modules-java8_2.23.1-1.dsc 9bf78cb0d61c9f4d50d65fcf5bbb4120b5c58847def59c2aae2a990a4652baeb 117312 jackson-modules-java8_2.23.1.orig.tar.xz a1ae6297e70da038ba3d7931c0d8cbd9a27491fcebcd562dcb7ec60dfeb0c743 3428 jackson-modules-java8_2.23.1-1.debian.tar.xz"
   ],
   "Description": [
     "Jackson support modules for Java 8 Set of support modules for Java 8 datatypes (Optionals, date/time) and features (parameter names). When used with Jackson 2.x, Java 8 support is provided via 3 separate modules: . * Parameter names: support for detecting constructor and factory method (\"creator\") parameters without having to use @JsonProperty annotation + provides com.fasterxml.jackson.module.paramnames.ParameterNamesModule . * Java 8 Date/time: support for Java 8 date/time types (specified in JSR-310 specification) + provides com.fasterxml.jackson.datatype.jsr310.JavaTimeModule + ALSO provides legacy variant com.fasterxml.jackson.datatype.jsr310.JSR310TimeModule + difference between 2 modules is that of configuration defaults: use of JavaTimeModule strongly recommended for new code . * Java 8 Datatypes: support for other new Java 8 datatypes outside of date/time: most notably Optional, OptionalLong, OptionalDouble + provides com.fasterxml.jackson.datatype.jdk8.Jdk8Module"
@@ -21,7 +21,7 @@
     "pool/main/j/jackson-modules-java8"
   ],
   "Files": [
-    "a389bd43b80212a3505bf9ac386a31ec 3572 jackson-modules-java8_2.23.0-1.dsc 3014763935e833370d42a7ff0173a49a 116412 jackson-modules-java8_2.23.0.orig.tar.xz 0f826069ef76464cb62c146229d1f1c8 3380 jackson-modules-java8_2.23.0-1.debian.tar.xz"
+    "213f89423e8bd7d226cb8a4792eaaa2b 3572 jackson-modules-java8_2.23.1-1.dsc 97a7a7f369659bc1c974f3d11687b9f7 117312 jackson-modules-java8_2.23.1.orig.tar.xz 4e5e856d804488b3c31dda79dfee1d6a 3428 jackson-modules-java8_2.23.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/java-team/jackson-modules-java8.git"
   ],
   "Version": [
-    "2.23.0-1"
+    "2.23.1-1"
   ]
 }
