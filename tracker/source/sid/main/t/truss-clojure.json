@@ -6,22 +6,22 @@
     "libtruss-clojure"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), default-jdk, javahelper, leiningen, libclojure-java, maven-repo-helper"
+    "debhelper-compat (= 13), default-jdk-headless, dh-clojure, libencore-clojure \u003c!nocheck\u003e, libtest-check-clojure \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "c05ea05f6afb9f8e30e091ebcf917e2454abe24e205befc765bb1f42ec07392b 2174 truss-clojure_1.6.0.8.g3eed445-2.dsc c477eb7fefcc4dfcbaf6fe62bed399e06e1b398d630e6ccf7838ecc96955750c 182660 truss-clojure_1.6.0.8.g3eed445.orig.tar.xz bace3d17f4ee054d0c088f2bcdd39b5b6283cc0ca84c0524bfae6687ec4f1e38 6732 truss-clojure_1.6.0.8.g3eed445-2.debian.tar.xz"
+    "61c0605d63f663b39ee227ee0505644ecc3e3a040c7ab71e49c6a68e9520675c 1604 truss-clojure_2.5.1-1.dsc aaf420bd3786991ec4dbb114631edc37a4a8f618a9c74f4add6b2111b8c40045 129932 truss-clojure_2.5.1.orig.tar.gz c4eb28c43122ea2a38aba669c746f44a472ab610b2a1bbfb914a54d94cba9420 6252 truss-clojure_2.5.1-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/t/truss-clojure"
   ],
   "Files": [
-    "24329fe230b0d86942cf8b9b8fe8a8a2 2174 truss-clojure_1.6.0.8.g3eed445-2.dsc 2bd755c88d57fd7b10d47b3915b21772 182660 truss-clojure_1.6.0.8.g3eed445.orig.tar.xz 159245151647edcefb52f3149306627b 6732 truss-clojure_1.6.0.8.g3eed445-2.debian.tar.xz"
+    "bf3fa9afc2b8050c19b1a96ab812282b 1604 truss-clojure_2.5.1-1.dsc b5e6ba374dbd56dbccd30b1c3fb714e6 129932 truss-clojure_2.5.1.orig.tar.gz 7f5df835afaf1b9c005c4145017c1aa9 6252 truss-clojure_2.5.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Homepage": [
-    "https://github.com/ptaoussanis/truss"
+    "https://github.com/taoensso/truss"
   ],
   "Maintainer": [
     "Debian Clojure Maintainers \u003cteam+clojure@tracker.debian.org\u003e"
@@ -39,13 +39,13 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.6.1"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "clojure"
+    "default-jre-headless, libcognitect-test-runner-clojure, libencore-clojure, libtest-check-clojure"
   ],
   "Uploaders": [
     "Jérôme Charaoui \u003cjerome@riseup.net\u003e,"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/clojure-team/truss-clojure.git"
   ],
   "Version": [
-    "1.6.0.8.g3eed445-2"
+    "2.5.1-1"
   ]
 }
