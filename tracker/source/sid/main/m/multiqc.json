@@ -6,16 +6,16 @@
     "multiqc"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-python3, python3-all, python3-click, python3-coloredlogs \u003c!nocheck\u003e, python3-humanfriendly \u003c!nocheck\u003e, python3-humanize \u003c!nocheck\u003e, python3-jinja2, python3-lzstring, python3-markdown, python3-matplotlib, python3-numpy, python3-plotly \u003c!nocheck\u003e, python3-pyaml-env \u003c!nocheck\u003e, python3-requests, python3-rich \u003c!nocheck\u003e, python3-rich-click \u003c!nocheck\u003e, python3-setuptools, python3-spectra, python3-yaml"
+    "debhelper-compat (= 13), dh-sequence-python3, python3-all, python3-boto3, python3-click, python3-coloredlogs, python3-dotenv, python3-humanize, python3-jinja2, python3-jsonschema, python3-markdown, python3-natsort, python3-numpy, python3-packaging, python3-pil, python3-plotly, python3-polars, python3-pyarrow, python3-pydantic, python3-pytest \u003c!nocheck\u003e, python3-requests, python3-rich, python3-rich-click, python3-setuptools, python3-spectra, python3-tiktoken, python3-tqdm, python3-typeguard, python3-yaml"
   ],
   "Checksums-Sha256": [
-    "c83d849eaefc9743410a36d595512ed704e9dbfefc54f9b757e1a0884defc3b4 2733 multiqc_1.21+dfsg-4.dsc 12e49e7f450704e32f64cd026de11fcae28e1bd835c20eeb91efb3330b7cb412 16969784 multiqc_1.21+dfsg.orig-debian-tests-data.tar.xz d30b441a3f3b0126ad6ff2c9baa6f253e54bd799fd9d0463bbab6861c373a434 1937268 multiqc_1.21+dfsg.orig.tar.xz 6744ae7e797f0373668e7833dc4f30f950345922f0a64ffbedbfad406a2a586c 12376 multiqc_1.21+dfsg-4.debian.tar.xz"
+    "d68db70f3610929865291b5c9e53fe377c0dbc99c54762787309914c6f9b9059 2840 multiqc_1.35+dfsg-1.dsc 7da17da4721257afdc53e4256a3551f778204f980e5d04f90d0a5a84caf5f451 17042676 multiqc_1.35+dfsg.orig-debian-tests-data.tar.xz c2089481076e54c36d9dcbc1a8de77f96b93fcdcc1a3f9c16d02bdead8520667 5269220 multiqc_1.35+dfsg.orig.tar.xz c1763dc3f9d269080704851c502ea9583980a3a2048dcc9e8dc32dfd5551952f 21764 multiqc_1.35+dfsg-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/m/multiqc"
   ],
   "Files": [
-    "f9af7640751bdad06cbbc7d81c1251b2 2733 multiqc_1.21+dfsg-4.dsc 76708ca40def1bce4fe750ffce2e682a 16969784 multiqc_1.21+dfsg.orig-debian-tests-data.tar.xz f09501931ead3d3c2e6fa5777fd55607 1937268 multiqc_1.21+dfsg.orig.tar.xz b9e2baa88d2438d977a4fadf2a03e0cc 12376 multiqc_1.21+dfsg-4.debian.tar.xz"
+    "cfd5729e422579ea3d9e662b5d93ed34 2840 multiqc_1.35+dfsg-1.dsc 09c2acb7da93ccfd1183f4c46884e8a9 17042676 multiqc_1.35+dfsg.orig-debian-tests-data.tar.xz a0f97bc6746e8c351d0a0a2419edd8a3 5269220 multiqc_1.35+dfsg.orig.tar.xz b35227e2f32b23e25f735fd1cd96b1a4 21764 multiqc_1.35+dfsg-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -44,6 +44,9 @@
   "Testsuite": [
     "autopkgtest"
   ],
+  "Testsuite-Triggers": [
+    "python3-pytest"
+  ],
   "Uploaders": [
     "Andreas Tille \u003ctille@debian.org\u003e, Steffen Moeller \u003cmoeller@debian.org\u003e"
   ],
@@ -54,6 +57,6 @@
     "https://salsa.debian.org/med-team/multiqc.git"
   ],
   "Version": [
-    "1.21+dfsg-4"
+    "1.35+dfsg-1"
   ]
 }
