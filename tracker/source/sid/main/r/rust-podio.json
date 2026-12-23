@@ -6,19 +6,25 @@
     "librust-podio-dev"
   ],
   "Build-Depends": [
-    "debhelper (\u003e= 11), dh-cargo (\u003e= 10), cargo:native \u003c!nocheck\u003e, rustc:native \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e"
+    "debhelper-compat (= 13), dh-sequence-cargo"
+  ],
+  "Build-Depends-Arch": [
+    "cargo:native \u003c!nocheck\u003e, rustc:native \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "601893f89fb2a739ac51cd9a439f9016d82b15704753bd8db283927bdc087579 2033 rust-podio_0.1.6-1.dsc 780fb4b6698bbf9cf2444ea5d22411cef2953f0824b98f33cf454ec5615645bd 10186 rust-podio_0.1.6.orig.tar.gz 5a8a7a054f9607637c0a05712cbaf9a8cff3f0a357523a9131ec297b1ea9d8c8 2368 rust-podio_0.1.6-1.debian.tar.xz"
+    "82a70de57e843a1ba9643745c1885235c1d57429378b184d0e6144756ddb8a42 2160 rust-podio_0.2.0-1.dsc e8397ced6c053ce95acd8383d3240246e41e3e2f5a7245050f5221e5a4438ac2 9898 rust-podio_0.2.0.orig.tar.gz 60f961ccecfae27810b867325069a8655410db07d51fb5ab97add4dd46763d23 2728 rust-podio_0.2.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-podio"
   ],
   "Files": [
-    "15f8026945536f1bbfa7d88e854914c5 2033 rust-podio_0.1.6-1.dsc 7261ce43635fd9c2a009810db04d6901 10186 rust-podio_0.1.6.orig.tar.gz a67cbeff6f84e3c8746ab2d8e4789d68 2368 rust-podio_0.1.6-1.debian.tar.xz"
+    "8565a1a4e946e024d346d270540c1611 2160 rust-podio_0.2.0-1.dsc 20f32788fb527c8489c70fad7d0000d5 9898 rust-podio_0.2.0.orig.tar.gz b161ad40a82429c0bdfc008ef47c0c82 2728 rust-podio_0.2.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://github.com/mvdnes/podio.git"
   ],
   "Maintainer": [
     "Debian Rust Maintainers \u003cpkg-rust-maintainers@alioth-lists.debian.net\u003e"
@@ -36,7 +42,13 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.2.0"
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "dh-cargo, rustc"
   ],
   "Uploaders": [
     "Sylvestre Ledru \u003csylvestre@debian.org\u003e"
@@ -48,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/podio]"
   ],
   "Version": [
-    "0.1.6-1"
+    "0.2.0-1"
   ]
 }

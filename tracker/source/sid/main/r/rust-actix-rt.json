@@ -9,16 +9,16 @@
     "debhelper-compat (= 13), dh-sequence-cargo"
   ],
   "Build-Depends-Arch": [
-    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.88) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-actix-macros-0.2+default-dev (\u003e= 0.2.3) \u003c!nocheck\u003e, librust-futures-core-0.3-dev \u003c!nocheck\u003e, librust-tokio-1+default-dev (\u003e= 1.44.2) \u003c!nocheck\u003e, librust-tokio-1+io-util-dev (\u003e= 1.44.2) \u003c!nocheck\u003e, librust-tokio-1+net-dev (\u003e= 1.44.2) \u003c!nocheck\u003e, librust-tokio-1+parking-lot-dev (\u003e= 1.44.2) \u003c!nocheck\u003e, librust-tokio-1+rt-dev (\u003e= 1.44.2) \u003c!nocheck\u003e, librust-tokio-1+signal-dev (\u003e= 1.44.2) \u003c!nocheck\u003e, librust-tokio-1+sync-dev (\u003e= 1.44.2) \u003c!nocheck\u003e, librust-tokio-1+time-dev (\u003e= 1.44.2) \u003c!nocheck\u003e"
+    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.89) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-actix-macros-0.2+default-dev (\u003e= 0.2.3) \u003c!nocheck\u003e, librust-futures-core-0.3-dev \u003c!nocheck\u003e, librust-tokio-1+default-dev (\u003e= 1.44.2) \u003c!nocheck\u003e, librust-tokio-1+io-util-dev (\u003e= 1.44.2) \u003c!nocheck\u003e, librust-tokio-1+net-dev (\u003e= 1.44.2) \u003c!nocheck\u003e, librust-tokio-1+parking-lot-dev (\u003e= 1.44.2) \u003c!nocheck\u003e, librust-tokio-1+rt-dev (\u003e= 1.44.2) \u003c!nocheck\u003e, librust-tokio-1+signal-dev (\u003e= 1.44.2) \u003c!nocheck\u003e, librust-tokio-1+sync-dev (\u003e= 1.44.2) \u003c!nocheck\u003e, librust-tokio-1+time-dev (\u003e= 1.44.2) \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "4fff7b969f6f7c81e40fdb0a981f4b08ca271a214aaf757349cef1eaa84c5c45 2853 rust-actix-rt_2.15.0+ds-1.dsc 62221ab2d6cf1f0c0a19dd6ef613a4ffe1e79960d2a8172cc244756820eba27b 21403 rust-actix-rt_2.15.0+ds.orig.tar.gz 481baef4158c2e3d6fdfdc083ce3dbcd6a7ff2809c301a3c64c8e57c303866b2 3932 rust-actix-rt_2.15.0+ds-1.debian.tar.xz"
+    "972ea5aa8594509ec2be2d45ded1adcca4439c073fa7006f784cb8904aaed7cc 2922 rust-actix-rt_2.16.1+ds-1.dsc 3be7c67248d330c32fa1aa56cb5241ca15a64dcd1eff2b09b0506406ac4cddda 25098 rust-actix-rt_2.16.1+ds.orig.tar.gz c50ece853fd21463271df14583628fd2ec7b44721dbed6e4f77184458d95c7c8 3988 rust-actix-rt_2.16.1+ds-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-actix-rt"
   ],
   "Files": [
-    "a359dffd2000495c7eac09fcb936fe99 2853 rust-actix-rt_2.15.0+ds-1.dsc 0964d4634e468d7d376d72384b1a2c82 21403 rust-actix-rt_2.15.0+ds.orig.tar.gz 816afe0cf98b1c6eba90e45a84803c66 3932 rust-actix-rt_2.15.0+ds-1.debian.tar.xz"
+    "ec5deec4962a80dfd1f1765ea7a83106 2922 rust-actix-rt_2.16.1+ds-1.dsc 2663aa52cbc3af822e2d22e1170773f1 25098 rust-actix-rt_2.16.1+ds.orig.tar.gz 4cf69bdd9d73d9b8b3609bd9e5b2990c 3988 rust-actix-rt_2.16.1+ds-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -48,7 +48,7 @@
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "dh-cargo, librust-tokio-1+default-dev, librust-tokio-1+rt-multi-thread-dev, rustc"
+    "dh-cargo, librust-tokio-1+default-dev, librust-tokio-1+rt-multi-thread-dev, librust-tokio-util-0.7+default-dev, librust-tokio-util-0.7+time-dev, rustc"
   ],
   "Uploaders": [
     "Sylvestre Ledru \u003csylvestre@debian.org\u003e, Alexander Kjäll \u003calexander.kjall@gmail.com\u003e, kpcyrd \u003cgit@rxv.cc\u003e"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/actix-rt]"
   ],
   "Version": [
-    "2.15.0+ds-1"
+    "2.16.1+ds-1"
   ]
 }

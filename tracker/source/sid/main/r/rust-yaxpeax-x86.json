@@ -6,16 +6,19 @@
     "librust-yaxpeax-x86-dev"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-cargo, cargo:native \u003c!nocheck\u003e, rustc:native \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-cfg-if-1+default-dev \u003c!nocheck\u003e, librust-num-traits-0.2-dev \u003c!nocheck\u003e, librust-serde-1+default-dev \u003c!nocheck\u003e, librust-serde-derive-1+default-dev \u003c!nocheck\u003e, librust-yaxpeax-arch-0.3+alloc-dev (\u003e= 0.3.1-~~) \u003c!nocheck\u003e, librust-yaxpeax-arch-0.3+colors-dev (\u003e= 0.3.1-~~) \u003c!nocheck\u003e, librust-yaxpeax-arch-0.3+std-dev (\u003e= 0.3.1-~~) \u003c!nocheck\u003e, librust-yaxpeax-arch-0.3+use-serde-dev (\u003e= 0.3.1-~~) \u003c!nocheck\u003e, librust-yaxpeax-arch-0.3-dev (\u003e= 0.3.1-~~) \u003c!nocheck\u003e"
+    "debhelper-compat (= 13), dh-sequence-cargo"
+  ],
+  "Build-Depends-Arch": [
+    "cargo:native \u003c!nocheck\u003e, rustc:native \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-cfg-if-1+default-dev \u003c!nocheck\u003e, librust-num-traits-0.2-dev \u003c!nocheck\u003e, librust-serde-1+default-dev \u003c!nocheck\u003e, librust-serde-derive-1+default-dev \u003c!nocheck\u003e, librust-yaxpeax-arch-0.3+alloc-dev (\u003e= 0.3.1) \u003c!nocheck\u003e, librust-yaxpeax-arch-0.3+colors-dev (\u003e= 0.3.1) \u003c!nocheck\u003e, librust-yaxpeax-arch-0.3+std-dev (\u003e= 0.3.1) \u003c!nocheck\u003e, librust-yaxpeax-arch-0.3+use-serde-dev (\u003e= 0.3.1) \u003c!nocheck\u003e, librust-yaxpeax-arch-0.3-dev (\u003e= 0.3.1) \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "4fd3687ecf8829d5e603e455e5bdca2151ccbc1842dd102ced679d2a1227e798 2759 rust-yaxpeax-x86_2.0.0-1.dsc 9a9a30b7dd533c7b1a73eaf7c4ea162a7a632a2bb29b9fff47d8f2cc8513a883 648564 rust-yaxpeax-x86_2.0.0.orig.tar.gz 1a3dd0937596ebda439220608d7479e155aaa7b70c7117496b55faf5c5cd1d01 3828 rust-yaxpeax-x86_2.0.0-1.debian.tar.xz"
+    "28e6b1c763c43ad798ca3cf06240f196d9f4f1801ca2cc03605df01fc8c9b6df 2834 rust-yaxpeax-x86_2.2.1-1.dsc 9c9d20d93c5efc168a0f0576ad0a5e8fc7826aa5f41c37ede54527d655e0625d 890069 rust-yaxpeax-x86_2.2.1.orig.tar.gz 1099de3dd584b9f4a0fedcf89c7cd9118091597c962997ab677acce9d4dd8bd9 4200 rust-yaxpeax-x86_2.2.1-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-yaxpeax-x86"
   ],
   "Files": [
-    "37ba41506f3f26f14e0ee040d23c875c 2759 rust-yaxpeax-x86_2.0.0-1.dsc 1eb660a98d218ac741f9a2cbd5155c26 648564 rust-yaxpeax-x86_2.0.0.orig.tar.gz ed374e9a6d37985c71e7563a0a153c5a 3828 rust-yaxpeax-x86_2.0.0-1.debian.tar.xz"
+    "4b7fef1953d284a5501f30309dde16a9 2834 rust-yaxpeax-x86_2.2.1-1.dsc 5404ecc8b8a92cf79c86ab79f5724693 890069 rust-yaxpeax-x86_2.2.1.orig.tar.gz e1e2fc766ba1363934a807314a3e2c1f 4200 rust-yaxpeax-x86_2.2.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,13 +42,13 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.0"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "dh-cargo, libcapstone-dev, librust-rand-0.8+default-dev, rustc"
+    "dh-cargo, libcapstone-dev, librust-rand-0.10+default-dev, librust-rand-0.10+thread-rng-dev, librust-serde-json-1+default-dev, librust-tempfile-3+default-dev, rustc"
   ],
   "Uploaders": [
     "Sylvestre Ledru \u003csylvestre@debian.org\u003e"
@@ -57,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/yaxpeax-x86]"
   ],
   "Version": [
-    "2.0.0-1"
+    "2.2.1-1"
   ]
 }
