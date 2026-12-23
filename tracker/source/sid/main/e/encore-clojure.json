@@ -6,16 +6,16 @@
     "libencore-clojure"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), default-jdk, javahelper, leiningen, libclojure-java, libcomplete-clojure, libcore-async-clojure, libnrepl-clojure, libtest-check-clojure, libtools-reader-clojure, libtruss-clojure, maven-repo-helper"
+    "debhelper-compat (= 13), default-jdk-headless, dh-clojure, libtools-reader-clojure (\u003e= 1.6.0-5), libcore-async-clojure (\u003e= 1.5.648-4) \u003c!nocheck\u003e, libtest-check-clojure \u003c!nocheck\u003e, libtruss-clojure (\u003e= 2.5.1)"
   ],
   "Checksums-Sha256": [
-    "dcad69e725e0527bb27b916a77daf932fc21d37d8b94b1fc0bc64ed7ea5a9c79 2241 encore-clojure_3.22.0-2.dsc f2bbde854af0e980de2997ecde913686bce79d0948178fbd6c3b497b260d4479 49488 encore-clojure_3.22.0.orig.tar.xz 3f56be643eda819af36e97f303fdd068e948acefd2228b4f7a18a79334f92b1e 6644 encore-clojure_3.22.0-2.debian.tar.xz"
+    "8cdf1347f1d254e45afe205c38f15bd58c00430176c4401d1addca15d3b58cab 1723 encore-clojure_3.174.0-1.dsc 5dc5185a0a41f97840d0ae24e11eb9a1b8d29530c795334558e00486e5cd9b04 162453 encore-clojure_3.174.0.orig.tar.gz 926e31ed03be6cc72c56fc3ae30dcd17758846511654d568b9d0ab5f93562874 6544 encore-clojure_3.174.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/e/encore-clojure"
   ],
   "Files": [
-    "61a81a9e6cc254c197f23b9f28df1ea7 2241 encore-clojure_3.22.0-2.dsc 59f46da315ee576bbb4f8258c1d7b946 49488 encore-clojure_3.22.0.orig.tar.xz c4db1daef2911ffa9a3d5f79b60de1ab 6644 encore-clojure_3.22.0-2.debian.tar.xz"
+    "fb5270eac1242d83b17fdc97df8c417a 1723 encore-clojure_3.174.0-1.dsc bbffa9632501f00b28136d6e0e733f79 162453 encore-clojure_3.174.0.orig.tar.gz 81955525316c921eb93923a5c50e70cf 6544 encore-clojure_3.174.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,13 +39,13 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.6.1"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "clojure"
+    "default-jre-headless, libcognitect-test-runner-clojure, libcore-async-clojure, libtest-check-clojure"
   ],
   "Uploaders": [
     "Jérôme Charaoui \u003cjerome@riseup.net\u003e,"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/clojure-team/encore-clojure.git"
   ],
   "Version": [
-    "3.22.0-2"
+    "3.174.0-1"
   ]
 }
