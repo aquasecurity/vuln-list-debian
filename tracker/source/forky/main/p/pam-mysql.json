@@ -6,16 +6,16 @@
     "libpam-mysql"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), default-libmysqlclient-dev, libcrypt-dev, libpam0g-dev, libssl-dev, pkgconf"
+    "debhelper-compat (= 14), libcrypt-dev, libmariadb-dev-compat | libmysqlclient-dev, libpam0g-dev, libssl-dev, pkgconf"
   ],
   "Checksums-Sha256": [
-    "c16d2cc7919bb9d074d7082cd3f21168b3c7a37f27c375b906f7152b651e4ecc 2003 pam-mysql_0.8.2-3.dsc 012529868418bcb23b22d466ca7e526a6a08f42736cd67d41118151e285c777b 55023 pam-mysql_0.8.2.orig.tar.gz 5ff4450a546b3ca7cdeb817316c868e4f0e8b52c02c248beda6f66ef36d64c29 17244 pam-mysql_0.8.2-3.debian.tar.xz"
+    "af7cd24d417f89095a84a418852dfd67ae09e071e2bbab881b85fb736086d58e 2034 pam-mysql_0.8.2-4.dsc 012529868418bcb23b22d466ca7e526a6a08f42736cd67d41118151e285c777b 55023 pam-mysql_0.8.2.orig.tar.gz 3e9af7ca5706923d9fc6a51685ac45237ea351120197739357d03f881edf28b3 19068 pam-mysql_0.8.2-4.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/pam-mysql"
   ],
   "Files": [
-    "c1c10ba2dd47fff83f1e87ed238596c7 2003 pam-mysql_0.8.2-3.dsc 7d9ead69483d6916686a2f6e8ba6425e 55023 pam-mysql_0.8.2.orig.tar.gz ecf50f9a33079d41f40a17c6efab8a0a 17244 pam-mysql_0.8.2-3.debian.tar.xz"
+    "68583d52eb991500a9d5a8183489af39 2034 pam-mysql_0.8.2-4.dsc 7d9ead69483d6916686a2f6e8ba6425e 55023 pam-mysql_0.8.2.orig.tar.gz 9741c2a0015ae0da2c82348218b63359 19068 pam-mysql_0.8.2-4.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,13 +39,13 @@
     "admin"
   ],
   "Standards-Version": [
-    "4.7.2"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "default-mysql-server, python3-pam"
+    "mariadb-server-compat, mysql-server, python3-pam"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/debian/pam-mysql"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/debian/pam-mysql.git"
   ],
   "Version": [
-    "0.8.2-3"
+    "0.8.2-4"
   ]
 }
