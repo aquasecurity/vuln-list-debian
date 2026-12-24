@@ -6,22 +6,25 @@
     "librust-actix-utils-dev"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-cargo, cargo:native \u003c!nocheck\u003e, rustc:native \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-actix-rt-2+default-dev \u003c!nocheck\u003e, librust-futures-util-0.3-dev (\u003e= 0.3.7-~~) \u003c!nocheck\u003e, librust-local-waker-0.1+default-dev \u003c!nocheck\u003e, librust-pin-project-lite-0.2+default-dev \u003c!nocheck\u003e, librust-static-assertions-1+default-dev (\u003e= 1.1-~~) \u003c!nocheck\u003e"
+    "debhelper-compat (= 13), dh-sequence-cargo"
+  ],
+  "Build-Depends-Arch": [
+    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.89) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-actix-rt-2+default-dev \u003c!nocheck\u003e, librust-futures-util-0.3-dev (\u003e= 0.3.7) \u003c!nocheck\u003e, librust-pin-project-lite-0.2+default-dev \u003c!nocheck\u003e, librust-smallvec-1+default-dev \u003c!nocheck\u003e, librust-static-assertions-1+default-dev (\u003e= 1.1) \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "0fbdcdb70bcde5d8b3f45b0754be3c155b1a026235bf1e09c03b78f99621659e 2553 rust-actix-utils_3.0.1-1.dsc 88a1dcdff1466e3c2488e1cb5c36a71822750ad43839937f85d2f4d9f8b705d8 10096 rust-actix-utils_3.0.1.orig.tar.gz 904087ae077fa18ce2f6ce110c0e5203b6441f0709f4f9d48667eba6398b8065 2824 rust-actix-utils_3.0.1-1.debian.tar.xz"
+    "7832878f58c54958f14329d3ec4f3a4abc1375b20e8595cc77c4b2da778d87ed 2596 rust-actix-utils_3.1.0-1.dsc b469e919ce075ac9e7b15e4d1ba56a92710370c1338385cad0e32bca33af8029 14344 rust-actix-utils_3.1.0.orig.tar.gz b13cf75834975141652466e1cf96e85c12654c8d2c8d7dac7a8200b0cb678eb1 3048 rust-actix-utils_3.1.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-actix-utils"
   ],
   "Files": [
-    "924a94029106a43ed81e811a3f743516 2553 rust-actix-utils_3.0.1-1.dsc e18c217ec95a5091080a5a5d27ca76b5 10096 rust-actix-utils_3.0.1.orig.tar.gz 0f6dce9c17e9695dcad2aac9bf9d0f97 2824 rust-actix-utils_3.0.1-1.debian.tar.xz"
+    "d5dc87c4a5475d7914619f1e9b0088ab 2596 rust-actix-utils_3.1.0-1.dsc 0e9055155cc7c8787165dd64908baa66 14344 rust-actix-utils_3.1.0.orig.tar.gz 88e6abb273750aef7107727684644972 3048 rust-actix-utils_3.1.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Homepage": [
-    "https://github.com/actix/actix-net"
+    "https://github.com/actix/actix-net/tree/main/actix-utils"
   ],
   "Maintainer": [
     "Debian Rust Maintainers \u003cpkg-rust-maintainers@alioth-lists.debian.net\u003e"
@@ -39,13 +42,13 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.0"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "dh-cargo, rustc"
+    "dh-cargo, librust-actix-rt-2+default-dev, librust-futures-util-0.3-dev, librust-static-assertions-1+default-dev, rustc"
   ],
   "Uploaders": [
     "kpcyrd \u003cgit@rxv.cc\u003e"
@@ -57,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/actix-utils]"
   ],
   "Version": [
-    "3.0.1-1"
+    "3.1.0-1"
   ]
 }
