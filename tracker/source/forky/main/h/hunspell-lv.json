@@ -3,22 +3,31 @@
     "all"
   ],
   "Binary": [
-    "hunspell-lv, hyphen-lv"
+    "hunspell-lv, hyphen-lv, aspell-lv"
   ],
   "Build-Depends": [
-    "dictionaries-common-dev (\u003e= 1.29.3), qt6-webengine-dev-tools, debhelper-compat (= 14)"
+    "aspell, dictionaries-common-dev (\u003e= 1.29.3), qt6-webengine-dev-tools, python3, debhelper-compat (= 14)"
   ],
   "Checksums-Sha256": [
-    "e2458f231e90f4abd8a0686390aff66bf9d54626edcb25bacb861272658dbde1 2043 hunspell-lv_1.7.0-1.dsc a5c7c1f0691bc58a299ae5ae777aabaa15c6d3c5e6474342ab8bdb53cff62c2b 427760 hunspell-lv_1.7.0.orig.tar.xz 6a099cd35c64f2305ee9c48cfe467bead1dbbbcba93b9d94e7aba31504e9b008 3464 hunspell-lv_1.7.0-1.debian.tar.xz"
+    "d4187ab86246786ae46c86ba1c031beaa21ec8c3b5aac7ff343cc0484a1926e9 2443 hunspell-lv_1.7.0-3.dsc a5c7c1f0691bc58a299ae5ae777aabaa15c6d3c5e6474342ab8bdb53cff62c2b 427760 hunspell-lv_1.7.0.orig.tar.xz a90e038d8cbcd8a08d663639fc9ca253407c615a959ed72405ef76e63a460fad 7728 hunspell-lv_1.7.0-3.debian.tar.xz"
+  ],
+  "Dgit": [
+    "8c40de8b0b2e5e21e11313f3e892482cde70b106 debian archive/debian/1.7.0-3 https://git.dgit.debian.org/hunspell-lv"
   ],
   "Directory": [
     "pool/main/h/hunspell-lv"
   ],
   "Files": [
-    "d6ee6b7cf040f3a78bb4854ddd86117d 2043 hunspell-lv_1.7.0-1.dsc e921f690135187facf7d4a9255b46fd3 427760 hunspell-lv_1.7.0.orig.tar.xz aba8491e42f9c5790c106ae997386cdf 3464 hunspell-lv_1.7.0-1.debian.tar.xz"
+    "34098b43a0925c3c7964e14679757414 2443 hunspell-lv_1.7.0-3.dsc e921f690135187facf7d4a9255b46fd3 427760 hunspell-lv_1.7.0.orig.tar.xz b81280343a4cea5d3bfce7024d8b67d5 7728 hunspell-lv_1.7.0-3.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
+  ],
+  "Git-Tag-Info": [
+    "tag=3e35c70871ca7e2bc3fba0cf2d86d5fc2acea5bd fp=166c2ba88956443cdd637f46fa643ba61d227afb"
+  ],
+  "Git-Tag-Tagger": [
+    "Aigars Mahinovs \u003caigarius@debian.org\u003e"
   ],
   "Homepage": [
     "http://openoffice-lv.sourceforge.net/openoffice.html"
@@ -30,7 +39,7 @@
     "hunspell-lv"
   ],
   "Package-List": [
-    "hunspell-lv deb text optional arch=all hyphen-lv deb text optional arch=all"
+    "aspell-lv deb text optional arch=all hunspell-lv deb text optional arch=all hyphen-lv deb text optional arch=all"
   ],
   "Priority": [
     "extra"
@@ -40,6 +49,12 @@
   ],
   "Standards-Version": [
     "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "aspell, hunspell"
   ],
   "Uploaders": [
     "Agustin Martin Domingo \u003cagmartin@debian.org\u003e"
@@ -51,6 +66,6 @@
     "https://salsa.debian.org/debian/hunspell-lv.git"
   ],
   "Version": [
-    "1.7.0-1"
+    "1.7.0-3"
   ]
 }
