@@ -1,36 +1,45 @@
 {
   "Architecture": [
-    "any"
+    "linux-any"
   ],
   "Binary": [
     "stenc"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-shell-completions, pkgconf, pandoc"
+    "debhelper-compat (= 14), dh-sequence-shell-completions, dh-sequence-single-binary, libcatch2-dev \u003c!nocheck\u003e, pandoc, pkgconf"
   ],
   "Checksums-Sha256": [
-    "88e0e294470fe2180e7de20d8c87e3976e1e175d4381f59d95cc4620f5b86f59 1866 stenc_2.0.1-0.1.dsc 676d4018555042dddc6e2bfed2e6194fbb877e37596c3e660616c1e1b3950e5f 166668 stenc_2.0.1.orig.tar.gz e8c836850129baac84d9df325f7886db5f168e6cbd27517a6522b4051df72d53 1988 stenc_2.0.1-0.1.debian.tar.xz"
+    "69b2115cf027b787f9529ad7b911a8685ca91be8500b1eba48c9cac16be5fd63 2207 stenc_2.0.1-1.dsc 676d4018555042dddc6e2bfed2e6194fbb877e37596c3e660616c1e1b3950e5f 166668 stenc_2.0.1.orig.tar.gz dbc096073047d9eb0d8d3bd98f118b0bb5d84acb90ae61102bbb100c79047e8b 5384 stenc_2.0.1-1.debian.tar.xz"
+  ],
+  "Dgit": [
+    "5fd0c1ccbb20fa3c14ce63e9c669885d490b44a8 debian archive/debian/2.0.1-1 https://git.dgit.debian.org/stenc"
   ],
   "Directory": [
     "pool/main/s/stenc"
   ],
   "Files": [
-    "6a73aeb90bcfe6330c18c691d9ae5651 1866 stenc_2.0.1-0.1.dsc c92bfd13864a6531f71da962b758b299 166668 stenc_2.0.1.orig.tar.gz 9720afcf31ed7cfea5271b82687105c4 1988 stenc_2.0.1-0.1.debian.tar.xz"
+    "421298c0ee86e4194f1cacb025d3fb71 2207 stenc_2.0.1-1.dsc c92bfd13864a6531f71da962b758b299 166668 stenc_2.0.1.orig.tar.gz 8163ac50ce900eb2f24ee7832c71defb 5384 stenc_2.0.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
+  ],
+  "Git-Tag-Info": [
+    "tag=b950fa31a7826f7d3712c3a65a393d80827e0259 fp=cb94e3aa3b1755d61ebb19a5f66e3e419f84f4de"
+  ],
+  "Git-Tag-Tagger": [
+    "Iustin Pop \u003ciustin@debian.org\u003e"
   ],
   "Homepage": [
     "https://github.com/scsitape/stenc"
   ],
   "Maintainer": [
-    "Denys Berkovskyy \u003cberkovskyy@gmail.com\u003e"
+    "Iustin Pop \u003ciustin@debian.org\u003e"
   ],
   "Package": [
     "stenc"
   ],
   "Package-List": [
-    "stenc deb admin optional arch=any"
+    "stenc deb admin optional arch=linux-any"
   ],
   "Priority": [
     "extra"
@@ -39,7 +48,13 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.3"
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "bash"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/debian/stenc"
@@ -48,6 +63,6 @@
     "https://salsa.debian.org/debian/stenc.git"
   ],
   "Version": [
-    "2.0.1-0.1"
+    "2.0.1-1"
   ]
 }
