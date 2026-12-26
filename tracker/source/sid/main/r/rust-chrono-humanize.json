@@ -6,16 +6,19 @@
     "librust-chrono-humanize-dev"
   ],
   "Build-Depends": [
-    "debhelper (\u003e= 12), dh-cargo (\u003e= 25), cargo:native \u003c!nocheck\u003e, rustc:native \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-chrono-0.4+default-dev \u003c!nocheck\u003e"
+    "debhelper-compat (= 13), dh-sequence-cargo"
+  ],
+  "Build-Depends-Arch": [
+    "cargo:native \u003c!nocheck\u003e, rustc:native \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-chrono-0.4+clock-dev \u003c!nocheck\u003e, librust-chrono-0.4+std-dev \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "b4e859c3ca51afad62a790e0c0e7695f2033a9dd41d59a4a175db477e5fe18f8 2311 rust-chrono-humanize_0.2.2-1.dsc 32dce1ea1988dbdf9f9815ff11425828523bd2a134ec0805d2ac8af26ee6096e 14761 rust-chrono-humanize_0.2.2.orig.tar.gz e8f3e06a081b3b113e156a15e0ff643e38352dc4ef949b6fd8ba0f4e7b1bf7d5 3332 rust-chrono-humanize_0.2.2-1.debian.tar.xz"
+    "f9d51d52b3e1066653abe5c551e4bc0a4082cb26689718d9c0655ab9057f9571 2351 rust-chrono-humanize_0.2.3-1.dsc 799627e6b4d27827a814e837b9d8a504832086081806d45b1afa34dc982b023b 15411 rust-chrono-humanize_0.2.3.orig.tar.gz f5504b09539203ccdc326b719cf744c49e6e47c0889d3585b1521df1dcf01e1b 3460 rust-chrono-humanize_0.2.3-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-chrono-humanize"
   ],
   "Files": [
-    "ba5a0ceea35a2049f020dcb4230739b7 2311 rust-chrono-humanize_0.2.2-1.dsc 9f37e7f7083237c2af12f609f546795a 14761 rust-chrono-humanize_0.2.2.orig.tar.gz a062fa2dc47f0e981d5c89658f00c3ff 3332 rust-chrono-humanize_0.2.2-1.debian.tar.xz"
+    "cd7df7c9f673d0cf8a71c6e29d5afa70 2351 rust-chrono-humanize_0.2.3-1.dsc 58a639fa02c21d2b91668722021cf6d1 15411 rust-chrono-humanize_0.2.3.orig.tar.gz 05c00d789fbc0c9c46ea5f40c43acae7 3460 rust-chrono-humanize_0.2.3-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,13 +42,13 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.6.1"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "dh-cargo"
+    "dh-cargo, rustc"
   ],
   "Uploaders": [
     "Ed Neville \u003ced-debian@s5h.net\u003e"
@@ -57,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/chrono-humanize]"
   ],
   "Version": [
-    "0.2.2-1"
+    "0.2.3-1"
   ]
 }

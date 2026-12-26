@@ -3,25 +3,25 @@
     "any"
   ],
   "Binary": [
-    "libxdffileio0, libxdffileio-dev"
+    "libxdffileio1, libxdffileio-dev, python3-pyxdf, xdffileio-bin"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), d-shlibs, gnulib"
+    "debhelper-compat (= 14), check \u003c!nocheck\u003e, d-shlibs, dh-sequence-numpy3, dh-sequence-python3, gnulib, libmmlib-dev, pkgconf, python3-dev, python3-numpy"
   ],
   "Checksums-Sha256": [
-    "a1afba92c6ca21a1eea397d139020830fa348dda4a4d8879b5d60042f16638e0 2061 xdffileio_0.3-4.dsc 9f4615cb320963cb8855993960adb46895c4a614c700bc2e2b79c10d4a7312fb 395015 xdffileio_0.3.orig.tar.bz2 ed092545ad2b065414bd67aa1fd1f85558219ae8dfd9822685be8276e0c58a4e 5916 xdffileio_0.3-4.debian.tar.xz"
+    "094b4a7aebb95b332c634f8eeef81babf3cdb505df8552a4d244b4f65670c2a3 2337 xdffileio_1.0-2.dsc 27edb10f08d2c2bb9d17bcf863c32619445689c0fad5af36659ba2d25aa90c6a 113601 xdffileio_1.0.orig.tar.gz ab0907accfd22bcaed423cfa56f926d6dab23b500198556af3139206a34efdf6 10408 xdffileio_1.0-2.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/x/xdffileio"
   ],
   "Files": [
-    "31fe98e9959e2c112aaae49a33687fea 2061 xdffileio_0.3-4.dsc 6fcdbccc8f621a5fd7bc4eab723d8ca6 395015 xdffileio_0.3.orig.tar.bz2 216e27c93fb06c3da063fe96ed35a7ae 5916 xdffileio_0.3-4.debian.tar.xz"
+    "55830578dd628eebdd5dc1a52dc07ab2 2337 xdffileio_1.0-2.dsc 90c3af71cdc554bcc88da74330682976 113601 xdffileio_1.0.orig.tar.gz 63fd8e51692c8bb4cf4dbbc3a30e12c6 10408 xdffileio_1.0-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Homepage": [
-    "https://cnbi.epfl.ch/software/xdffileio.html"
+    "https://github.com/mmlabs-mindmaze/xdffileio"
   ],
   "Maintainer": [
     "Debian Med Packaging Team \u003cdebian-med-packaging@lists.alioth.debian.org\u003e"
@@ -30,7 +30,7 @@
     "xdffileio"
   ],
   "Package-List": [
-    "libxdffileio-dev deb libdevel optional arch=any libxdffileio0 deb libs optional arch=any"
+    "libxdffileio-dev deb libdevel optional arch=any libxdffileio1 deb libs optional arch=any python3-pyxdf deb python optional arch=any xdffileio-bin deb science optional arch=any"
   ],
   "Priority": [
     "optional"
@@ -39,7 +39,13 @@
     "libs"
   ],
   "Standards-Version": [
-    "4.5.1"
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "build-essential"
   ],
   "Uploaders": [
     "Nicolas Bourdaud \u003cnicolas.bourdaud@gmail.com\u003e"
@@ -51,6 +57,6 @@
     "https://salsa.debian.org/med-team/xdffileio.git"
   ],
   "Version": [
-    "0.3-4"
+    "1.0-2"
   ]
 }
