@@ -6,16 +6,19 @@
     "librust-slug-dev"
   ],
   "Build-Depends": [
-    "debhelper (\u003e= 12), dh-cargo (\u003e= 25), cargo:native \u003c!nocheck\u003e, rustc:native \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-deunicode-1+default-dev \u003c!nocheck\u003e"
+    "debhelper-compat (= 13), dh-sequence-cargo"
+  ],
+  "Build-Depends-Arch": [
+    "cargo:native \u003c!nocheck\u003e, rustc:native \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-deunicode-1+default-dev \u003c!nocheck\u003e, librust-wasm-bindgen-0.2+default-dev \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "908cad0cf2728df018315722a2fc0e2d31d34129cb01dad2052698f2685ffbbf 2162 rust-slug_0.1.4-1.dsc b3bc762e6a4b6c6fcaade73e77f9ebc6991b676f88bb2358bddb56560f073373 6640 rust-slug_0.1.4.orig.tar.gz 0caeb2d81ea35a86ab543e45a164e7f71c5ff690f41439ffebbf73044c50b6c5 2720 rust-slug_0.1.4-1.debian.tar.xz"
+    "d43552ed16c06b677db2fda6c32274418a0726f3cf6a82893fb1df5b6fe4a353 2286 rust-slug_0.1.6-1.dsc 882a80f72ee45de3cc9a5afeb2da0331d58df69e4e7d8eeb5d3c7784ae67e724 6787 rust-slug_0.1.6.orig.tar.gz 21c1a633cac9f870585fa1aff6b663d2ccdda25f1e2817197d892f016374665d 2736 rust-slug_0.1.6-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-slug"
   ],
   "Files": [
-    "4316b147e6f4c50fdf0ec7b52bb48a06 2162 rust-slug_0.1.4-1.dsc ff2007c6fa874e52325ef88f9e46278b 6640 rust-slug_0.1.4.orig.tar.gz 0f404d37a79bdce157e1265538fcf8e7 2720 rust-slug_0.1.4-1.debian.tar.xz"
+    "6942a531783f216c2a4d46ac8a34fba0 2286 rust-slug_0.1.6-1.dsc 70b68cafcee2556b38439a53c75d8a36 6787 rust-slug_0.1.6.orig.tar.gz c4181bb852dfaa9e7da7cffd7927ecf2 2736 rust-slug_0.1.6-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,13 +42,13 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.5.1"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "dh-cargo"
+    "dh-cargo, librust-wasm-bindgen-test-0.3+default-dev, rustc"
   ],
   "Uploaders": [
     "Sylvestre Ledru \u003csylvestre@debian.org\u003e"
@@ -57,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/slug]"
   ],
   "Version": [
-    "0.1.4-1"
+    "0.1.6-1"
   ]
 }
