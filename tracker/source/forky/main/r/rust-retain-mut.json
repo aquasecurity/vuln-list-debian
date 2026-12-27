@@ -6,19 +6,25 @@
     "librust-retain-mut-dev"
   ],
   "Build-Depends": [
-    "debhelper (\u003e= 12), dh-cargo (\u003e= 25), cargo:native \u003c!nocheck\u003e, rustc:native \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e"
+    "debhelper-compat (= 13), dh-sequence-cargo"
+  ],
+  "Build-Depends-Arch": [
+    "cargo:native \u003c!nocheck\u003e, rustc:native \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "d11de7d50e8144b2bc16c76ca6ad6060cb7e09c3354f2a327d3ac594e8a8c063 2137 rust-retain-mut_0.1.7-1.dsc 8c31b5c4033f8fdde8700e4657be2c497e7288f01515be52168c631e2e4d4086 3945 rust-retain-mut_0.1.7.orig.tar.gz 496850baaa3737fa938552f4668ae382af72f3e1fb3c4e842415ce5d22beab6d 2572 rust-retain-mut_0.1.7-1.debian.tar.xz"
+    "2a40fa84a4bc83f9ce53345d22857b5d313df6b904d84428d8e98570b9efa991 2217 rust-retain-mut_0.1.9-1.dsc 4389f1d5789befaf6029ebd9f7dac4af7f7e3d61b69d4f30e2ac02b57e7712b0 4058 rust-retain-mut_0.1.9.orig.tar.gz 8b9d5084c2e2c9cb2a41e0f5a90dab0b25dd3b5f3deb14eb9b331959fc108dcf 2632 rust-retain-mut_0.1.9-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-retain-mut"
   ],
   "Files": [
-    "ca58ebf71e3e7906a841af610f8f5137 2137 rust-retain-mut_0.1.7-1.dsc 64d007db392f4f968f4f429070c03a15 3945 rust-retain-mut_0.1.7.orig.tar.gz 5eb4c25fd3761a7584a35224637f5986 2572 rust-retain-mut_0.1.7-1.debian.tar.xz"
+    "4c174daa7f6483bdd4dc5d431c1f184b 2217 rust-retain-mut_0.1.9-1.dsc 3dba85401daf9622d1453532cccd67ea 4058 rust-retain-mut_0.1.9.orig.tar.gz 7d9bc8a1c053e3a44762914cca6b645f 2632 rust-retain-mut_0.1.9-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://github.com/upsuper/retain_mut"
   ],
   "Maintainer": [
     "Debian Rust Maintainers \u003cpkg-rust-maintainers@alioth-lists.debian.net\u003e"
@@ -36,13 +42,13 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.5.1"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "dh-cargo"
+    "dh-cargo, rustc"
   ],
   "Uploaders": [
     "Sylvestre Ledru \u003csylvestre@debian.org\u003e"
@@ -54,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/retain-mut]"
   ],
   "Version": [
-    "0.1.7-1"
+    "0.1.9-1"
   ]
 }
