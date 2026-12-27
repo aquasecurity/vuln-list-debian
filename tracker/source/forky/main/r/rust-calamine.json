@@ -9,16 +9,16 @@
     "debhelper-compat (= 13), dh-sequence-cargo"
   ],
   "Build-Depends-Arch": [
-    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.83) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-atoi-2+default-dev \u003c!nocheck\u003e, librust-byteorder-1+default-dev (\u003e= 1.5) \u003c!nocheck\u003e, librust-codepage-0.1+default-dev \u003c!nocheck\u003e, librust-encoding-rs-0.8+default-dev \u003c!nocheck\u003e, librust-fast-float2-0.2+default-dev \u003c!nocheck\u003e, librust-log-0.4+default-dev \u003c!nocheck\u003e, librust-quick-xml+default-dev (\u003c\u003c 0.40) \u003c!nocheck\u003e, librust-quick-xml+default-dev (\u003e= 0.38) \u003c!nocheck\u003e, librust-quick-xml+encoding-dev (\u003c\u003c 0.40) \u003c!nocheck\u003e, librust-quick-xml+encoding-dev (\u003e= 0.38) \u003c!nocheck\u003e, librust-serde-1+default-dev \u003c!nocheck\u003e, librust-zip-9+deflate-dev \u003c!nocheck\u003e"
+    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.89) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-atoi-simd-0.18+default-dev \u003c!nocheck\u003e, librust-byteorder-1+default-dev (\u003e= 1.5) \u003c!nocheck\u003e, librust-cfb+default-dev (\u003c\u003c 0.17) \u003c!nocheck\u003e, librust-cfb+default-dev (\u003e= 0.15) \u003c!nocheck\u003e, librust-codepage-0.1+default-dev \u003c!nocheck\u003e, librust-encoding-rs-0.8+default-dev \u003c!nocheck\u003e, librust-fast-float2-0.2+default-dev \u003c!nocheck\u003e, librust-log-0.4+default-dev \u003c!nocheck\u003e, librust-quick-xml-0.42+default-dev \u003c!nocheck\u003e, librust-quick-xml-0.42+encoding-dev \u003c!nocheck\u003e, librust-serde-1+default-dev \u003c!nocheck\u003e, librust-zip-9+deflate-dev (\u003e= 9.1) \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "fd2c81545e465bd909a9ac86920d6331a85820acdbc41280ecf4a63c7f8b49f5 2422 rust-calamine_0.34.0+ds-1.dsc 2aed4f6eaa9efb390739092f0f7daadcc14f604af2c4bc6776b1f2b2041a3b55 127787 rust-calamine_0.34.0+ds.orig.tar.gz ded1bec0442e6334a45dca00d885d599cb085d991b0554f207c5734a4069f255 5888 rust-calamine_0.34.0+ds-1.debian.tar.xz"
+    "eb5adca88c8c4d0be50b4d80bc2cbdda7c992d8a0500ad95193fb417d158021b 2391 rust-calamine_0.39.0+ds-1.dsc 7e78434fb0101c1485c0f7078f43e32e2d229438d8da33a622ebebab2c726aac 214511 rust-calamine_0.39.0+ds.orig.tar.gz 48b567f9620c4c284db72e4b19200b65fa4831801967a18d6d788de146456df7 4040 rust-calamine_0.39.0+ds-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-calamine"
   ],
   "Files": [
-    "3ecbba59ddec526e5d53b87863130e74 2422 rust-calamine_0.34.0+ds-1.dsc 133bd3139edc5ee53a9e06ec93b88819 127787 rust-calamine_0.34.0+ds.orig.tar.gz 2a10a0cf8a6ab4ffc573de27f80b959b 5888 rust-calamine_0.34.0+ds-1.debian.tar.xz"
+    "366d8756b3d5e9a9a5100e64a2e4cab4 2391 rust-calamine_0.39.0+ds-1.dsc 185911c6d83a9692b2574d379f3623f1 214511 rust-calamine_0.39.0+ds.orig.tar.gz 12f6d105dff6e6c1a531c136d6065006 4040 rust-calamine_0.39.0+ds-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -48,7 +48,7 @@
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "dh-cargo, librust-criterion-0.5+default-dev, librust-criterion-0.5+html-reports-dev, librust-env-logger-0.11+default-dev, librust-glob-0.3+default-dev, librust-rstest-0.26-dev, librust-serde-derive-1+default-dev, librust-sha2-0.10+default-dev, rustc"
+    "dh-cargo, librust-criterion-0.5+default-dev, librust-criterion-0.5+html-reports-dev, librust-env-logger-0.11+default-dev, librust-glob-0.3+default-dev, librust-serde-derive-1+default-dev, librust-sha2-0.10+default-dev, rustc"
   ],
   "Uploaders": [
     "Nadzeya Hutsko \u003cnadzeya@debian.org\u003e"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/calamine]"
   ],
   "Version": [
-    "0.34.0+ds-1"
+    "0.39.0+ds-1"
   ]
 }
