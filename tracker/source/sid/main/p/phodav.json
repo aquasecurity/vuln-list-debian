@@ -3,19 +3,19 @@
     "any all"
   ],
   "Binary": [
-    "libphodav-3.0-0, libphodav-3.0-dev, libphodav-3.0-common, spice-webdavd, chezdav"
+    "libphodav-3.0-0, libphodav-3.0-dev, gir1.2-phodav-3.0, libphodav-3.0-common, spice-webdavd, chezdav"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), asciidoc, gtk-doc-tools, libattr1-dev, libavahi-client-dev, libavahi-gobject-dev, libglib2.0-dev, libglib2.0-doc, libsoup-3.0-dev, libsoup-3.0-doc, libxml2-dev, meson, xmlto"
+    "debhelper-compat (= 14), dh-sequence-gir, gi-docgen \u003c!nodoc\u003e, gir1.2-gio-2.0-dev \u003c!nogir\u003e, gir1.2-soup-3.0-dev \u003c!nogir\u003e, gobject-introspection, libavahi-client-dev, libavahi-gobject-dev, libglib2.0-dev (\u003e= 2.80), libsoup-3.0-dev (\u003e= 3.2.0), libxml2-dev, litmus \u003c!nocheck\u003e, meson (\u003e= 1.0), scdoc \u003c!nodoc\u003e"
   ],
   "Checksums-Sha256": [
-    "9dda7c02ff132bbd69fd6a8c5dd18806f409aae271b44f87810364fa020717f1 2359 phodav_3.0-12.dsc 392ec2d06d50300dcff1ef269a2a985304e29bce3520002fca29f2edc1d138d1 65728 phodav_3.0.orig.tar.xz 3f3c47666ee61ca6caea7c71da557388df2821d3a8ebb9e036232d650607c27b 4156 phodav_3.0-12.debian.tar.xz"
+    "7491ed079d030dde35c52761bf59230ee3c805dadebd568265a64805a802705d 2216 phodav_3.2-1.dsc 93c993066ab3aebd5b539bab9d731eac43abbb750109c895f151ca3c74a5fc82 178424 phodav_3.2.orig.tar.xz 7e375de77eb8c159869bc23123f06edeed0c3ba6593f490abcccb316a358c61a 6564 phodav_3.2-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/phodav"
   ],
   "Files": [
-    "32205a50e02fecc61e55524e986a4be4 2359 phodav_3.0-12.dsc 33081519b273385976360bf3047fa704 65728 phodav_3.0.orig.tar.xz 08e4ac0538b9471c042bf5ec3a3fcf40 4156 phodav_3.0-12.debian.tar.xz"
+    "a251cfe4e6aff06f693efa34a53d8b4e 2216 phodav_3.2-1.dsc 601304d78899326a0b1b900fabe4c2e8 178424 phodav_3.2.orig.tar.xz f2b3a85692a3dd4597491ffdcecf35f6 6564 phodav_3.2-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -30,7 +30,7 @@
     "phodav"
   ],
   "Package-List": [
-    "chezdav deb net optional arch=any libphodav-3.0-0 deb libs optional arch=any libphodav-3.0-common deb libs optional arch=all libphodav-3.0-dev deb libdevel optional arch=any spice-webdavd deb utils optional arch=any"
+    "chezdav deb net optional arch=any gir1.2-phodav-3.0 deb introspection optional arch=any libphodav-3.0-0 deb libs optional arch=any libphodav-3.0-common deb libs optional arch=all libphodav-3.0-dev deb libdevel optional arch=any spice-webdavd deb utils optional arch=any"
   ],
   "Priority": [
     "optional"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/gnome-team/phodav.git"
   ],
   "Version": [
-    "3.0-12"
+    "3.2-1"
   ]
 }
