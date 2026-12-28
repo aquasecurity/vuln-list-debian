@@ -6,22 +6,22 @@
     "tkblt, tkblt-dev"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-exec, tcl-dev, tk-dev"
+    "debhelper-compat (= 14), tk8.6 \u003c!nocheck\u003e, tk8.6-dev, tk9.1 \u003c!nocheck\u003e, tk9.1-dev, xauth \u003c!nocheck\u003e, xvfb \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "a31993fd8b355c79b88397a4e41dbaf77f8e1a025123d8d8cb77385cf87b3bb2 1968 tkblt_3.2.23-1.dsc 124add0c63bc67e41e4841e16dddbefa8c5293f4bd05f083d18b83163a954abc 431857 tkblt_3.2.23.orig.tar.gz d30d5c180908072550e68ff2eb8e24d6f361e5944ed1e7b63e55b6093792d376 4112 tkblt_3.2.23-1.debian.tar.xz"
+    "43d7dc6855896c50c0291b87e66e62ff94c210413a4812aa1bc4aa0535da657f 2115 tkblt_3.3.1-1.dsc 0955786e973a49b18d0a707b9ae8b7f71f6aa0a1d01dd6d5a7800e96acebb32c 441829 tkblt_3.3.1.orig.tar.gz 785dfc573f03ee9790d8252ff2805858d9d6bc91daad86ea5da84d96a7fed99f 5296 tkblt_3.3.1-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/t/tkblt"
   ],
   "Files": [
-    "2461f904aa1ea9eb6d02fb762fa8f881 1968 tkblt_3.2.23-1.dsc 85d4d7cde58e754e61c64151c1b9544d 431857 tkblt_3.2.23.orig.tar.gz c977080fbbe5ddddb425359de309a667 4112 tkblt_3.2.23-1.debian.tar.xz"
+    "46f0f36c16e659995c546ea4016d3530 2115 tkblt_3.3.1-1.dsc 2e6584eff5e2d1b80bb5605e80e75a92 441829 tkblt_3.3.1.orig.tar.gz 69b946a1a00197db61bd8043a6caa3fd 5296 tkblt_3.3.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Homepage": [
-    "https://github.com/wjoye/tkblt"
+    "https://github.com/SAOImageDS9/tkblt-maintenance"
   ],
   "Maintainer": [
     "Tcl/Tk Debian Packagers \u003cpkg-tcltk-devel@lists.alioth.debian.org\u003e"
@@ -39,7 +39,13 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.5.0"
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "tk8.6, tk9.1, xauth, xvfb"
   ],
   "Uploaders": [
     "Ole Streicher \u003colebole@debian.org\u003e"
@@ -51,6 +57,6 @@
     "https://salsa.debian.org/tcltk-team/tkblt.git"
   ],
   "Version": [
-    "3.2.23-1"
+    "3.3.1-1"
   ]
 }

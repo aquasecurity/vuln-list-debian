@@ -6,16 +6,16 @@
     "rollup"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-nodejs (\u003e= 0.9.88~), node-acorn (\u003e= 8.16.0~), node-acorn-walk, node-ampproject-remapping, node-anymatch, node-array-find-index, node-binary-extensions, node-braces, node-builtin-modules, node-chokidar, node-colorette, node-date-time, node-fs-extra, node-glob-parent, node-is-binary-path, node-is-extglob, node-is-glob, node-is-reference, node-locate-character, node-magic-string, node-marked-man, node-normalize-path, node-parse-ms, node-picomatch, node-pretty-bytes, node-pretty-ms, node-readdirp, node-rollup-plugin-alias (\u003e= 3.1.9~), node-rollup-plugin-commonjs (\u003e= 25.0~), node-rollup-plugin-json (\u003e= 4.1.0), node-rollup-plugin-license (\u003e= 3.7~), node-rollup-plugin-node-resolve (\u003e= 15.1~), node-rollup-plugin-replace, node-rollup-plugin-string, node-rollup-plugin-typescript (\u003e= 8.3.2~), node-rollup-pluginutils (\u003e= 4.2.1~), node-signal-exit (\u003e= 4), node-tslib, node-yargs-parser, nodejs (\u003e= 14), npm \u003cpkg.node-rollup.npm\u003e, rollup (\u003e= 2.61~) \u003c!pkg.node-rollup.npm\u003e"
+    "debhelper-compat (= 13), cargo, dh-cargo, dh-sequence-nodejs (\u003e= 0.9.88~), node-acorn, node-acorn-walk, node-ampproject-remapping, node-anymatch, node-array-find-index, node-binary-extensions, node-braces, node-builtin-modules, node-chokidar, node-colorette, node-date-time, node-fs-extra, node-glob-parent, node-is-binary-path, node-is-extglob, node-is-glob, node-is-reference, node-locate-character, node-magic-string, node-marked-man, node-normalize-path, node-parse-ms, node-picocolors, node-picomatch, node-pretty-bytes, node-pretty-ms, node-readdirp, node-rollup-plugin-alias (\u003e= 3.1.9~), node-rollup-plugin-commonjs (\u003e= 25.0~), node-rollup-plugin-json (\u003e= 4.1.0), node-rollup-plugin-license (\u003e= 3.7~), node-rollup-plugin-node-resolve (\u003e= 15.1~), node-rollup-plugin-replace, node-rollup-plugin-typescript (\u003e= 8.3.2~), node-rollup-pluginutils (\u003e= 4.2.1~), node-signal-exit (\u003e= 4), node-tslib, node-yargs-parser, nodejs (\u003e= 18), npm \u003cpkg.node-rollup.npm\u003e, rollup (\u003e= 2.61~) \u003c!pkg.node-rollup.npm\u003e, librust-anyhow-dev, librust-base-encode-dev, librust-console-error-panic-hook-dev, librust-js-sys-dev, librust-parking-lot-dev, librust-swc-core-dev (\u003e= 77.1.2+77.1.2+ds-1.1~), librust-wasm-bindgen-dev, librust-xxhash-rust-dev, libstd-rust-dev-wasm32, rust-llvm, rustc, wasm-bindgen"
   ],
   "Checksums-Sha256": [
-    "8b9cdef47dbcd5e28f054a6ac1fbddece94eead0109791dbdde76e7966e83a19 3358 node-rollup_3.30.0-7.dsc 48c6c407f4340d998003251d0fa68d4080cb35118f975affce3b39e235390380 1593918 node-rollup_3.30.0.orig.tar.gz da5f5796b46f3c4b427ede69c06c4b5556224bda44fa20b87a2d635ac2192d92 40960 node-rollup_3.30.0-7.debian.tar.xz"
+    "88e997a4ebaa940374a3cb688f03f6accb15f51cb9b070ba84227cf41c8ac169 3637 node-rollup_4.63.3+ds-1.dsc 64af14af9f98430bb6448ab430694a329558ffd3d2515eeaa99b534642f65987 2235543 node-rollup_4.63.3+ds.orig.tar.gz 75daa237c3d9dbe08cf8296123282b86b6a00fae89fe4c123648e7335f4cb6b6 31560 node-rollup_4.63.3+ds-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/n/node-rollup"
   ],
   "Files": [
-    "7e7c6191eeb5879508fa5f667566f022 3358 node-rollup_3.30.0-7.dsc daefc541fcabad72206aa52241ed6110 1593918 node-rollup_3.30.0.orig.tar.gz 0d6b3de5adb40f9908ff0ace71645a17 40960 node-rollup_3.30.0-7.debian.tar.xz"
+    "e7faedd139e146925330271bbb1a0085 3637 node-rollup_4.63.3+ds-1.dsc a6b43855ff005c9891856f5294167cea 2235543 node-rollup_4.63.3+ds.orig.tar.gz 5061d9dfcc50b756ae18e137b227d099 31560 node-rollup_4.63.3+ds-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -45,7 +45,7 @@
     "autopkgtest, autopkgtest-pkg-nodejs"
   ],
   "Testsuite-Triggers": [
-    "@builddeps@, dh-nodejs, mocha, node-buble, node-es6-shim, node-fast-diff, node-fs-extra, node-functional-red-black-tree, node-regexpp, node-requirejs, node-rollup-plugin-buble, node-rollup-plugin-replace, node-rollup-plugin-terser, node-rxjs, node-source-map, node-source-map-support, terser"
+    "@builddeps@, dh-nodejs, mocha, node-buble, node-es6-shim, node-fast-diff, node-fs-extra, node-memfs, node-regexpp, node-requirejs, node-rollup-plugin-buble, node-rollup-plugin-replace, node-rollup-plugin-terser, node-rxjs, node-source-map, node-source-map-support, terser"
   ],
   "Uploaders": [
     "Sruthi Chandran \u003csrud@disroot.org\u003e, Pirate Praveen \u003cpraveen@debian.org\u003e, Bastien Roucariès \u003crouca@debian.org\u003e"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/js-team/node-rollup.git"
   ],
   "Version": [
-    "3.30.0-7"
+    "4.63.3+ds-1"
   ]
 }
