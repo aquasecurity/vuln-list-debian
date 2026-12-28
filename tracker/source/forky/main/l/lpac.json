@@ -1,21 +1,21 @@
 {
   "Architecture": [
-    "amd64 armhf arm64"
+    "linux-any"
   ],
   "Binary": [
-    "lpac"
+    "lpac, libeuicc2, libeuicc-dev"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), cmake, libcurl4-openssl-dev, libpcsclite-dev, libqmi-glib5, libqmi-glib-dev, libqrtr-dev, libqrtr-glib-dev, zip"
+    "debhelper-compat (= 13), cmake, libcurl4-openssl-dev, libpcsclite-dev, libmbim-glib-dev, libqmi-glib-dev (\u003e= 1.35.5) [amd64 arm64 armhf], libqrtr-dev [amd64 arm64 armhf], libqrtr-glib-dev [amd64 arm64 armhf]"
   ],
   "Checksums-Sha256": [
-    "35190f7495da1b0f088cce8161e5269e7a973d9edcd6e8584b969b30f4774821 2098 lpac_2.3.0-1.dsc c4074119edf3d7375d2abb0ef09ad68c0e6aa820abf65672dcf52e0d6ae6bc6c 173537 lpac_2.3.0.orig.tar.gz ec83aaae721767317f4ab10ad34c98138bbcabfe4ef3b8d8517e437dcef704fd 8312 lpac_2.3.0-1.debian.tar.xz"
+    "a574c30dae9cdb78be0e8505221b4e8786005b1e50ec79f08f506582a2f59a03 2273 lpac_2.3.0-2.dsc c4074119edf3d7375d2abb0ef09ad68c0e6aa820abf65672dcf52e0d6ae6bc6c 173537 lpac_2.3.0.orig.tar.gz bd4e81e0b8f9ba6ce10ac022f633bc6c8ac4f8d63d5b67a0eedaa8f1c1374507 9136 lpac_2.3.0-2.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/l/lpac"
   ],
   "Files": [
-    "75f0bf0b3807bd19696baf0345aba127 2098 lpac_2.3.0-1.dsc 51725c005886d0cb302dd643aa4f68bd 173537 lpac_2.3.0.orig.tar.gz 39ea926085c33f0d246fe3f06384ec63 8312 lpac_2.3.0-1.debian.tar.xz"
+    "76b0273ed5f64e139a86ab02cfbdcba6 2273 lpac_2.3.0-2.dsc 51725c005886d0cb302dd643aa4f68bd 173537 lpac_2.3.0.orig.tar.gz baecc477be835c20214063a407161886 9136 lpac_2.3.0-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -30,7 +30,7 @@
     "lpac"
   ],
   "Package-List": [
-    "lpac deb utils optional arch=amd64,armhf,arm64"
+    "libeuicc-dev deb libdevel optional arch=linux-any libeuicc2 deb libs optional arch=linux-any lpac deb utils optional arch=linux-any"
   ],
   "Priority": [
     "optional"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/DebianOnMobile-team/lpac.git"
   ],
   "Version": [
-    "2.3.0-1"
+    "2.3.0-2"
   ]
 }
