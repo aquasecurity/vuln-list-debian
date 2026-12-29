@@ -6,16 +6,19 @@
     "librust-byteorder-dev"
   ],
   "Build-Depends": [
-    "debhelper (\u003e= 12), dh-cargo (\u003e= 25), cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.60) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e"
+    "debhelper-compat (= 13), dh-sequence-cargo"
+  ],
+  "Build-Depends-Arch": [
+    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.60) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "f46f8fbdcb4d05afc0f897077e869d513be64c4b1bf7839380b75f68fcfae3d1 2417 rust-byteorder_1.5.0-1.dsc 1fd0f2584146f6f2ef48085050886acf353beff7305ebd1ae69500e27c67f64b 23288 rust-byteorder_1.5.0.orig.tar.gz 9150b8b39d608262a49498c512242abf146f4808ba2b7d0dcbbc7084b1402f25 3332 rust-byteorder_1.5.0-1.debian.tar.xz"
+    "70ab8af284cd5e3141d8a6ac46f65558a7b72f8c72cbdc0e70799ee162d70a64 2287 rust-byteorder_1.5.1-1.dsc 34fb07aac3b9f547c7af8dc897dfe73c10847b6c71130c364bdd7891d979c816 24765 rust-byteorder_1.5.1.orig.tar.gz 25d09466f00961c8bccfaf03e4095cac178203e8a368c5b972ae076caf77e941 4984 rust-byteorder_1.5.1-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-byteorder"
   ],
   "Files": [
-    "98badf5585f821109ba3d90a0a5e1a0f 2417 rust-byteorder_1.5.0-1.dsc 45339d90b2b3a4f123af5ec459954102 23288 rust-byteorder_1.5.0.orig.tar.gz 41760d2bba519b5477787fda7d88223f 3332 rust-byteorder_1.5.0-1.debian.tar.xz"
+    "d7894b60005940052d45f450c08227b9 2287 rust-byteorder_1.5.1-1.dsc abbc0e3fcfe4b4c0a9538ebb3b480fa0 24765 rust-byteorder_1.5.1.orig.tar.gz beab9ba7be8e5a896e2f4441fea212d7 4984 rust-byteorder_1.5.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,13 +42,13 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.6.2"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "dh-cargo, librust-quickcheck-0.9-dev, librust-rand-0.7+default-dev"
+    "dh-cargo, librust-quickcheck-1-dev, rustc"
   ],
   "Uploaders": [
     "Ximin Luo \u003cinfinity0@debian.org\u003e, Wolfgang Silbermayr \u003cwolfgang@silbermayr.at\u003e"
@@ -57,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/byteorder]"
   ],
   "Version": [
-    "1.5.0-1"
+    "1.5.1-1"
   ]
 }
