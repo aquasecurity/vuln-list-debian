@@ -6,19 +6,19 @@
     "python-oslo.log-doc, python3-oslo.log"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-python, openstack-pkg-tools (\u003e= 99~), python3-all, python3-pbr, python3-setuptools, python3-sphinx"
+    "debhelper-compat (= 13), dh-sequence-python3, openstack-pkg-tools (\u003e= 160~), python3-all, python3-pbr, python3-setuptools"
   ],
   "Build-Depends-Indep": [
-    "bandit, python3-coverage, python3-dateutil, python3-debtcollector (\u003e= 3.0.0), python3-eventlet, python3-openstackdocstheme, python3-oslo.config, python3-oslo.context, python3-oslo.i18n, python3-oslo.serialization, python3-oslo.utils, python3-oslotest, python3-stestr, python3-subunit, python3-testtools, subunit"
+    "bandit \u003c!nocheck\u003e, dh-sequence-sphinxdoc \u003c!nodoc\u003e, python3-coverage \u003c!nocheck\u003e, python3-dateutil \u003c!nocheck\u003e, python3-debtcollector (\u003e= 3.0.0) \u003c!nocheck\u003e, python3-eventlet \u003c!nocheck\u003e, python3-openstackdocstheme \u003c!nodoc\u003e, python3-oslo.config, python3-oslo.context \u003c!nodoc\u003e, python3-oslo.i18n \u003c!nocheck\u003e, python3-oslo.serialization \u003c!nocheck\u003e, python3-oslo.utils \u003c!nocheck\u003e, python3-oslotest \u003c!nocheck\u003e, python3-stestr \u003c!nocheck\u003e, python3-sphinx \u003c!nodoc\u003e, python3-subunit \u003c!nocheck\u003e, python3-testtools \u003c!nocheck\u003e, subunit \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "2001b3ab46b7bd3737f3e03fa1b4a53384cda8599fda54000975f2d9d8ceb229 2595 python-oslo.log_8.3.2-5.dsc 01e6c5343869248723ec658a48a30968eca850b6b1d32bdda8e16baf2b982a47 65144 python-oslo.log_8.3.2.orig.tar.xz 3b5b18b32980d9bdf266c2198b4090730f559c7edd2488db45631a4f5e229d61 7580 python-oslo.log_8.3.2-5.debian.tar.xz"
+    "d38c80c9b04e5a4ecd3932bcf154396083e6acf70b23ee9b9c81008520a41a85 2841 python-oslo.log_8.3.2-6.dsc 01e6c5343869248723ec658a48a30968eca850b6b1d32bdda8e16baf2b982a47 65144 python-oslo.log_8.3.2.orig.tar.xz a3f545c7f419f053b0412a3f03a220c880170071a712c10befd2defbe894c849 8764 python-oslo.log_8.3.2-6.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/python-oslo.log"
   ],
   "Files": [
-    "4bab1dde117cc9ec1d3d9ff55226e888 2595 python-oslo.log_8.3.2-5.dsc 9038c0e8745df16581b6ca32f982dca5 65144 python-oslo.log_8.3.2.orig.tar.xz da203d1da679798155e256bf6e4db880 7580 python-oslo.log_8.3.2-5.debian.tar.xz"
+    "7231a26ed80087591e68b9c00a4b77a4 2841 python-oslo.log_8.3.2-6.dsc 9038c0e8745df16581b6ca32f982dca5 65144 python-oslo.log_8.3.2.orig.tar.xz e9c16d704f33a38254149966ad2f6fea 8764 python-oslo.log_8.3.2-6.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -33,7 +33,7 @@
     "python-oslo.log"
   ],
   "Package-List": [
-    "python-oslo.log-doc deb doc optional arch=all python3-oslo.log deb python optional arch=all"
+    "python-oslo.log-doc deb doc optional arch=all profile=!nodoc profile:v1=!nodoc python3-oslo.log deb python optional arch=all"
   ],
   "Priority": [
     "optional"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/openstack-team/oslo/python-oslo.log.git"
   ],
   "Version": [
-    "8.3.2-5"
+    "8.3.2-6"
   ]
 }

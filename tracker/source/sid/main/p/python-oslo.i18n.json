@@ -6,19 +6,19 @@
     "python-oslo.i18n-doc, python3-oslo.i18n"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 10), dh-python, openstack-pkg-tools, python3-all, python3-pbr, python3-setuptools, python3-sphinx"
+    "debhelper-compat (= 13), dh-sequence-python3, openstack-pkg-tools (\u003e= 160~), pybuild-plugin-pyproject, python3-all, python3-pbr, python3-setuptools"
   ],
   "Build-Depends-Indep": [
-    "python3-coverage, python3-hacking, python3-openstackdocstheme, python3-oslo.config, python3-oslotest, python3-sphinxcontrib.apidoc, python3-stestr, python3-testscenarios, subunit"
+    "dh-sequence-sphinxdoc \u003c!nodoc\u003e, python3-coverage \u003c!nocheck\u003e, python3-hacking \u003c!nocheck\u003e, python3-openstackdocstheme \u003c!nodoc\u003e, python3-oslo.config, python3-oslotest \u003c!nocheck\u003e, python3-sphinx \u003c!nodoc\u003e, python3-sphinxcontrib.apidoc \u003c!nodoc\u003e, python3-stestr \u003c!nocheck\u003e, python3-testscenarios \u003c!nocheck\u003e, subunit \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "c2a5527d691501cf77a67f1eb14e263a6a283e74935fa4421b01b7ebfe368e5e 2422 python-oslo.i18n_6.9.0-2.dsc d6328f3503f97f3ae559e168f2dfb37ee67b0f82910957270f2b428a9a6c509e 33000 python-oslo.i18n_6.9.0.orig.tar.xz a8c56434a13de4ea91b092fe764466db0362331ce5bccdec0cb7ed9bd1ae8725 4836 python-oslo.i18n_6.9.0-2.debian.tar.xz"
+    "c917934b34f935dc6fa3effa497a679dad2ee8d81f4c9fc5d1fc085cb0191b0a 2626 python-oslo.i18n_6.9.0-3.dsc d6328f3503f97f3ae559e168f2dfb37ee67b0f82910957270f2b428a9a6c509e 33000 python-oslo.i18n_6.9.0.orig.tar.xz ae3993b95e33238b5fc84714dff23963ae8b8d44b45053f2cccbbc83ef3a338e 5576 python-oslo.i18n_6.9.0-3.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/python-oslo.i18n"
   ],
   "Files": [
-    "a8165614b40447364708570278c909f3 2422 python-oslo.i18n_6.9.0-2.dsc 3bb96eacb69052d0dab0f070a6d489ac 33000 python-oslo.i18n_6.9.0.orig.tar.xz 88b38dade044f2bbc7ebe3c0e5149651 4836 python-oslo.i18n_6.9.0-2.debian.tar.xz"
+    "9fb102974dc1d5607dd1ebc3d2a946b1 2626 python-oslo.i18n_6.9.0-3.dsc 3bb96eacb69052d0dab0f070a6d489ac 33000 python-oslo.i18n_6.9.0.orig.tar.xz 69c42de9fc3c160ade5e8c60d75ef1e3 5576 python-oslo.i18n_6.9.0-3.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -33,7 +33,7 @@
     "python-oslo.i18n"
   ],
   "Package-List": [
-    "python-oslo.i18n-doc deb doc optional arch=all python3-oslo.i18n deb python optional arch=all"
+    "python-oslo.i18n-doc deb doc optional arch=all profile=!nodoc profile:v1=!nodoc python3-oslo.i18n deb python optional arch=all"
   ],
   "Priority": [
     "optional"
@@ -42,7 +42,7 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.4.1"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/openstack-team/oslo/python-oslo.i18n.git"
   ],
   "Version": [
-    "6.9.0-2"
+    "6.9.0-3"
   ]
 }
