@@ -3,22 +3,22 @@
     "any all"
   ],
   "Binary": [
-    "rsyslog, rsyslog-mysql, rsyslog-pgsql, rsyslog-mongodb, rsyslog-elasticsearch, rsyslog-kafka, rsyslog-gssapi, rsyslog-gnutls, rsyslog-openssl, rsyslog-relp, rsyslog-czmq, rsyslog-hiredis, rsyslog-snmp, rsyslog-kubernetes, rsyslog-docker, rsyslog-clickhouse, rsyslog-http, rsyslog-doc"
+    "rsyslog, rsyslog-mysql, rsyslog-pgsql, rsyslog-mongodb, rsyslog-elasticsearch, rsyslog-kafka, rsyslog-gssapi, rsyslog-gnutls, rsyslog-openssl, rsyslog-relp, rsyslog-czmq, rsyslog-hiredis, rsyslog-snmp, rsyslog-kubernetes, rsyslog-docker, rsyslog-clickhouse, rsyslog-http, rsyslog-opentelemetry, rsyslog-doc"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), dh-exec, autoconf-archive, zlib1g-dev, libzstd-dev (\u003e= 1.4.0), libhiredis-dev, libevent-dev, libmariadb-dev-compat | libmysqlclient-dev, libpq-dev, libmongoc-dev, libcurl4-openssl-dev, librdkafka-dev (\u003e= 0.9.1), libkrb5-dev, libgnutls28-dev, libssl-dev, librelp-dev (\u003e= 1.4.0), libestr-dev (\u003e= 0.1.9), liblognorm-dev (\u003e= 2.0.3), libfastjson-dev (\u003e= 0.99.8), libczmq-dev (\u003e= 3.0.2), libsnmp-dev, uuid-dev, libsystemd-dev (\u003e= 209) [linux-any], libyaml-dev, pkgconf, bison, flex, procps \u003c!nocheck\u003e, python3 \u003c!nocheck\u003e, libfaketime \u003c!nocheck\u003e, lsof [linux-any] \u003c!nocheck\u003e, logrotate \u003c!nocheck\u003e, iproute2 [linux-any] \u003c!nocheck\u003e, curl \u003c!nocheck\u003e, gdb \u003c!nocheck\u003e, openssl \u003c!nocheck\u003e, python3-docutils \u003c!nodoc\u003e"
+    "debhelper-compat (= 14), dh-exec, autoconf-archive, zlib1g-dev, libzstd-dev (\u003e= 1.4.0), libhiredis-dev, libevent-dev, libmariadb-dev-compat | libmysqlclient-dev, libpq-dev, libmongoc-dev, libcurl4-openssl-dev, librdkafka-dev (\u003e= 0.9.1), libkrb5-dev, libgnutls28-dev, libssl-dev, librelp-dev (\u003e= 1.4.0), libestr-dev (\u003e= 0.1.9), liblognorm-dev (\u003e= 2.0.3), libfastjson-dev (\u003e= 0.99.8), libczmq-dev (\u003e= 3.0.2), libsnmp-dev, uuid-dev, libsystemd-dev (\u003e= 209) [linux-any], libyaml-dev, libprotobuf-c-dev (\u003e= 1.0.0), protobuf-c-compiler, pkgconf, bison, flex, procps \u003c!nocheck\u003e, python3 \u003c!nocheck\u003e, libfaketime \u003c!nocheck\u003e, lsof [linux-any] \u003c!nocheck\u003e, logrotate \u003c!nocheck\u003e, iproute2 [linux-any] \u003c!nocheck\u003e, curl \u003c!nocheck\u003e, gdb \u003c!nocheck\u003e, openssl \u003c!nocheck\u003e, python3-docutils \u003c!nodoc\u003e"
   ],
   "Build-Depends-Indep": [
     "dh-sequence-sphinxdoc \u003c!nodoc\u003e, python3-sphinx \u003c!nodoc\u003e, python3-sphinx-rtd-theme \u003c!nodoc\u003e, python3-sphinxcontrib-mermaid \u003c!nodoc\u003e"
   ],
   "Checksums-Sha256": [
-    "054301ef35027748c158247ce7295857bb818188d93f0594269c2902940e4c23 3812 rsyslog_8.2612.1-1.dsc b9e5b35504236d9ae810727918f158018a11c305caa7b390b402fd7aff64a25e 12685628 rsyslog_8.2612.1.orig.tar.gz bc832f9494a43c36162b433d4a8d770b2d6dda46a6a5b1a91a824694e9e952e9 39364 rsyslog_8.2612.1-1.debian.tar.xz"
+    "34e2b4c8011c592478d307c511c6eebafc30835b6ff810ef2521221e6621e367 3937 rsyslog_8.2612.1-2.dsc b9e5b35504236d9ae810727918f158018a11c305caa7b390b402fd7aff64a25e 12685628 rsyslog_8.2612.1.orig.tar.gz f799609a87cf581f88b0d1ac3e586beb33940254a2b983b38cb851f5014f23b5 39504 rsyslog_8.2612.1-2.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rsyslog"
   ],
   "Files": [
-    "72b83db6415d705734be48968297ea7c 3812 rsyslog_8.2612.1-1.dsc 8b54386d28fa9d7979883501f726be9c 12685628 rsyslog_8.2612.1.orig.tar.gz fa0bb1b2f4b35fef125cc1985a626a47 39364 rsyslog_8.2612.1-1.debian.tar.xz"
+    "95c8b6386a35412c959c022db951fc71 3937 rsyslog_8.2612.1-2.dsc 8b54386d28fa9d7979883501f726be9c 12685628 rsyslog_8.2612.1.orig.tar.gz 52be64f6ab3688e0c63c5105f5befc4f 39504 rsyslog_8.2612.1-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -33,7 +33,7 @@
     "rsyslog"
   ],
   "Package-List": [
-    "rsyslog deb admin optional arch=any rsyslog-clickhouse deb admin optional arch=any rsyslog-czmq deb admin optional arch=any rsyslog-doc deb doc optional arch=all profile=!nodoc profile:v1=!nodoc rsyslog-docker deb admin optional arch=any rsyslog-elasticsearch deb admin optional arch=any rsyslog-gnutls deb admin optional arch=any rsyslog-gssapi deb admin optional arch=any rsyslog-hiredis deb admin optional arch=any rsyslog-http deb admin optional arch=any rsyslog-kafka deb admin optional arch=any rsyslog-kubernetes deb admin optional arch=any rsyslog-mongodb deb admin optional arch=any rsyslog-mysql deb admin optional arch=any rsyslog-openssl deb admin optional arch=any rsyslog-pgsql deb admin optional arch=any rsyslog-relp deb admin optional arch=any rsyslog-snmp deb admin optional arch=any"
+    "rsyslog deb admin optional arch=any rsyslog-clickhouse deb admin optional arch=any rsyslog-czmq deb admin optional arch=any rsyslog-doc deb doc optional arch=all profile=!nodoc profile:v1=!nodoc rsyslog-docker deb admin optional arch=any rsyslog-elasticsearch deb admin optional arch=any rsyslog-gnutls deb admin optional arch=any rsyslog-gssapi deb admin optional arch=any rsyslog-hiredis deb admin optional arch=any rsyslog-http deb admin optional arch=any rsyslog-kafka deb admin optional arch=any rsyslog-kubernetes deb admin optional arch=any rsyslog-mongodb deb admin optional arch=any rsyslog-mysql deb admin optional arch=any rsyslog-openssl deb admin optional arch=any rsyslog-opentelemetry deb admin optional arch=any rsyslog-pgsql deb admin optional arch=any rsyslog-relp deb admin optional arch=any rsyslog-snmp deb admin optional arch=any"
   ],
   "Priority": [
     "optional"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/debian/rsyslog.git"
   ],
   "Version": [
-    "8.2612.1-1"
+    "8.2612.1-2"
   ]
 }

@@ -6,25 +6,25 @@
     "libmlpack-dev, python3-mlpack, mlpack-bin, mlpack-doc"
   ],
   "Build-Depends": [
-    "cmake, debhelper-compat (= 13), python3-numpy-dev, pkgconf, ccache, libcereal-dev, libarmadillo-dev, libensmallen-dev (\u003e= 2.10.0), libstb-dev, dh-python, dh-sequence-python3, python3, python3-dev, python3-pandas, python3-numpy, cython3, python3-setuptools, python3-pytest-runner, python3-pip, txt2man"
+    "debhelper-compat (= 14), dh-sequence-numpy3, dh-sequence-python3, cmake, cython3, libarmadillo-dev, libcereal-dev, libcpp-httplib-dev, libensmallen-dev (\u003e= 2.10.0), libstb-dev, pkgconf, python3, python3-dev, python3-numpy, python3-pandas, python3-pip (\u003e= 26.3~), python3-setuptools, python3-wheel, txt2man"
   ],
   "Checksums-Sha256": [
-    "4c64732fbbe16742109bc83b9481cf5824ae842aa703f2ce9f141b5f340ee750 2645 mlpack_4.8.0-1.dsc 5cb495f35ee752b15362049aa071c4c6acbb86b90e26e8760484f27a8b339668 8628200 mlpack_4.8.0.orig.tar.xz b46f34548008502c9e5d9b36b07335cf34c23d6c2bc72d4c5ec9f567966d466e 11384 mlpack_4.8.0-1.debian.tar.xz"
+    "e2a1954387e798e3b8d42a7be3dfc7f169816036ab93d5b7d845a08e41c1bffd 2706 mlpack_4.9.0-1.dsc 82afe3baa8a3a579adc8b0036afa1b09eb020352b20b663e5c23c5577ba647cf 8640900 mlpack_4.9.0.orig.tar.xz 54326ed4d9b3d79a337d8ab7b3b95abb5f1b9e7dcdff4407fb9924a617fa6a77 20652 mlpack_4.9.0-1.debian.tar.xz"
   ],
   "Dgit": [
-    "9347ad0f5a27e710525599f0a088e29f1f64cec2 debian archive/debian/4.8.0-1 https://git.dgit.debian.org/mlpack"
+    "44f6f64d49e6958840ff31ee873c45b51ea6df52 debian archive/debian/4.9.0-1 https://git.dgit.debian.org/mlpack"
   ],
   "Directory": [
     "pool/main/m/mlpack"
   ],
   "Files": [
-    "eba3c98763b82bf802f08b51cb7de619 2645 mlpack_4.8.0-1.dsc 941c47ab40d6c317297989200381b799 8628200 mlpack_4.8.0.orig.tar.xz ad524e827cb84fe93a91188e3227b0c2 11384 mlpack_4.8.0-1.debian.tar.xz"
+    "100e22f71e4adc1f89096b3d1f282cfd 2706 mlpack_4.9.0-1.dsc f59337c05be53d352bf6ac70866b299a 8640900 mlpack_4.9.0.orig.tar.xz 6b58b8f63c30f77ecfdc4f6bc4f7513d 20652 mlpack_4.9.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=5c33d77fa698ba234ab18ebfb5a47b93aeb04cf5 fp=2de4bf05421076c47ad20367c6af2490d3ca72b9"
+    "tag=33c4693945ba2a9eff2e69e28f56392551f1053e fp=2de4bf05421076c47ad20367c6af2490d3ca72b9"
   ],
   "Git-Tag-Tagger": [
     "Barak A. Pearlmutter \u003cbarak+git@pearlmutter.net\u003e"
@@ -50,6 +50,12 @@
   "Standards-Version": [
     "4.7.4"
   ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "g++, pkgconf"
+  ],
   "Uploaders": [
     "Barak A. Pearlmutter \u003cbap@debian.org\u003e"
   ],
@@ -60,6 +66,6 @@
     "https://salsa.debian.org/science-team/mlpack.git"
   ],
   "Version": [
-    "4.8.0-1"
+    "4.9.0-1"
   ]
 }
