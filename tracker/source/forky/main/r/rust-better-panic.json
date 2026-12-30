@@ -6,19 +6,25 @@
     "librust-better-panic-dev"
   ],
   "Build-Depends": [
-    "debhelper (\u003e= 12), dh-cargo (\u003e= 25), cargo:native \u003c!nocheck\u003e, rustc:native \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-backtrace-0.3+default-dev (\u003e= 0.3.37-~~) \u003c!nocheck\u003e, librust-console-0.15-dev \u003c!nocheck\u003e"
+    "debhelper-compat (= 13), dh-sequence-cargo"
+  ],
+  "Build-Depends-Arch": [
+    "cargo:native \u003c!nocheck\u003e, rustc:native \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-backtrace-0.3+default-dev (\u003e= 0.3.37) \u003c!nocheck\u003e, librust-console-0.16+std-dev \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "1bbfc671e57a82fb3eaf794d86c0c8814e342b20968cad4eba6593d9bfa7e6ec 2274 rust-better-panic_0.3.0-1.dsc 6fa9e1d11a268684cbd90ed36370d7577afb6c62d912ddff5c15fc34343e5036 409222 rust-better-panic_0.3.0.orig.tar.gz 9a717dd2e2ada486233af2780a791fb6ece1835180e93ae99a3abe0ea24e0c7e 2884 rust-better-panic_0.3.0-1.debian.tar.xz"
+    "44b45f084b583c09f15d1f16456b53c27a13baa4cabe920add3963b2ed42ea8b 2388 rust-better-panic_0.3.0-2.dsc 6fa9e1d11a268684cbd90ed36370d7577afb6c62d912ddff5c15fc34343e5036 409222 rust-better-panic_0.3.0.orig.tar.gz 029d863f1f332bd30245dfcf8a1a325cbbfbc5df338c0bbd91018ad3f23602b7 3092 rust-better-panic_0.3.0-2.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-better-panic"
   ],
   "Files": [
-    "f1a4496da4ee15144dc325d9cacd6bd1 2274 rust-better-panic_0.3.0-1.dsc 24f24c6aadcf07eb162f4b8e3fb90bfd 409222 rust-better-panic_0.3.0.orig.tar.gz c6ef5702d41d0d634ba6036ef7857180 2884 rust-better-panic_0.3.0-1.debian.tar.xz"
+    "6641998b7ede2046db730f29fc05c19a 2388 rust-better-panic_0.3.0-2.dsc 24f24c6aadcf07eb162f4b8e3fb90bfd 409222 rust-better-panic_0.3.0.orig.tar.gz acd716c06de63586f66e6fc4fa7c08b5 3092 rust-better-panic_0.3.0-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://github.com/mitsuhiko/better-panic"
   ],
   "Maintainer": [
     "Debian Rust Maintainers \u003cpkg-rust-maintainers@alioth-lists.debian.net\u003e"
@@ -36,13 +42,13 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.5.1"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "dh-cargo"
+    "dh-cargo, rustc"
   ],
   "Uploaders": [
     "Matthias Geiger \u003cmatthias.geiger1024@tutanota.de\u003e"
@@ -54,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/better-panic]"
   ],
   "Version": [
-    "0.3.0-1"
+    "0.3.0-2"
   ]
 }
