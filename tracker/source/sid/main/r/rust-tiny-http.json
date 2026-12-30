@@ -6,19 +6,25 @@
     "librust-tiny-http-dev"
   ],
   "Build-Depends": [
-    "debhelper (\u003e= 12), dh-cargo (\u003e= 25), cargo:native \u003c!nocheck\u003e, rustc:native \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-ascii-1+default-dev \u003c!nocheck\u003e, librust-chunked-transfer-1+default-dev \u003c!nocheck\u003e, librust-httpdate-1+default-dev (\u003e= 1.0.2-~~) \u003c!nocheck\u003e, librust-log-0.4+default-dev (\u003e= 0.4.4-~~) \u003c!nocheck\u003e"
+    "debhelper-compat (= 13), dh-sequence-cargo"
+  ],
+  "Build-Depends-Arch": [
+    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.60) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-ascii-1+default-dev \u003c!nocheck\u003e, librust-chunked-transfer-1+default-dev \u003c!nocheck\u003e, librust-httpdate-1+default-dev (\u003e= 1.0.2) \u003c!nocheck\u003e, librust-log-0.4+default-dev (\u003e= 0.4.4) \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "e486c8f8e82fa898375fc71d8c5ee1523e5e57ed3e4cb6923c72cb74777a8080 2500 rust-tiny-http_0.12.0-1.dsc 389915df6413a2e74fb181895f933386023c71110878cd0825588928e64cdc82 51330 rust-tiny-http_0.12.0.orig.tar.gz 9ec87483b15d3e58cdf4d6e39cf81ac0041eb88a089ea84155ccdd620ead9719 3744 rust-tiny-http_0.12.0-1.debian.tar.xz"
+    "fc9ac19457b3286a6d0e8aaf8da594c2bd0bf4e9f790687a0c6cdc5221833da2 2545 rust-tiny-http_0.12.2-1.dsc 22826deb6e42ee87fd85d2a0a786edcfe5038beadc483f9ad4b5c51dba37e215 61019 rust-tiny-http_0.12.2.orig.tar.gz ea172a25b894f0bfcdcb36c88499f2bc73b7f10f7d3c5dfca4b094a258ad3299 5392 rust-tiny-http_0.12.2-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-tiny-http"
   ],
   "Files": [
-    "c9440aa3d9e13fbf8157f59f80516942 2500 rust-tiny-http_0.12.0-1.dsc 8ab65eabcadc6146cf622ecee53f0894 51330 rust-tiny-http_0.12.0.orig.tar.gz 48c477658e3bb89f8d4effd3b8395f70 3744 rust-tiny-http_0.12.0-1.debian.tar.xz"
+    "f765e0ace131ab56b8d1445f5365b25a 2545 rust-tiny-http_0.12.2-1.dsc 662d6e66a8997c6ba3be1dae72420824 61019 rust-tiny-http_0.12.2.orig.tar.gz db4f822da375fcd6771d90783a0bbb92 5392 rust-tiny-http_0.12.2-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://github.com/tiny-http/tiny-http"
   ],
   "Maintainer": [
     "Debian Rust Maintainers \u003cpkg-rust-maintainers@alioth-lists.debian.net\u003e"
@@ -36,13 +42,13 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.5.1"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "dh-cargo, librust-fdlimit-0.1+default-dev, librust-fdlimit-0.2+default-dev, librust-rustc-serialize-0.3+default-dev, librust-sha1-0.10+default-dev"
+    "dh-cargo, librust-base64-0.23+default-dev, librust-fdlimit+default-dev, librust-serde-json-1+default-dev, librust-sha1-0.10+default-dev, rustc"
   ],
   "Uploaders": [
     "James McCoy \u003cjamessan@debian.org\u003e"
@@ -54,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/tiny-http]"
   ],
   "Version": [
-    "0.12.0-1"
+    "0.12.2-1"
   ]
 }
