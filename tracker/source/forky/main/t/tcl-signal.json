@@ -6,22 +6,22 @@
     "tcl-signal"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), tcl-dev"
+    "debhelper-compat (= 14), procps \u003c!nocheck\u003e, tcl8.6-dev, tcl9.1-dev"
   ],
   "Checksums-Sha256": [
-    "105b25833794dda18e89c74a1e36ed668e1aa01057e9dd50d7f2b5a6c829ec3a 1957 tcl-signal_1.4.5-1.dsc fc5185f90301f811703d0980662e073c09b82df251d60a26b9d51d45c44d4471 123535 tcl-signal_1.4.5.orig.tar.gz 9836b72fd04a2906a8b901c57e43d9a8f27d6056f94b90667f83092f937ee293 4432 tcl-signal_1.4.5-1.debian.tar.xz"
+    "4bb3aeefe86dee05dd646bd28b534597ea2f347eb37e19132072fe4178bad72e 2064 tcl-signal_1.5.0-1.dsc 6d665f3ed388657e1d6a30fe8bc94d0e1f373e5272fc5afa44fc015d4171e147 123801 tcl-signal_1.5.0.orig.tar.gz ca7fb3bf0f7d90ebfb0e8b1d02f6ed8e854441c6162addfc798c1976c21f6567 5836 tcl-signal_1.5.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/t/tcl-signal"
   ],
   "Files": [
-    "4884b11a94f317a81bf2935477e1a238 1957 tcl-signal_1.4.5-1.dsc 47af6bc1bff6984e45af18b44fbe924e 123535 tcl-signal_1.4.5.orig.tar.gz 4220c611cb5a85fa78871ffc66ea78f5 4432 tcl-signal_1.4.5-1.debian.tar.xz"
+    "688f48fc29641e4c1eff0b95b9755b80 2064 tcl-signal_1.5.0-1.dsc c5449dd75fd7d612d8321ea121ddb74b 123801 tcl-signal_1.5.0.orig.tar.gz fa5d88dbe9942a3fdb30399cdd195bed 5836 tcl-signal_1.5.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Homepage": [
-    "https://www.nyx.net/~mschwart/signal_ext.html"
+    "https://github.com/SAOImageDS9/tclsignal-maintenance"
   ],
   "Maintainer": [
     "Tcl/Tk Debian Packagers \u003cpkg-tcltk-devel@lists.alioth.debian.org\u003e"
@@ -39,7 +39,13 @@
     "interpreters"
   ],
   "Standards-Version": [
-    "4.6.2"
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "procps, tcl8.6, tcl9.1"
   ],
   "Uploaders": [
     "Ole Streicher \u003colebole@debian.org\u003e"
@@ -51,6 +57,6 @@
     "https://salsa.debian.org/tcltk-team/tcl-signal.git"
   ],
   "Version": [
-    "1.4.5-1"
+    "1.5.0-1"
   ]
 }

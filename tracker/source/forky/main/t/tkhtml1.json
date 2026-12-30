@@ -6,22 +6,22 @@
     "tk-html1"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-autoreconf, tcl-dev, tk-dev"
+    "debhelper-compat (= 14), tk8.6 \u003c!nocheck\u003e, tk8.6-dev, tk9.1 \u003c!nocheck\u003e, tk9.1-dev, xauth \u003c!nocheck\u003e, xvfb \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "2431c45c4afbf4b821d555da0d6d8b366a4c13aea1ebf6d476777fb8f56ce886 1935 tkhtml1_1.04-3.dsc fdde312c98cc6e431a87404e16e92c1c01936286c6b6eb9cac239eaadc3744da 560977 tkhtml1_1.04.orig.tar.gz aeb582bc4ff5f474b2a513261607f99920f398ff20bcff2edac28d4486cefcab 3376 tkhtml1_1.04-3.debian.tar.xz"
+    "eec75abf93820820eb7782dcdf9cab475fbbfe24826837b4aa042c9c0f0e30f0 2072 tkhtml1_1.1-1.dsc 60848f9cfa5085e032567688550d7d45c4a2ae259da1b3333fd28e868ae836ef 527065 tkhtml1_1.1.orig.tar.gz 615a320074f871610729cd78d86a4c136c4518e038b6532c5c891ebdae9954f6 4096 tkhtml1_1.1-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/t/tkhtml1"
   ],
   "Files": [
-    "73111d34fa12ca3b19f184788597eccb 1935 tkhtml1_1.04-3.dsc aef7b5ebbc90e3bf5493cd23799c4379 560977 tkhtml1_1.04.orig.tar.gz 37622a44d8bb41d1a25325d27d69d723 3376 tkhtml1_1.04-3.debian.tar.xz"
+    "9fb404d623ade3897307048ca960a377 2072 tkhtml1_1.1-1.dsc c4cca2c83859f2f5511572d6bab5269a 527065 tkhtml1_1.1.orig.tar.gz 1817fc42165f9ebccd669351ebad4fa7 4096 tkhtml1_1.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Homepage": [
-    "https://github.com/SAOImageDS9/tkhtml1"
+    "https://github.com/SAOImageDS9/tkhtml1-maintenance"
   ],
   "Maintainer": [
     "Tcl/Tk Debian Packagers \u003cpkg-tcltk-devel@lists.alioth.debian.org\u003e"
@@ -39,7 +39,13 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.0"
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "tk8.6, tk9.1, xauth, xvfb"
   ],
   "Uploaders": [
     "Ole Streicher \u003colebole@debian.org\u003e"
@@ -51,6 +57,6 @@
     "https://salsa.debian.org/tcltk-team/tkhtml1.git"
   ],
   "Version": [
-    "1.04-3"
+    "1:1.1-1"
   ]
 }
